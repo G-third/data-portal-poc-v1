@@ -1,0 +1,1392 @@
+{
+  "title": "Parent Company Contacts (PCOM-00001)",
+  "associated_contacts": [
+    {
+      "integration_id": "CRL-10001",
+      "contact_record_type": "Owner",
+      "associated_entity_id": "PCOM-00001",
+      "associated_entity_name": "National Infrastructure Solutions Ltd",
+      "contact_details": { "name": "Mark Taylor", "email": "mark.taylor@nisolutions.com.au", "primary_phone": "(07) 3001-0001" },
+      "organisation_association": { "role": "Owner", "position": "Chairman", "start_date": "01 Jul 2010" }
+    },
+    {
+      "integration_id": "CRL-10002",
+      "contact_record_type": "Administrator",
+      "associated_entity_id": "PCOM-00001",
+      "associated_entity_name": "National Infrastructure Solutions Ltd",
+      "contact_details": { "name": "Alex Smith", "email": "alex.smith@nisolutions.com.au", "primary_phone": "(07) 3001-0002" },
+      "organisation_association": { "role": "Administrator", "position": "Chief Executive Officer", "start_date": "15 Jan 2018" }
+    },
+    {
+      "integration_id": "CRL-10003",
+      "contact_record_type": "Administrator",
+      "associated_entity_id": "PCOM-00001",
+      "associated_entity_name": "National Infrastructure Solutions Ltd",
+      "contact_details": { "name": "Brenda Nguyen", "email": "brenda.nguyen@nisolutions.com.au", "primary_phone": "(07) 3001-0004" },
+      "organisation_association": { "role": "Administrator", "position": "Company Secretary", "start_date": "19 Mar 2019" }
+    },
+    {
+      "integration_id": "CRL-10004",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "PCOM-00001",
+      "associated_entity_name": "National Infrastructure Solutions Ltd",
+      "contact_details": { "name": "Linda Wallace", "email": "linda.wallace@nisolutions.com.au", "primary_phone": "0412000111" },
+      "organisation_association": { "role": "Responsible Person", "position": "Chief Operating Officer", "start_date": "22 Jun 2020" },
+      "contact_purpose": "Primary Contact, Governance Contact"
+    },
+    {
+      "integration_id": "CRL-10005",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "PCOM-00001",
+      "associated_entity_name": "National Infrastructure Solutions Ltd",
+      "contact_details": { "name": "Samuel Jones", "email": "samuel.jones@nisolutions.com.au", "primary_phone": "0412000112" },
+      "organisation_association": { "role": "Responsible Person", "position": "Head of Compliance", "start_date": "01 Sep 2021" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-10006",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "PCOM-00001",
+      "associated_entity_name": "National Infrastructure Solutions Ltd",
+      "contact_details": { "name": "David Chen", "email": "david.chen@nisolutions.com.au", "primary_phone": "(07) 3001-0003" },
+      "organisation_association": { "role": "Point of Contact", "position": "Chief Financial Officer", "start_date": "01 Feb 2022" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-10007",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "PCOM-00001",
+      "associated_entity_name": "National Infrastructure Solutions Ltd",
+      "contact_details": { "name": "Fiona Gallagher", "email": "fiona.gallagher@nisolutions.com.au", "primary_phone": "(07) 3001-0005" },
+      "organisation_association": { "role": "Point of Contact", "position": "HR Manager", "start_date": "11 Jan 2021" },
+      "contact_purpose": "Administration Contact"
+    },
+    {
+      "integration_id": "CRL-10008",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "PCOM-00001",
+      "associated_entity_name": "National Infrastructure Solutions Ltd",
+      "contact_details": { "name": "Gareth Bale", "email": "gareth.bale@nisolutions.com.au", "primary_phone": "(07) 3001-0006" },
+      "organisation_association": { "role": "Point of Contact", "position": "IT Director", "start_date": "03 May 2020" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10009",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "AFCO-00100",
+      "associated_entity_name": "AusBuild Marine",
+      "contact_details": { "name": "Jessica King", "email": "j.king@affiliated-ausbuild.com", "primary_phone": "0413987001" },
+      "organisation_association": { "role": "Point of Contact", "position": "Account Manager", "start_date": "11 Nov 2022" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10010",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "AFCO-00101",
+      "associated_entity_name": "Crossroad Urban Works",
+      "contact_details": { "name": "Daniel Green", "email": "d.green@affiliated-crossroad.com", "primary_phone": "0414123001" },
+      "organisation_association": { "role": "Point of Contact", "position": "Liaison Officer", "start_date": "19 Sep 2021" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10011",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "AFCO-00102",
+      "associated_entity_name": "Harbour City Utilities",
+      "contact_details": { "name": "Megan Harris", "email": "m.harris@affiliated-harbour.com", "primary_phone": "0415234002" },
+      "organisation_association": { "role": "Point of Contact", "position": "Client Relationship Manager", "start_date": "02 Feb 2023" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10012",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "AFCO-00103",
+      "associated_entity_name": "MetroGrid Land Development",
+      "contact_details": { "name": "Chris Thompson", "email": "c.thompson@affiliated-metrogrid.com", "primary_phone": "0416345003" },
+      "organisation_association": { "role": "Point of Contact", "position": "Business Development", "start_date": "21 Jun 2022" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10013",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "AFCO-00104",
+      "associated_entity_name": "Civil Dynamics Piling",
+      "contact_details": { "name": "Amanda Clark", "email": "a.clark@affiliated-civildynamics.com", "primary_phone": "0417456004" },
+      "organisation_association": { "role": "Point of Contact", "position": "Contracts Manager", "start_date": "30 Jan 2024" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10014",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "AFCO-00105",
+      "associated_entity_name": "Oceanic Water Services",
+      "contact_details": { "name": "Joshua Lewis", "email": "j.lewis@affiliated-oceanic.com", "primary_phone": "0418567005" },
+      "organisation_association": { "role": "Point of Contact", "position": "Partnerships Coordinator", "start_date": "15 Mar 2023" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10015",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "AFCO-00106",
+      "associated_entity_name": "Capital Projects Earthworks",
+      "contact_details": { "name": "Sophie Walker", "email": "s.walker@affiliated-capital.com", "primary_phone": "0419678006" },
+      "organisation_association": { "role": "Point of Contact", "position": "Account Executive", "start_date": "09 Aug 2022" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10016",
+      "contact_record_type": "Owner",
+      "associated_entity_id": "ACCO-00010",
+      "associated_entity_name": "National Pavement Solutions",
+      "contact_details": { "name": "Laura Williams", "email": "laura.williams@npsolutions.com.au", "primary_phone": "(02) 9876-5001" },
+      "organisation_association": { "role": "Owner", "position": "Managing Director", "start_date": "10 Aug 2015" }
+    },
+    {
+      "integration_id": "CRL-10017",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "ACCO-00010",
+      "associated_entity_name": "National Pavement Solutions",
+      "contact_details": { "name": "Ben Carter", "email": "ben.carter@npsolutions.com.au", "primary_phone": "0412111001" },
+      "organisation_association": { "role": "Responsible Person", "position": "General Manager - Operations", "start_date": "03 Mar 2021" },
+      "contact_purpose": "Primary Contact, Governance Contact"
+    },
+    {
+      "integration_id": "CRL-10018",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "ACCO-00010",
+      "associated_entity_name": "National Pavement Solutions",
+      "contact_details": { "name": "Chloe Green", "email": "chloe.green@npsolutions.com.au", "primary_phone": "0412111002" },
+      "organisation_association": { "role": "Responsible Person", "position": "Quality Assurance Manager", "start_date": "01 Jul 2022" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-10019",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "ACCO-00010",
+      "associated_entity_name": "National Pavement Solutions",
+      "contact_details": { "name": "Peter Evans", "email": "p.evans@npsolutions.com.au", "primary_phone": "(02) 9999-8877" },
+      "organisation_association": { "role": "Point of Contact", "position": "Financial Manager", "start_date": "01 Jan 2024" },
+      "contact_purpose": "Finance Contact, Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10020",
+      "contact_record_type": "Owner",
+      "associated_entity_id": "ACCO-00011",
+      "associated_entity_name": "National Rail Services",
+      "contact_details": { "name": "Ethan Tremblay", "email": "ethan.tremblay@natrail.com.au", "primary_phone": "(02) 9555-1001" },
+      "organisation_association": { "role": "Owner", "position": "Director", "start_date": "15 Sep 2016" }
+    },
+    {
+      "integration_id": "CRL-10021",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "ACCO-00011",
+      "associated_entity_name": "National Rail Services",
+      "contact_details": { "name": "Olivia Martinez", "email": "olivia.martinez@natrail.com.au", "primary_phone": "0411888002" },
+      "organisation_association": { "role": "Responsible Person", "position": "Director of Rail Operations", "start_date": "01 Nov 2021" },
+      "contact_purpose": "Primary Contact, Governance Contact"
+    },
+    {
+        "integration_id": "CRL-10022",
+        "contact_record_type": "Point of Contact",
+        "associated_entity_id": "ACCO-00011",
+        "associated_entity_name": "National Rail Services",
+        "contact_details": { "name": "Jacob Vance", "email": "jacob.vance@natrail.com.au", "primary_phone": "0411888003" },
+        "organisation_association": { "role": "Point of Contact", "position": "Office Manager", "start_date": "01 Nov 2021" },
+        "contact_purpose": "Administration Contact"
+    },
+    {
+      "integration_id": "CRL-10023",
+      "contact_record_type": "Owner",
+      "associated_entity_id": "ACCO-00012",
+      "associated_entity_name": "National Urban Renewal",
+      "contact_details": { "name": "Isabelle Dubois", "email": "isabelle.dubois@nur.com.au", "primary_phone": "(02) 9111-2001" },
+      "organisation_association": { "role": "Owner", "position": "CEO", "start_date": "01 Jan 2020" }
+    },
+    {
+      "integration_id": "CRL-10024",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "ACCO-00012",
+      "associated_entity_name": "National Urban Renewal",
+      "contact_details": { "name": "James Fitzgerald", "email": "james.fitzgerald@nur.com.au", "primary_phone": "0422333444" },
+      "organisation_association": { "role": "Responsible Person", "position": "National Projects Director", "start_date": "01 Jan 2021" },
+      "contact_purpose": "Primary Contact, Governance Contact"
+    },
+    {
+      "integration_id": "CRL-10025",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "ACCO-00012",
+      "associated_entity_name": "National Urban Renewal",
+      "contact_details": { "name": "Amelia Tan", "email": "amelia.tan@nur.com.au", "primary_phone": "0422333445" },
+      "organisation_association": { "role": "Point of Contact", "position": "Finance Officer", "start_date": "01 Mar 2022" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-10026",
+      "contact_record_type": "Owner",
+      "associated_entity_id": "ACCO-00014",
+      "associated_entity_name": "National Water Solutions",
+      "contact_details": { "name": "Henry Ford", "email": "henry.ford@nws.com.au", "primary_phone": "(03) 9333-4001" },
+      "organisation_association": { "role": "Owner", "position": "Director", "start_date": "01 May 2018" }
+    },
+    {
+      "integration_id": "CRL-10027",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "ACCO-00014",
+      "associated_entity_name": "National Water Solutions",
+      "contact_details": { "name": "Charlotte King", "email": "charlotte.king@nws.com.au", "primary_phone": "0433444555" },
+      "organisation_association": { "role": "Responsible Person", "position": "General Manager", "start_date": "01 May 2019" },
+      "contact_purpose": "Primary Contact, Governance Contact"
+    },
+    {
+      "integration_id": "CRL-10028",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "ACCO-00014",
+      "associated_entity_name": "National Water Solutions",
+      "contact_details": { "name": "Oliver Green", "email": "oliver.green@nws.com.au", "primary_phone": "0433444556" },
+      "organisation_association": { "role": "Point of Contact", "position": "Compliance Officer", "start_date": "01 Jun 2021" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-10029",
+      "contact_record_type": "Owner",
+      "associated_entity_id": "ACCO-00015",
+      "associated_entity_name": "National Civil Surveying",
+      "contact_details": { "name": "Liam Baker", "email": "liam.baker@ncsurveying.com.au", "primary_phone": "(02) 9444-5001" },
+      "organisation_association": { "role": "Owner", "position": "Principal Surveyor", "start_date": "01 Aug 2017" }
+    },
+    {
+      "integration_id": "CRL-10030",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "ACCO-00015",
+      "associated_entity_name": "National Civil Surveying",
+      "contact_details": { "name": "Ava Mitchell", "email": "ava.mitchell@ncsurveying.com.au", "primary_phone": "0444555666" },
+      "organisation_association": { "role": "Responsible Person", "position": "Lead Surveyor", "start_date": "01 Sep 2019" },
+      "contact_purpose": "Primary Contact, Governance Contact"
+    },
+    {
+      "integration_id": "CRL-10031",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "ACCO-00015",
+      "associated_entity_name": "National Civil Surveying",
+      "contact_details": { "name": "Lucas Perez", "email": "lucas.perez@ncsurveying.com.au", "primary_phone": "0444555667" },
+      "organisation_association": { "role": "Point of Contact", "position": "Finance Administrator", "start_date": "01 Oct 2021" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-10032",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00120",
+      "associated_entity_name": "Pavement Depot - North Sydney",
+      "contact_details": { "name": "Sarah Jenkins", "email": "s.jenkins.ns@npsolutions.com.au", "primary_phone": "0412333001" },
+      "organisation_association": { "role": "Responsible Person", "position": "Site Supervisor", "start_date": "18 Jul 2023" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10033",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00120",
+      "associated_entity_name": "Pavement Depot - North Sydney",
+      "contact_details": { "name": "Tim Rogers", "email": "tim.rogers.ns@npsolutions.com.au", "primary_phone": "0412333002" },
+      "organisation_association": { "role": "Point of Contact", "position": "Site Administrator", "start_date": "18 Jul 2023" },
+      "contact_purpose": "Administration Contact, Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10034",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00121",
+      "associated_entity_name": "Pavement Depot - Parramatta",
+      "contact_details": { "name": "Mohammed Khan", "email": "mohammed.khan.parra@npsolutions.com.au", "primary_phone": "0412333003" },
+      "organisation_association": { "role": "Responsible Person", "position": "Site Supervisor", "start_date": "01 Feb 2022" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10035",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00121",
+      "associated_entity_name": "Pavement Depot - Parramatta",
+      "contact_details": { "name": "Anika Sharma", "email": "anika.sharma.parra@npsolutions.com.au", "primary_phone": "0412333004" },
+      "organisation_association": { "role": "Point of Contact", "position": "Logistics Officer", "start_date": "01 Feb 2022" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10036",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00122",
+      "associated_entity_name": "Pavement Depot - Melbourne CBD",
+      "contact_details": { "name": "Kate Wilson", "email": "kate.wilson.melb@npsolutions.com.au", "primary_phone": "0412555002" },
+      "organisation_association": { "role": "Responsible Person", "position": "Site Manager (VIC)", "start_date": "01 Nov 2022" },
+      "contact_purpose": "Primary Contact, Governance Contact"
+    },
+    {
+      "integration_id": "CRL-10037",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00122",
+      "associated_entity_name": "Pavement Depot - Melbourne CBD",
+      "contact_details": { "name": "Michael Brown", "email": "michael.brown.melb@npsolutions.com.au", "primary_phone": "0412555001" },
+      "organisation_association": { "role": "Point of Contact", "position": "Site Administrator", "start_date": "01 May 2024" },
+      "contact_purpose": "Administration Contact, Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10038",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00123",
+      "associated_entity_name": "Pavement Depot - Dandenong South",
+      "contact_details": { "name": "John Smith", "email": "john.smith.dand@npsolutions.com.au", "primary_phone": "0412555003" },
+      "organisation_association": { "role": "Responsible Person", "position": "Site Foreman", "start_date": "01 Jun 2023" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10039",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00123",
+      "associated_entity_name": "Pavement Depot - Dandenong South",
+      "contact_details": { "name": "Jane Doe", "email": "jane.doe.dand@npsolutions.com.au", "primary_phone": "0412555004" },
+      "organisation_association": { "role": "Point of Contact", "position": "Site Administrator", "start_date": "01 Jun 2023" },
+      "contact_purpose": "Administration Contact, Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10040",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00124",
+      "associated_entity_name": "Pavement Depot - Brisbane Northern Suburbs",
+      "contact_details": { "name": "Jessica Nguyen", "email": "jessica.nguyen.bne@npsolutions.com.au", "primary_phone": "0412777001" },
+      "organisation_association": { "role": "Responsible Person", "position": "Site Manager (QLD)", "start_date": "01 Sep 2023" },
+      "contact_purpose": "Primary Contact, Governance Contact"
+    },
+    {
+      "integration_id": "CRL-10041",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00124",
+      "associated_entity_name": "Pavement Depot - Brisbane Northern Suburbs",
+      "contact_details": { "name": "Tom Henderson", "email": "tom.henderson.bne@npsolutions.com.au", "primary_phone": "0412777002" },
+      "organisation_association": { "role": "Point of Contact", "position": "Logistics Coordinator", "start_date": "01 Sep 2023" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10042",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00125",
+      "associated_entity_name": "Gold Coast Regional Office",
+      "contact_details": { "name": "Chris Wilson", "email": "chris.wilson.gc@npsolutions.com.au", "primary_phone": "0412777003" },
+      "organisation_association": { "role": "Responsible Person", "position": "Regional Supervisor", "start_date": "01 Oct 2023" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10043",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00125",
+      "associated_entity_name": "Gold Coast Regional Office",
+      "contact_details": { "name": "Angela Martin", "email": "angela.martin.gc@npsolutions.com.au", "primary_phone": "0412777004" },
+      "organisation_association": { "role": "Point of Contact", "position": "Office Coordinator", "start_date": "01 Oct 2023" },
+      "contact_purpose": "Administration Contact, Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10044",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00126",
+      "associated_entity_name": "Adelaide Operations Centre",
+      "contact_details": { "name": "Brad Johnson", "email": "brad.johnson.adl@npsolutions.com.au", "primary_phone": "0413111001" },
+      "organisation_association": { "role": "Responsible Person", "position": "State Manager (SA)", "start_date": "01 Nov 2023" },
+      "contact_purpose": "Primary Contact, Governance Contact"
+    },
+    {
+      "integration_id": "CRL-10045",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00126",
+      "associated_entity_name": "Adelaide Operations Centre",
+      "contact_details": { "name": "Lisa Chen", "email": "lisa.chen.adl@npsolutions.com.au", "primary_phone": "0413111002" },
+      "organisation_association": { "role": "Point of Contact", "position": "Operations Assistant", "start_date": "01 Nov 2023" },
+      "contact_purpose": "Secondary Contact, Administration Contact"
+    },
+    {
+      "integration_id": "CRL-10046",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00127",
+      "associated_entity_name": "Canberra Capital Works Site",
+      "contact_details": { "name": "Steve Williams", "email": "steve.williams.cbr@npsolutions.com.au", "primary_phone": "0414222001" },
+      "organisation_association": { "role": "Responsible Person", "position": "Project Manager", "start_date": "01 Dec 2023" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10047",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00127",
+      "associated_entity_name": "Canberra Capital Works Site",
+      "contact_details": { "name": "Karen White", "email": "karen.white.cbr@npsolutions.com.au", "primary_phone": "0414222002" },
+      "organisation_association": { "role": "Point of Contact", "position": "Project Administrator", "start_date": "01 Dec 2023" },
+      "contact_purpose": "Secondary Contact, Administration Contact"
+    },
+    {
+      "integration_id": "CRL-10048",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00128",
+      "associated_entity_name": "Rail Works Depot - Western Sydney",
+      "contact_details": { "name": "Matthew Lee", "email": "matthew.lee.ws@natrail.com.au", "primary_phone": "0411888005" },
+      "organisation_association": { "role": "Responsible Person", "position": "Depot Manager", "start_date": "01 Jan 2023" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10049",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00128",
+      "associated_entity_name": "Rail Works Depot - Western Sydney",
+      "contact_details": { "name": "Grace Kim", "email": "grace.kim.ws@natrail.com.au", "primary_phone": "0411888006" },
+      "organisation_association": { "role": "Point of Contact", "position": "Depot Administrator", "start_date": "01 Jan 2023" },
+      "contact_purpose": "Secondary Contact, Administration Contact"
+    },
+    {
+      "integration_id": "CRL-10050",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00129",
+      "associated_entity_name": "Rail Works Depot - Newcastle",
+      "contact_details": { "name": "Andrew Clark", "email": "andrew.clark.nc@natrail.com.au", "primary_phone": "0411888007" },
+      "organisation_association": { "role": "Responsible Person", "position": "Depot Supervisor", "start_date": "01 Mar 2023" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10051",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00129",
+      "associated_entity_name": "Rail Works Depot - Newcastle",
+      "contact_details": { "name": "Sophia Rodriguez", "email": "sophia.rodriguez.nc@natrail.com.au", "primary_phone": "0411888008" },
+      "organisation_association": { "role": "Point of Contact", "position": "Shift Coordinator", "start_date": "01 Mar 2023" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10052",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00130",
+      "associated_entity_name": "South Brisbane Rail Yard",
+      "contact_details": { "name": "Emily White", "email": "emily.white@natrail.com.au", "primary_phone": "0411888001" },
+      "organisation_association": { "role": "Responsible Person", "position": "Yard Master", "start_date": "05 Apr 2022" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10053",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00130",
+      "associated_entity_name": "South Brisbane Rail Yard",
+      "contact_details": { "name": "Lucas Anderson", "email": "lucas.anderson@natrail.com.au", "primary_phone": "0411888004" },
+      "organisation_association": { "role": "Point of Contact", "position": "Site Clerk", "start_date": "05 Apr 2022" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10054",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00131",
+      "associated_entity_name": "Urban Renewal Office - Barangaroo",
+      "contact_details": { "name": "William O'Connell", "email": "william.oconnell@nur.com.au", "primary_phone": "0422333446" },
+      "organisation_association": { "role": "Responsible Person", "position": "Senior Project Manager", "start_date": "01 Apr 2022" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10055",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00131",
+      "associated_entity_name": "Urban Renewal Office - Barangaroo",
+      "contact_details": { "name": "Mia Chen", "email": "mia.chen@nur.com.au", "primary_phone": "0422333447" },
+      "organisation_association": { "role": "Point of Contact", "position": "Project Coordinator", "start_date": "01 Apr 2022" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10056",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00132",
+      "associated_entity_name": "Urban Renewal Office - Melbourne Docklands",
+      "contact_details": { "name": "Oliver Wilson", "email": "oliver.wilson@nur.com.au", "primary_phone": "0422333448" },
+      "organisation_association": { "role": "Responsible Person", "position": "Project Director", "start_date": "01 May 2022" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10057",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00132",
+      "associated_entity_name": "Urban Renewal Office - Melbourne Docklands",
+      "contact_details": { "name": "Ava Garcia", "email": "ava.garcia@nur.com.au", "primary_phone": "0422333449" },
+      "organisation_association": { "role": "Point of Contact", "position": "Project Assistant", "start_date": "01 May 2022" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10058",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00133",
+      "associated_entity_name": "Urban Renewal Office - Brisbane Riverfront",
+      "contact_details": { "name": "Noah Taylor", "email": "noah.taylor@nur.com.au", "primary_phone": "0422333450" },
+      "organisation_association": { "role": "Responsible Person", "position": "Construction Manager", "start_date": "01 Jun 2022" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10059",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00133",
+      "associated_entity_name": "Urban Renewal Office - Brisbane Riverfront",
+      "contact_details": { "name": "Isla Brown", "email": "isla.brown@nur.com.au", "primary_phone": "0422333451" },
+      "organisation_association": { "role": "Point of Contact", "position": "Site Secretary", "start_date": "01 Jun 2022" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10060",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00134",
+      "associated_entity_name": "Northbridge WA Projects",
+      "contact_details": { "name": "George Robinson", "email": "george.robinson@nur.com.au", "primary_phone": "0422333452" },
+      "organisation_association": { "role": "Responsible Person", "position": "Project Manager", "start_date": "01 Jul 2022" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10061",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00134",
+      "associated_entity_name": "Northbridge WA Projects",
+      "contact_details": { "name": "Freya Harris", "email": "freya.harris@nur.com.au", "primary_phone": "0422333453" },
+      "organisation_association": { "role": "Point of Contact", "position": "Community Liaison", "start_date": "01 Jul 2022" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10062",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00135",
+      "associated_entity_name": "Inner South Adelaide Works",
+      "contact_details": { "name": "Leo King", "email": "leo.king@nur.com.au", "primary_phone": "0422333454" },
+      "organisation_association": { "role": "Responsible Person", "position": "Site Engineer", "start_date": "01 Aug 2022" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10063",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00135",
+      "associated_entity_name": "Inner South Adelaide Works",
+      "contact_details": { "name": "Zoe Campbell", "email": "zoe.campbell@nur.com.au", "primary_phone": "0422333455" },
+      "organisation_association": { "role": "Point of Contact", "position": "HSE Advisor", "start_date": "01 Aug 2022" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10064",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00136",
+      "associated_entity_name": "Wollongong Hub",
+      "contact_details": { "name": "Jack Wright", "email": "jack.wright@nur.com.au", "primary_phone": "0422333456" },
+      "organisation_association": { "role": "Responsible Person", "position": "Site Manager", "start_date": "01 Sep 2022" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10065",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00136",
+      "associated_entity_name": "Wollongong Hub",
+      "contact_details": { "name": "Ivy Scott", "email": "ivy.scott@nur.com.au", "primary_phone": "0422333457" },
+      "organisation_association": { "role": "Point of Contact", "position": "Administrator", "start_date": "01 Sep 2022" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10066",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00137",
+      "associated_entity_name": "Townsville Central Office",
+      "contact_details": { "name": "Harry Green", "email": "harry.green@nur.com.au", "primary_phone": "0422333458" },
+      "organisation_association": { "role": "Responsible Person", "position": "Regional Manager", "start_date": "01 Oct 2022" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10067",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00137",
+      "associated_entity_name": "Townsville Central Office",
+      "contact_details": { "name": "Ruby Adams", "email": "ruby.adams@nur.com.au", "primary_phone": "0422333459" },
+      "organisation_association": { "role": "Point of Contact", "position": "Office Administrator", "start_date": "01 Oct 2022" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10068",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00138",
+      "associated_entity_name": "Geelong Urban Renewal Project",
+      "contact_details": { "name": "Charlie Baker", "email": "charlie.baker@nur.com.au", "primary_phone": "0422333460" },
+      "organisation_association": { "role": "Responsible Person", "position": "Project Lead", "start_date": "01 Nov 2022" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10069",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00138",
+      "associated_entity_name": "Geelong Urban Renewal Project",
+      "contact_details": { "name": "Ella Nelson", "email": "ella.nelson@nur.com.au", "primary_phone": "0422333461" },
+      "organisation_association": { "role": "Point of Contact", "position": "Site Clerk", "start_date": "01 Nov 2022" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10070",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00139",
+      "associated_entity_name": "Darwin CBD Projects",
+      "contact_details": { "name": "Thomas Carter", "email": "thomas.carter@nur.com.au", "primary_phone": "0422333462" },
+      "organisation_association": { "role": "Responsible Person", "position": "Site Manager (NT)", "start_date": "01 Dec 2022" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10071",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00139",
+      "associated_entity_name": "Darwin CBD Projects",
+      "contact_details": { "name": "Grace Mitchell", "email": "grace.mitchell@nur.com.au", "primary_phone": "0422333463" },
+      "organisation_association": { "role": "Point of Contact", "position": "Project Administrator", "start_date": "01 Dec 2022" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10072",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00140",
+      "associated_entity_name": "Hobart Waterfront Office",
+      "contact_details": { "name": "James Perez", "email": "james.perez@nur.com.au", "primary_phone": "0422333464" },
+      "organisation_association": { "role": "Responsible Person", "position": "Site Supervisor", "start_date": "01 Jan 2023" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10073",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00140",
+      "associated_entity_name": "Hobart Waterfront Office",
+      "contact_details": { "name": "Chloe Roberts", "email": "chloe.roberts@nur.com.au", "primary_phone": "0422333465" },
+      "organisation_association": { "role": "Point of Contact", "position": "Office Manager", "start_date": "01 Jan 2023" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10074",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00141",
+      "associated_entity_name": "National Water Solutions - Corporate HQ",
+      "contact_details": { "name": "Evelyn Wright", "email": "evelyn.wright@nws.com.au", "primary_phone": "0433444557" },
+      "organisation_association": { "role": "Responsible Person", "position": "Head of Operations", "start_date": "01 Jul 2021" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10075",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00141",
+      "associated_entity_name": "National Water Solutions - Corporate HQ",
+      "contact_details": { "name": "Noah Adams", "email": "noah.adams@nws.com.au", "primary_phone": "0433444558" },
+      "organisation_association": { "role": "Point of Contact", "position": "Office Manager", "start_date": "01 Aug 2022" },
+      "contact_purpose": "Administration Contact, Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10076",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00142",
+      "associated_entity_name": "Surveying Office - Sydney",
+      "contact_details": { "name": "William Turner", "email": "william.turner@ncsurveying.com.au", "primary_phone": "0444555668" },
+      "organisation_association": { "role": "Responsible Person", "position": "Senior Surveyor", "start_date": "01 Feb 2023" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10077",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00142",
+      "associated_entity_name": "Surveying Office - Sydney",
+      "contact_details": { "name": "Mia Phillips", "email": "mia.phillips@ncsurveying.com.au", "primary_phone": "0444555669" },
+      "organisation_association": { "role": "Point of Contact", "position": "Survey Technician", "start_date": "01 Feb 2023" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10078",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00143",
+      "associated_entity_name": "Surveying Office - Melbourne",
+      "contact_details": { "name": "James Campbell", "email": "james.campbell@ncsurveying.com.au", "primary_phone": "0444555670" },
+      "organisation_association": { "role": "Responsible Person", "position": "Lead Surveyor (VIC)", "start_date": "01 Mar 2023" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10079",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00143",
+      "associated_entity_name": "Surveying Office - Melbourne",
+      "contact_details": { "name": "Isabella Evans", "email": "isabella.evans@ncsurveying.com.au", "primary_phone": "0444555671" },
+      "organisation_association": { "role": "Point of Contact", "position": "Office Administrator", "start_date": "01 Mar 2023" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10080",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00144",
+      "associated_entity_name": "Surveying Office - Brisbane",
+      "contact_details": { "name": "Benjamin Parker", "email": "benjamin.parker@ncsurveying.com.au", "primary_phone": "0444555672" },
+      "organisation_association": { "role": "Responsible Person", "position": "Lead Surveyor (QLD)", "start_date": "01 Apr 2023" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10081",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00144",
+      "associated_entity_name": "Surveying Office - Brisbane",
+      "contact_details": { "name": "Amelia Edwards", "email": "amelia.edwards@ncsurveying.com.au", "primary_phone": "0444555673" },
+      "organisation_association": { "role": "Point of Contact", "position": "Draftsperson", "start_date": "01 Apr 2023" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10082",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00145",
+      "associated_entity_name": "Perth Metro Survey Base",
+      "contact_details": { "name": "Henry Collins", "email": "henry.collins@ncsurveying.com.au", "primary_phone": "0444555674" },
+      "organisation_association": { "role": "Responsible Person", "position": "State Manager (WA)", "start_date": "01 May 2023" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10083",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00145",
+      "associated_entity_name": "Perth Metro Survey Base",
+      "contact_details": { "name": "Sofia Stewart", "email": "sofia.stewart@ncsurveying.com.au", "primary_phone": "0444555675" },
+      "organisation_association": { "role": "Point of Contact", "position": "Field Coordinator", "start_date": "01 May 2023" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10084",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00146",
+      "associated_entity_name": "Adelaide North Branch",
+      "contact_details": { "name": "Alexander Morris", "email": "alexander.morris@ncsurveying.com.au", "primary_phone": "0444555676" },
+      "organisation_association": { "role": "Responsible Person", "position": "Branch Manager", "start_date": "01 Jun 2023" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10085",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00146",
+      "associated_entity_name": "Adelaide North Branch",
+      "contact_details": { "name": "Evelyn Rogers", "email": "evelyn.rogers@ncsurveying.com.au", "primary_phone": "0444555677" },
+      "organisation_association": { "role": "Point of Contact", "position": "Office Administrator", "start_date": "01 Jun 2023" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10086",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00147",
+      "associated_entity_name": "Hobart Central Office",
+      "contact_details": { "name": "Daniel Reed", "email": "daniel.reed@ncsurveying.com.au", "primary_phone": "0444555678" },
+      "organisation_association": { "role": "Responsible Person", "position": "State Manager (TAS)", "start_date": "01 Jul 2023" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10087",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00147",
+      "associated_entity_name": "Hobart Central Office",
+      "contact_details": { "name": "Aria Cook", "email": "aria.cook@ncsurveying.com.au", "primary_phone": "0444555679" },
+      "organisation_association": { "role": "Point of Contact", "position": "Survey Assistant", "start_date": "01 Jul 2023" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10088",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00148",
+      "associated_entity_name": "Canberra Civic Projects",
+      "contact_details": { "name": "Joseph Morgan", "email": "joseph.morgan@ncsurveying.com.au", "primary_phone": "0444555680" },
+      "organisation_association": { "role": "Responsible Person", "position": "Project Surveyor", "start_date": "01 Aug 2023" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10089",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00148",
+      "associated_entity_name": "Canberra Civic Projects",
+      "contact_details": { "name": "Scarlett Bell", "email": "scarlett.bell@ncsurveying.com.au", "primary_phone": "0444555681" },
+      "organisation_association": { "role": "Point of Contact", "position": "Project Administrator", "start_date": "01 Aug 2023" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10090",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00149",
+      "associated_entity_name": "Darwin Operations Hub",
+      "contact_details": { "name": "David Bailey", "email": "david.bailey@ncsurveying.com.au", "primary_phone": "0444555682" },
+      "organisation_association": { "role": "Responsible Person", "position": "Regional Manager (NT)", "start_date": "01 Sep 2023" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10091",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00149",
+      "associated_entity_name": "Darwin Operations Hub",
+      "contact_details": { "name": "Penelope Rivera", "email": "penelope.rivera@ncsurveying.com.au", "primary_phone": "0444555683" },
+      "organisation_association": { "role": "Point of Contact", "position": "Office Coordinator", "start_date": "01 Sep 2023" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-10092",
+      "contact_record_type": "Responsible Person",
+      "associated_entity_id": "BRCHO-00150",
+      "associated_entity_name": "Cairns Field Base",
+      "contact_details": { "name": "Michael Gray", "email": "michael.gray@ncsurveying.com.au", "primary_phone": "0444555684" },
+      "organisation_association": { "role": "Responsible Person", "position": "Field Supervisor", "start_date": "01 Oct 2023" },
+      "contact_purpose": "Primary Contact"
+    },
+    {
+      "integration_id": "CRL-10093",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00150",
+      "associated_entity_name": "Cairns Field Base",
+      "contact_details": { "name": "Layla Hughes", "email": "layla.hughes@ncsurveying.com.au", "primary_phone": "0444555685" },
+      "organisation_association": { "role": "Point of Contact", "position": "Field Assistant", "start_date": "01 Oct 2023" },
+      "contact_purpose": "Secondary Contact"
+    },
+    {
+      "integration_id": "CRL-11001",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00120",
+      "associated_entity_name": "Pavement Depot - North Sydney",
+      "contact_details": { "name": "Olivia Chen", "email": "olivia.chen.ns@npsolutions.com.au", "primary_phone": "0412333005" },
+      "organisation_association": { "role": "Point of Contact", "position": "Finance Clerk", "start_date": "19 Aug 2023" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11002",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00120",
+      "associated_entity_name": "Pavement Depot - North Sydney",
+      "contact_details": { "name": "Liam Scott", "email": "liam.scott.ns@npsolutions.com.au", "primary_phone": "0412333006" },
+      "organisation_association": { "role": "Point of Contact", "position": "Safety Officer", "start_date": "20 Aug 2023" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11003",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00121",
+      "associated_entity_name": "Pavement Depot - Parramatta",
+      "contact_details": { "name": "Emma Roberts", "email": "emma.roberts.parra@npsolutions.com.au", "primary_phone": "0412333007" },
+      "organisation_association": { "role": "Point of Contact", "position": "Accounts Payable", "start_date": "02 Feb 2022" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11004",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00121",
+      "associated_entity_name": "Pavement Depot - Parramatta",
+      "contact_details": { "name": "Noah Phillips", "email": "noah.phillips.parra@npsolutions.com.au", "primary_phone": "0412333008" },
+      "organisation_association": { "role": "Point of Contact", "position": "Compliance Assistant", "start_date": "03 Feb 2022" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11005",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00122",
+      "associated_entity_name": "Pavement Depot - Melbourne CBD",
+      "contact_details": { "name": "Ava Campbell", "email": "ava.campbell.melb@npsolutions.com.au", "primary_phone": "0412555005" },
+      "organisation_association": { "role": "Point of Contact", "position": "Finance Officer", "start_date": "02 Nov 2022" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11006",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00122",
+      "associated_entity_name": "Pavement Depot - Melbourne CBD",
+      "contact_details": { "name": "William Evans", "email": "william.evans.melb@npsolutions.com.au", "primary_phone": "0412555006" },
+      "organisation_association": { "role": "Point of Contact", "position": "Site Auditor", "start_date": "03 Nov 2022" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11007",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00123",
+      "associated_entity_name": "Pavement Depot - Dandenong South",
+      "contact_details": { "name": "Isabella Garcia", "email": "isabella.garcia.dand@npsolutions.com.au", "primary_phone": "0412555007" },
+      "organisation_association": { "role": "Point of Contact", "position": "Accounts Clerk", "start_date": "02 Jun 2023" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11008",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00123",
+      "associated_entity_name": "Pavement Depot - Dandenong South",
+      "contact_details": { "name": "James Martinez", "email": "james.martinez.dand@npsolutions.com.au", "primary_phone": "0412555008" },
+      "organisation_association": { "role": "Point of Contact", "position": "Safety Coordinator", "start_date": "03 Jun 2023" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11009",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00124",
+      "associated_entity_name": "Pavement Depot - Brisbane Northern Suburbs",
+      "contact_details": { "name": "Sophia Robinson", "email": "sophia.robinson.bne@npsolutions.com.au", "primary_phone": "0412777005" },
+      "organisation_association": { "role": "Point of Contact", "position": "Finance Assistant", "start_date": "02 Sep 2023" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11010",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00124",
+      "associated_entity_name": "Pavement Depot - Brisbane Northern Suburbs",
+      "contact_details": { "name": "Logan Clark", "email": "logan.clark.bne@npsolutions.com.au", "primary_phone": "0412777006" },
+      "organisation_association": { "role": "Point of Contact", "position": "Compliance Officer", "start_date": "03 Sep 2023" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11011",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00125",
+      "associated_entity_name": "Gold Coast Regional Office",
+      "contact_details": { "name": "Mia Lewis", "email": "mia.lewis.gc@npsolutions.com.au", "primary_phone": "0412777007" },
+      "organisation_association": { "role": "Point of Contact", "position": "Accounts Administrator", "start_date": "02 Oct 2023" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11012",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00125",
+      "associated_entity_name": "Gold Coast Regional Office",
+      "contact_details": { "name": "Benjamin Walker", "email": "benjamin.walker.gc@npsolutions.com.au", "primary_phone": "0412777008" },
+      "organisation_association": { "role": "Point of Contact", "position": "Compliance Clerk", "start_date": "03 Oct 2023" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11013",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00126",
+      "associated_entity_name": "Adelaide Operations Centre",
+      "contact_details": { "name": "Amelia Hall", "email": "amelia.hall.adl@npsolutions.com.au", "primary_phone": "0413111003" },
+      "organisation_association": { "role": "Point of Contact", "position": "Finance Manager", "start_date": "02 Nov 2023" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11014",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00126",
+      "associated_entity_name": "Adelaide Operations Centre",
+      "contact_details": { "name": "Elijah Allen", "email": "elijah.allen.adl@npsolutions.com.au", "primary_phone": "0413111004" },
+      "organisation_association": { "role": "Point of Contact", "position": "Compliance Coordinator", "start_date": "03 Nov 2023" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11015",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00127",
+      "associated_entity_name": "Canberra Capital Works Site",
+      "contact_details": { "name": "Harper Young", "email": "harper.young.cbr@npsolutions.com.au", "primary_phone": "0414222003" },
+      "organisation_association": { "role": "Point of Contact", "position": "Accounts Officer", "start_date": "02 Dec 2023" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11016",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00127",
+      "associated_entity_name": "Canberra Capital Works Site",
+      "contact_details": { "name": "Lucas King", "email": "lucas.king.cbr@npsolutions.com.au", "primary_phone": "0414222004" },
+      "organisation_association": { "role": "Point of Contact", "position": "Safety Officer", "start_date": "03 Dec 2023" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11017",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00128",
+      "associated_entity_name": "Rail Works Depot - Western Sydney",
+      "contact_details": { "name": "Evelyn Wright", "email": "evelyn.wright.ws@natrail.com.au", "primary_phone": "0411888009" },
+      "organisation_association": { "role": "Point of Contact", "position": "Finance Clerk", "start_date": "02 Jan 2023" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11018",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00128",
+      "associated_entity_name": "Rail Works Depot - Western Sydney",
+      "contact_details": { "name": "Henry Scott", "email": "henry.scott.ws@natrail.com.au", "primary_phone": "0411888010" },
+      "organisation_association": { "role": "Point of Contact", "position": "Compliance Assistant", "start_date": "03 Jan 2023" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11019",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00129",
+      "associated_entity_name": "Rail Works Depot - Newcastle",
+      "contact_details": { "name": "Aria Green", "email": "aria.green.nc@natrail.com.au", "primary_phone": "0411888011" },
+      "organisation_association": { "role": "Point of Contact", "position": "Accounts Officer", "start_date": "02 Mar 2023" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11020",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00129",
+      "associated_entity_name": "Rail Works Depot - Newcastle",
+      "contact_details": { "name": "Jack Adams", "email": "jack.adams.nc@natrail.com.au", "primary_phone": "0411888012" },
+      "organisation_association": { "role": "Point of Contact", "position": "Safety Representative", "start_date": "03 Mar 2023" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11021",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00130",
+      "associated_entity_name": "South Brisbane Rail Yard",
+      "contact_details": { "name": "Zoe Baker", "email": "zoe.baker@natrail.com.au", "primary_phone": "0411888013" },
+      "organisation_association": { "role": "Point of Contact", "position": "Finance Administrator", "start_date": "06 Apr 2022" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11022",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00130",
+      "associated_entity_name": "South Brisbane Rail Yard",
+      "contact_details": { "name": "Leo Nelson", "email": "leo.nelson@natrail.com.au", "primary_phone": "0411888014" },
+      "organisation_association": { "role": "Point of Contact", "position": "Compliance Officer", "start_date": "07 Apr 2022" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11023",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00131",
+      "associated_entity_name": "Urban Renewal Office - Barangaroo",
+      "contact_details": { "name": "Mila Carter", "email": "mila.carter@nur.com.au", "primary_phone": "0422333466" },
+      "organisation_association": { "role": "Point of Contact", "position": "Accounts Payable", "start_date": "02 Apr 2022" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11024",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00131",
+      "associated_entity_name": "Urban Renewal Office - Barangaroo",
+      "contact_details": { "name": "Owen Mitchell", "email": "owen.mitchell@nur.com.au", "primary_phone": "0422333467" },
+      "organisation_association": { "role": "Point of Contact", "position": "Safety Advisor", "start_date": "03 Apr 2022" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11025",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00132",
+      "associated_entity_name": "Urban Renewal Office - Melbourne Docklands",
+      "contact_details": { "name": "Stella Perez", "email": "stella.perez@nur.com.au", "primary_phone": "0422333468" },
+      "organisation_association": { "role": "Point of Contact", "position": "Finance Clerk", "start_date": "02 May 2022" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11026",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00132",
+      "associated_entity_name": "Urban Renewal Office - Melbourne Docklands",
+      "contact_details": { "name": "Levi Roberts", "email": "levi.roberts@nur.com.au", "primary_phone": "0422333469" },
+      "organisation_association": { "role": "Point of Contact", "position": "Compliance Administrator", "start_date": "03 May 2022" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11027",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00133",
+      "associated_entity_name": "Urban Renewal Office - Brisbane Riverfront",
+      "contact_details": { "name": "Hazel Turner", "email": "hazel.turner@nur.com.au", "primary_phone": "0422333470" },
+      "organisation_association": { "role": "Point of Contact", "position": "Accounts Manager", "start_date": "02 Jun 2022" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11028",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00133",
+      "associated_entity_name": "Urban Renewal Office - Brisbane Riverfront",
+      "contact_details": { "name": "Caleb Phillips", "email": "caleb.phillips@nur.com.au", "primary_phone": "0422333471" },
+      "organisation_association": { "role": "Point of Contact", "position": "Compliance Officer", "start_date": "03 Jun 2022" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11029",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00134",
+      "associated_entity_name": "Northbridge WA Projects",
+      "contact_details": { "name": "Aurora Campbell", "email": "aurora.campbell@nur.com.au", "primary_phone": "0422333472" },
+      "organisation_association": { "role": "Point of Contact", "position": "Finance Officer", "start_date": "02 Jul 2022" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11030",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00134",
+      "associated_entity_name": "Northbridge WA Projects",
+      "contact_details": { "name": "Nathan Evans", "email": "nathan.evans@nur.com.au", "primary_phone": "0422333473" },
+      "organisation_association": { "role": "Point of Contact", "position": "Compliance Assistant", "start_date": "03 Jul 2022" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11031",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00135",
+      "associated_entity_name": "Inner South Adelaide Works",
+      "contact_details": { "name": "Lillian Edwards", "email": "lillian.edwards@nur.com.au", "primary_phone": "0422333474" },
+      "organisation_association": { "role": "Point of Contact", "position": "Accounts Clerk", "start_date": "02 Aug 2022" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11032",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00135",
+      "associated_entity_name": "Inner South Adelaide Works",
+      "contact_details": { "name": "Ryan Collins", "email": "ryan.collins@nur.com.au", "primary_phone": "0422333475" },
+      "organisation_association": { "role": "Point of Contact", "position": "Safety Officer", "start_date": "03 Aug 2022" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11033",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00136",
+      "associated_entity_name": "Wollongong Hub",
+      "contact_details": { "name": "Addison Stewart", "email": "addison.stewart@nur.com.au", "primary_phone": "0422333476" },
+      "organisation_association": { "role": "Point of Contact", "position": "Finance Administrator", "start_date": "02 Sep 2022" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11034",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00136",
+      "associated_entity_name": "Wollongong Hub",
+      "contact_details": { "name": "Isaac Morris", "email": "isaac.morris@nur.com.au", "primary_phone": "0422333477" },
+      "organisation_association": { "role": "Point of Contact", "position": "Compliance Coordinator", "start_date": "03 Sep 2022" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11035",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00137",
+      "associated_entity_name": "Townsville Central Office",
+      "contact_details": { "name": "Brooklyn Rogers", "email": "brooklyn.rogers@nur.com.au", "primary_phone": "0422333478" },
+      "organisation_association": { "role": "Point of Contact", "position": "Accounts Officer", "start_date": "02 Oct 2022" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11036",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00137",
+      "associated_entity_name": "Townsville Central Office",
+      "contact_details": { "name": "Miles Reed", "email": "miles.reed@nur.com.au", "primary_phone": "0422333479" },
+      "organisation_association": { "role": "Point of Contact", "position": "Safety Advisor", "start_date": "03 Oct 2022" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11037",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00138",
+      "associated_entity_name": "Geelong Urban Renewal Project",
+      "contact_details": { "name": "Paisley Cook", "email": "paisley.cook@nur.com.au", "primary_phone": "0422333480" },
+      "organisation_association": { "role": "Point of Contact", "position": "Finance Clerk", "start_date": "02 Nov 2022" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11038",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00138",
+      "associated_entity_name": "Geelong Urban Renewal Project",
+      "contact_details": { "name": "Christian Morgan", "email": "christian.morgan@nur.com.au", "primary_phone": "0422333481" },
+      "organisation_association": { "role": "Point of Contact", "position": "Compliance Assistant", "start_date": "03 Nov 2022" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11039",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00139",
+      "associated_entity_name": "Darwin CBD Projects",
+      "contact_details": { "name": "Skylar Bell", "email": "skylar.bell@nur.com.au", "primary_phone": "0422333482" },
+      "organisation_association": { "role": "Point of Contact", "position": "Accounts Payable", "start_date": "02 Dec 2022" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11040",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00139",
+      "associated_entity_name": "Darwin CBD Projects",
+      "contact_details": { "name": "Jaxon Murphy", "email": "jaxon.murphy@nur.com.au", "primary_phone": "0422333483" },
+      "organisation_association": { "role": "Point of Contact", "position": "Safety Officer", "start_date": "03 Dec 2022" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11041",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00140",
+      "associated_entity_name": "Hobart Waterfront Office",
+      "contact_details": { "name": "Nova Bailey", "email": "nova.bailey@nur.com.au", "primary_phone": "0422333484" },
+      "organisation_association": { "role": "Point of Contact", "position": "Finance Administrator", "start_date": "02 Jan 2023" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11042",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00140",
+      "associated_entity_name": "Hobart Waterfront Office",
+      "contact_details": { "name": "Asher Rivera", "email": "asher.rivera@nur.com.au", "primary_phone": "0422333485" },
+      "organisation_association": { "role": "Point of Contact", "position": "Compliance Coordinator", "start_date": "03 Jan 2023" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11043",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00141",
+      "associated_entity_name": "National Water Solutions - Corporate HQ",
+      "contact_details": { "name": "Genesis Cooper", "email": "genesis.cooper@nws.com.au", "primary_phone": "0433444559" },
+      "organisation_association": { "role": "Point of Contact", "position": "Finance Officer", "start_date": "02 Aug 2022" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11044",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00141",
+      "associated_entity_name": "National Water Solutions - Corporate HQ",
+      "contact_details": { "name": "Xavier Richardson", "email": "xavier.richardson@nws.com.au", "primary_phone": "0433444560" },
+      "organisation_association": { "role": "Point of Contact", "position": "Compliance Assistant", "start_date": "03 Aug 2022" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11045",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00142",
+      "associated_entity_name": "Surveying Office - Sydney",
+      "contact_details": { "name": "Willow Cox", "email": "willow.cox@ncsurveying.com.au", "primary_phone": "0444555686" },
+      "organisation_association": { "role": "Point of Contact", "position": "Accounts Clerk", "start_date": "02 Feb 2023" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11046",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00142",
+      "associated_entity_name": "Surveying Office - Sydney",
+      "contact_details": { "name": "Josiah Howard", "email": "josiah.howard@ncsurveying.com.au", "primary_phone": "0444555687" },
+      "organisation_association": { "role": "Point of Contact", "position": "Safety Officer", "start_date": "03 Feb 2023" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11047",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00143",
+      "associated_entity_name": "Surveying Office - Melbourne",
+      "contact_details": { "name": "Everly Ward", "email": "everly.ward@ncsurveying.com.au", "primary_phone": "0444555688" },
+      "organisation_association": { "role": "Point of Contact", "position": "Finance Administrator", "start_date": "02 Mar 2023" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11048",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00143",
+      "associated_entity_name": "Surveying Office - Melbourne",
+      "contact_details": { "name": "Julian Torres", "email": "julian.torres@ncsurveying.com.au", "primary_phone": "0444555689" },
+      "organisation_association": { "role": "Point of Contact", "position": "Compliance Coordinator", "start_date": "03 Mar 2023" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11049",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00144",
+      "associated_entity_name": "Surveying Office - Brisbane",
+      "contact_details": { "name": "Kayla Peterson", "email": "kayla.peterson@ncsurveying.com.au", "primary_phone": "0444555690" },
+      "organisation_association": { "role": "Point of Contact", "position": "Accounts Officer", "start_date": "02 Apr 2023" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11050",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00144",
+      "associated_entity_name": "Surveying Office - Brisbane",
+      "contact_details": { "name": "Elias Gray", "email": "elias.gray@ncsurveying.com.au", "primary_phone": "0444555691" },
+      "organisation_association": { "role": "Point of Contact", "position": "Safety Advisor", "start_date": "03 Apr 2023" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11051",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00145",
+      "associated_entity_name": "Perth Metro Survey Base",
+      "contact_details": { "name": "Adeline Ramirez", "email": "adeline.ramirez@ncsurveying.com.au", "primary_phone": "0444555692" },
+      "organisation_association": { "role": "Point of Contact", "position": "Finance Clerk", "start_date": "02 May 2023" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11052",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00145",
+      "associated_entity_name": "Perth Metro Survey Base",
+      "contact_details": { "name": "Aaron James", "email": "aaron.james@ncsurveying.com.au", "primary_phone": "0444555693" },
+      "organisation_association": { "role": "Point of Contact", "position": "Compliance Assistant", "start_date": "03 May 2023" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11053",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00146",
+      "associated_entity_name": "Adelaide North Branch",
+      "contact_details": { "name": "Gianna Watson", "email": "gianna.watson@ncsurveying.com.au", "primary_phone": "0444555694" },
+      "organisation_association": { "role": "Point of Contact", "position": "Accounts Payable", "start_date": "02 Jun 2023" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11054",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00146",
+      "associated_entity_name": "Adelaide North Branch",
+      "contact_details": { "name": "Robert Brooks", "email": "robert.brooks@ncsurveying.com.au", "primary_phone": "0444555695" },
+      "organisation_association": { "role": "Point of Contact", "position": "Safety Officer", "start_date": "03 Jun 2023" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11055",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00147",
+      "associated_entity_name": "Hobart Central Office",
+      "contact_details": { "name": "Isabelle Kelly", "email": "isabelle.kelly@ncsurveying.com.au", "primary_phone": "0444555696" },
+      "organisation_association": { "role": "Point of Contact", "position": "Finance Administrator", "start_date": "02 Jul 2023" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11056",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00147",
+      "associated_entity_name": "Hobart Central Office",
+      "contact_details": { "name": "Lincoln Sanders", "email": "lincoln.sanders@ncsurveying.com.au", "primary_phone": "0444555697" },
+      "organisation_association": { "role": "Point of Contact", "position": "Compliance Coordinator", "start_date": "03 Jul 2023" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11057",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00148",
+      "associated_entity_name": "Canberra Civic Projects",
+      "contact_details": { "name": "Eliana Price", "email": "eliana.price@ncsurveying.com.au", "primary_phone": "0444555698" },
+      "organisation_association": { "role": "Point of Contact", "position": "Accounts Officer", "start_date": "02 Aug 2023" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11058",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00148",
+      "associated_entity_name": "Canberra Civic Projects",
+      "contact_details": { "name": "Adam Bennett", "email": "adam.bennett@ncsurveying.com.au", "primary_phone": "0444555699" },
+      "organisation_association": { "role": "Point of Contact", "position": "Safety Advisor", "start_date": "03 Aug 2023" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11059",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00149",
+      "associated_entity_name": "Darwin Operations Hub",
+      "contact_details": { "name": "Maria Wood", "email": "maria.wood@ncsurveying.com.au", "primary_phone": "0444555700" },
+      "organisation_association": { "role": "Point of Contact", "position": "Finance Clerk", "start_date": "02 Sep 2023" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11060",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00149",
+      "associated_entity_name": "Darwin Operations Hub",
+      "contact_details": { "name": "Connor Barnes", "email": "connor.barnes@ncsurveying.com.au", "primary_phone": "0444555701" },
+      "organisation_association": { "role": "Point of Contact", "position": "Compliance Assistant", "start_date": "03 Sep 2023" },
+      "contact_purpose": "Compliance Contact"
+    },
+    {
+      "integration_id": "CRL-11061",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00150",
+      "associated_entity_name": "Cairns Field Base",
+      "contact_details": { "name": "Clara Ross", "email": "clara.ross@ncsurveying.com.au", "primary_phone": "0444555702" },
+      "organisation_association": { "role": "Point of Contact", "position": "Accounts Payable", "start_date": "02 Oct 2023" },
+      "contact_purpose": "Finance Contact"
+    },
+    {
+      "integration_id": "CRL-11062",
+      "contact_record_type": "Point of Contact",
+      "associated_entity_id": "BRCHO-00150",
+      "associated_entity_name": "Cairns Field Base",
+      "contact_details": { "name": "Jeremiah Henderson", "email": "jeremiah.henderson@ncsurveying.com.au", "primary_phone": "0444555703" },
+      "organisation_association": { "role": "Point of Contact", "position": "Safety Officer", "start_date": "03 Oct 2023" },
+      "contact_purpose": "Compliance Contact"
+    }
+  ]
+}

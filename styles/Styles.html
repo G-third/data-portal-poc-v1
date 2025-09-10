@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIQM Gateway</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@900&family=Sintony:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="niqm-styles.css">
+
+</head>
+<body>
+
+    <header class="header" id="main-header">
+        <div class="container">
+            <div class="header-top-row">
+                <div class="header-branding">NIQM Gateway</div>
+                <div class="header-search">
+                    <i class="bi bi-search"></i>
+                    <input type="text" placeholder="Search Cases, Sites, Reports...">
+                </div>
+                <div class="global-elements">
+                    <a href="#" title="Notifications"><i class="bi bi-bell-fill"></i></a>
+                    <a href="#" title="Settings"><i class="bi bi-gear-fill"></i></a>
+                    <a href="#" title="Profile" class="user-profile">
+                        <i class="bi bi-person-circle"></i>
+                        <span>Al</span>
+                    </a>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#" class="active">Dashboard</a></li>
+                    <li><a href="#">Compliance & Operations</a></li>
+                    <li><a href="#">Site Management</a></li>
+                    <li><a href="#">User Management</a></li>
+                    <li><a href="#">Reports</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="content">
+        <div class="container">
+            <div class="text-content-wrapper">
+                <h1>Dashboard</h1>
+                <p>This is a sample paragraph demonstrating the body text style. Welcome to the NIQM Gateway, the primary digital interface for all Business-to-Government (B2G) interactions. For more information, please <a href="#">review the official documentation</a>. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            </div>
+            
+            <hr>
+            
+            <h1 class="bigspacer">Base Styles</h1>
+            <div class="text-content-wrapper">
+                <p>This section demonstrates the core visual elements defined in the baseline CSS, including all fonts, colours, and interactive components.</p>
+            </div>
+
+            <div class="style-guide-section">
+                <h2 class="style-guide-heading">Colours</h2>
+                <div class="swatch-grid">
+                    <div class="swatch"><div class="swatch-color" style="background-color: var(--color-accent-yellow);"></div><div class="swatch-info"><b>Accent Yellow</b><br>#FFD700</div></div>
+                    <div class="swatch"><div class="swatch-color" style="background-color: var(--color-black);"></div><div class="swatch-info"><b>Black</b><br>#000000</div></div>
+                    <div class="swatch"><div class="swatch-color" style="background-color: var(--color-white);"></div><div class="swatch-info"><b>White</b><br>#FFFFFF</div></div>
+                    <div class="swatch"><div class="swatch-color" style="background-color: var(--color-text-secondary);"></div><div class="swatch-info"><b>Text Secondary</b><br>#212529</div></div>
+                    <div class="swatch"><div class="swatch-color" style="background-color: var(--color-success);"></div><div class="swatch-info"><b>Success</b><br>#198754</div></div>
+                    <div class="swatch"><div class="swatch-color" style="background-color: var(--color-warning);"></div><div class="swatch-info"><b>Warning</b><br>#C46100</div></div>
+                    <div class="swatch"><div class="swatch-color" style="background-color: var(--color-danger);"></div><div class="swatch-info"><b>Danger</b><br>#B02A37</div></div>
+                    <div class="swatch"><div class="swatch-color" style="background-color: var(--color-info);"></div><div class="swatch-info"><b>Info</b><br>#4A4A4A</div></div>
+                </div>
+            </div>
+
+            <div class="style-guide-section">
+                <h2 class="style-guide-heading">Typography</h2>
+                <div class="text-content-wrapper">
+                    <div class="font-demo" style="font-size: var(--font-size-xxl); font-weight: var(--font-weight-bold);">XX-Large Bold (64px)</div>
+                    <div class="font-demo" style="font-size: var(--font-size-xl); font-weight: var(--font-weight-bold);">X-Large Bold (40px)</div>
+                    <div class="font-demo" style="font-size: var(--font-size-lg); font-weight: var(--font-weight-bold);">Large Bold (28px)</div>
+                    <div class="font-demo" style="font-size: var(--font-size-md); font-weight: var(--font-weight-bold);">Medium Bold (22px)</div>
+                    <div class="font-demo" style="font-size: var(--font-size-base); font-weight: var(--font-weight-bold);">Base Bold (18px)</div>
+                    <div class="font-demo" style="font-size: var(--font-size-base); font-weight: var(--font-weight-regular);">Base Regular (18px)</div>
+                    <div class="font-demo" style="font-size: var(--font-size-sm); font-weight: var(--font-weight-regular);">Small Regular (16px)</div>
+                    <div class="font-demo" style="font-size: var(--font-size-xs); font-weight: var(--font-weight-regular);">Extra Small Regular (14px)</div>
+                    <div class="font-demo" style="font-size: var(--font-size-xxs); font-weight: var(--font-weight-regular);">XX-Small Regular (12px)</div>
+                </div>
+            </div>
+<h1 class="bigspacer">Components</h1>
+
+            <div class="style-guide-section">
+                <h2 class="style-guide-heading">Content Cards</h2>
+                <div class="row">
+                    <div class="col">
+                        <a href="#" class="content-card">
+                            <h3>View Active Cases</h3>
+                            <h4>Track ongoing compliance cases</h4>
+                            <p>Access a detailed list of all open cases, review correspondence, and upload required documentation for government review.</p>
+                        </a>
+                    </div>
+                    <div class="col">
+                         <a href="#" class="content-card">
+                            <h3>Submit New Report</h3>
+                            <h4>Lodge financial or QA reports</h4>
+                            <p>Use our guided forms to submit quarterly financial disclosures or quality assurance documentation for your projects.</p>
+                        </a>
+                    </div>
+                    <div class="col">
+                         <a href="#" class="content-card">
+                            <h3>Manage Sites</h3>
+                            <h4>Oversee your accredited companies</h4>
+                            <p>View the full list of your accredited companies and their affiliated partners within the NIQM ecosystem.</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="style-guide-section">
+                <h2 class="style-guide-heading">Buttons</h2>
+                <div class="text-content-wrapper" style="display: flex; flex-wrap: wrap; gap: var(--space-16); align-items: flex-start;">
+                    <button class="btn btn-primary">Primary Action</button>
+                    <button class="btn btn-secondary">Secondary Action</button>
+                    <button class="btn btn-primary">Download<i class="bi bi-download"></i></button>
+                </div>
+            </div>
+            
+            <div class="style-guide-section">
+                <h2 class="style-guide-heading">Form Inputs & Variants</h2>
+                <div class="text-content-wrapper" style="display: flex; flex-direction: column; gap: var(--space-32);">
+                    <div class="form-group">
+                        <label for="text-input-mandatory" class="form-label"><span class="mandatory-asterisk">*</span>Mandatory Field</label>
+                        <input type="text" id="text-input-mandatory" class="form-input" placeholder="Placeholder Text">
+                    </div>
+                    <div class="form-group">
+                        <label for="text-input-helper" class="form-label">Field with Helper Text</label>
+                        <input type="text" id="text-input-helper" class="form-input" placeholder="Placeholder Text">
+                        <p class="form-helper-text">The project code must be exactly 8 characters long.</p>
+                    </div>
+                    <div class="form-group">
+                        <label for="text-input-error" class="form-label">Error State</label>
+                        <input type="text" id="text-input-error" class="form-input is-error" value="Invalid Entry">
+                        <p class="form-error-text">This field is required and cannot be empty.</p>
+                    </div>
+                     <div class="form-group">
+                        <label for="select-input" class="form-label">Select Input <i class="bi bi-info-circle-fill"></i><span class="tooltip">This is a tooltip with more information.</span></label>
+                        <div class="form-select-wrapper">
+                            <select id="select-input" class="form-select">
+                                <option>Please select an option...</option>
+                                <option>Option One</option>
+                                <option>Option Two</option>
+                                <option>Option Three</option>
+                            </select>
+                            <i class="bi bi-chevron-down"></i>
+                        </div>
+                    </div>
+                     <div class="form-group">
+                        <label for="text-area" class="form-label">Text Area</label>
+                        <textarea id="text-area" class="form-textarea" placeholder="Enter details here..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Selection Controls</label>
+                        <div class="form-check-group">
+                            <input type="checkbox" id="check1" class="form-check"><label for="check1" class="form-check-label">Checkbox Option 1</label>
+                        </div>
+                        <div class="form-check-group">
+                            <input type="checkbox" id="check2" class="form-check" checked><label for="check2" class="form-check-label">Checkbox Option 2 (Checked)</label>
+                        </div>
+                         <div class="form-check-group">
+                            <input type="checkbox" id="check3" class="form-check"><label for="check3" class="form-check-label">Checkbox Option 3</label>
+                        </div>
+                        <div class="form-check-group">
+                            <input type="checkbox" id="check4" class="form-check"><label for="check4" class="form-check-label">Checkbox Option 4</label>
+                        </div>
+                         <div class="form-check-group">
+                            <input type="checkbox" id="check5" class="form-check"><label for="check5" class="form-check-label">Checkbox Option 5</label>
+                        </div>
+                        <div class="form-check-group">
+                            <input type="checkbox" id="check6" class="form-check"><label for="check6" class="form-check-label">Checkbox Option 6</label>
+                        </div>
+                    </div>
+                     <div class="form-group">
+                        <div class="form-check-group">
+                            <input type="radio" id="radio1" name="radio-group" class="form-check"><label for="radio1" class="form-check-label">Radio Option A</label>
+                        </div>
+                        <div class="form-check-group">
+                            <input type="radio" id="radio2" name="radio-group" class="form-check" checked><label for="radio2" class="form-check-label">Radio Option B (Checked)</label>
+                        </div>
+                         <div class="form-check-group">
+                            <input type="radio" id="radio3" name="radio-group" class="form-check"><label for="radio3" class="form-check-label">Radio Option C</label>
+                        </div>
+                        <div class="form-check-group">
+                            <input type="radio" id="radio4" name="radio-group" class="form-check"><label for="radio4" class="form-check-label">Radio Option D</label>
+                        </div>
+                         <div class="form-check-group">
+                            <input type="radio" id="radio5" name="radio-group" class="form-check"><label for="radio5" class="form-check-label">Radio Option E</label>
+                        </div>
+                        <div class="form-check-group">
+                            <input type="radio" id="radio6" name="radio-group" class="form-check"><label for="radio6" class="form-check-label">Radio Option F</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="style-guide-section">
+                <h2 class="style-guide-heading">Interactive Components</h2>
+                <div class="text-content-wrapper" style="display: flex; flex-direction: column; gap: var(--space-48);">
+                    <div class="accordion-container">
+                        <h4>Accordion</h4>
+                        <div class="accordion">
+                            <div class="accordion-item">
+                                <button class="accordion-header">
+                                    <i class="bi bi-chevron-right"></i>
+                                    <span>Accordion Item #1</span>
+                                </button>
+                                <div class="accordion-content">
+                                    <div class="accordion-content-inner">
+                                        <p>This is the content for the first accordion item. It is hidden by default and appears when the header is clicked. Accordions are useful for progressively disclosing information, keeping the interface clean while providing access to more detailed content when needed.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header">
+                                    <i class="bi bi-chevron-right"></i>
+                                    <span>Accordion Item #2</span>
+                                </button>
+                                <div class="accordion-content">
+                                    <div class="accordion-content-inner">
+                                        <p>This is the content for the second accordion item. It also toggles on click, allowing users to focus on one section at a time without being overwhelmed by a long page of text. Each item operates independently.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tabs-container">
+                        <h4>Tabs</h4>
+                        <div class="tabs">
+                            <nav class="tab-nav">
+                                <button class="tab-link active" data-tab="1">Tab One</button>
+                                <button class="tab-link" data-tab="2">Tab Two</button>
+                                <button class="tab-link" data-tab="3">Tab Three</button>
+                            </nav>
+                            <div class="tab-content active" data-tab="1">
+                                <p>This is the content for Tab One. Clicking another tab will hide this and show the corresponding content. Tabs are ideal for separating content into different sections that a user can switch between, such as different types of data or related topics within a single context.</p>
+                            </div>
+                            <div class="tab-content" data-tab="2">
+                                <p>This is the content for Tab Two. It remains hidden until its corresponding tab button is clicked. This pattern helps to organize content and reduce clutter on the page, improving the overall user experience by presenting information in a structured and manageable way.</p>
+                            </div>
+                            <div class="tab-content" data-tab="3">
+                                <p>This is the content for Tab Three. Each tab panel can contain any type of content, from simple text and images to complex data tables or forms. The active state is clearly indicated to provide strong visual feedback to the user.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="style-guide-section">
+                <h2 class="style-guide-heading">Notifications & Information</h2>
+                <div class="text-content-wrapper" style="display: flex; flex-direction: column; gap: var(--space-16);">
+                    <div class="notification notification-success">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <div class="notification-content">
+                            <p><b>Success:</b> Your financial report for Q3 has been successfully submitted and approved.</p>
+                        </div>
+                    </div>
+                    <div class="notification notification-warning">
+                        <i class="bi bi-exclamation-triangle-fill"></i>
+                        <div class="notification-content">
+                            <p><b>Warning:</b> Your accreditation for National Rail Services is due to expire in 15 days.</p>
+                        </div>
+                    </div>
+                    <div class="notification notification-danger">
+                        <i class="bi bi-x-circle-fill"></i>
+                        <div class="notification-content">
+                            <p><b>Danger:</b> The Quality Assurance submission for project QA-Q3-085 was rejected. Immediate action is required.</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="bi bi-info-circle-fill"></i>
+                        <div class="info-card-content">
+                            <h4>New Feature Available</h4>
+                            <p>You can now generate AI-powered executive summaries for all reports in the Reports section. Click the 'Generate Summary' button to get started.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="footer-logo">NIQM Gateway</div>
+                    <p style="font-size: var(--font-size-xs); margin-top: var(--space-16);">
+                        &copy; 2025 National Infrastructure Quality Management. All rights reserved.
+                    </p>
+                </div>
+                <div class="col footer-links">
+                    <h3>Portal Sections</h3>
+                    <ul>
+                        <li><a href="#">Dashboard</a></li>
+                        <li><a href="#">Compliance & Operations</a></li>
+                        <li><a href="#">Site Management</a></li>
+                    </ul>
+                </div>
+                <div class="col footer-links">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">User Management</a></li>
+                        <li><a href="#">Reports</a></li>
+                        <li><a href="#">System Settings</a></li>
+                    </ul>
+                </div>
+                <div class="col footer-links">
+                    <h3>External NIQM Links</h3>
+                    <ul>
+                        <li><a href="#">NIQM Public Website</a></li>
+                        <li><a href="#">Compliance Standards</a></li>
+                        <li><a href="#">Contact Support</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="portal-scripts.js"></script>
+
+</body>
+</html>

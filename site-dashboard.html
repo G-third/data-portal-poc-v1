@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Dashboard - NIQM Gateway</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@900&family=Sintony:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/niqm-styles.css">
+</head>
+<body>
+    <div id="header"></div>
+    <main class="content">
+        <div class="container">
+            <!-- Row 1: Back Button -->
+            <a href="accredited-company-dashboard.html" id="back-to-acco-btn" class="btn btn-secondary" style="margin-bottom: var(--space-32);"><i class="bi bi-arrow-left"></i> Back to Accredited Company</a>
+            
+            <!-- Row 2: Company Header -->
+            <div class="row" style="margin-top: var(--space-16);">
+                <div class="col">
+                    <div class="text-content-wrapper" style="max-width: none;">
+                        <div style="display: flex; align-items: center; gap: 0; margin-bottom: var(--space-8);">
+                            <div class="entity" style="font-size: var(--font-size-xs);">Site</div>
+                            <div class="pcom" style="font-size: var(--font-size-xs);" id="site-id-badge">BRCH-ID</div>
+                        </div>
+                        <div class="h1box">
+                            <h1 id="site-name">Site Name</h1>
+                            <p id="site-description">Site description will be loaded here.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Accordion for Company Details -->
+            <div class="accordion-item" style="margin-top: var(--space-48);">
+                <button class="accordion-header">
+                    <i class="bi bi-chevron-right"></i>
+                    Site Details
+                </button>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="row" style="align-items: flex-start;">
+                            <div class="col colpaddright" id="business-ops-col">
+                                <!-- Business Operations details will be loaded here by JS -->
+                            </div>
+                            <div class="col" id="business-contact-col">
+                                <!-- Business Contact details will be loaded here by JS -->
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary" style="margin-top: var(--space-24);">Update Site Info</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Key Site Overview Accordion -->
+            <div class="accordion-item" style="margin-top: var(--space-24); margin-bottom: var(--space-64);">
+                <button class="accordion-header">
+                    <i class="bi bi-chevron-right"></i>
+                    Key Site Overview
+                </button>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="row">
+                            <div class="col" style="border-right: 1px solid var(--color-border); padding-bottom: 0;">
+                                <div class="text-content-wrapper" style="max-width: none;">
+                                    <h3 style="font-size: var(--font-size-lg);">Compliance Status</h3>
+                                    <ul style="list-style: none; padding: 0; margin: 0; font-size: var(--font-size-sm);">
+                                        <li style="padding: var(--space-16) 0;">
+                                            <b style="color: var(--color-success);">Fully Compliant:</b> All certifications are current.
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col" style="border-right: 1px solid var(--color-border); padding-bottom: 0;">
+                                <div class="text-content-wrapper" style="max-width: none;">
+                                    <h3 style="font-size: var(--font-size-lg);">Active Issues</h3>
+                                    <ul style="list-style: none; padding: 0; margin: 0; font-size: var(--font-size-sm);">
+                                        <li style="padding: var(--space-16) 0;">
+                                            No active issues reported for this site.
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col" style="padding-bottom: 0;">
+                                <div class="text-content-wrapper" style="max-width: none;">
+                                    <h3 style="font-size: var(--font-size-lg);">Associated Funding</h3>
+                                     <ul style="list-style: none; padding: 0; margin: 0; font-size: var(--font-size-sm);">
+                                        <li style="padding: var(--space-16) 0;">
+                                            <b>Project Grant #PG-2025-45:</b> $1.2M approved for site upgrade.
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contacts Table -->
+            <div>
+                <h2 style="font-size: var(--font-size-lg); margin-bottom: var(--space-24);">Contacts</h2>
+                <div class="filter-bar">
+                    <div class="filter-group">
+                        <label for="contact-filter-name">Search by Name, ID or Position</label>
+                        <input type="text" id="contact-filter-name" class="filter-input" placeholder="e.g., Jane Smith, Manager or CONT-00120">
+                    </div>
+                    <div class="filter-group small">
+                        <label for="contact-filter-role">Filter by Role</label>
+                        <select id="contact-filter-role" class="filter-input"></select>
+                    </div>
+                     <div class="filter-group small">
+                        <label for="contact-filter-purpose">Filter by Purpose</label>
+                        <select id="contact-filter-purpose" class="filter-input"></select>
+                    </div>
+                </div>
+                 <table id="contacts-table" class="data-table">
+                    <thead><tr><th>#</th><th>Contact ID</th><th>Name</th><th>Position</th><th>Role</th><th>Contact Purpose(s)</th><th>Action</th></tr></thead>
+                    <tbody id="contacts-table-body"></tbody>
+                    <tfoot></tfoot>
+                </table>
+            </div>
+        </div>
+    </main>
+    <div id="footer"></div>
+    
+    <script src="js/portal-scripts.js"></script>
+    <script src="js/site-dashboard.js"></script>
+</body>
+</html>

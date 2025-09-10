@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compliance & Operations - NIQM Gateway</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@900&family=Sintony:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/niqm-styles.css">
+
+    <style>
+        /* Additional styles for this page */
+        .case-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: var(--space-24);
+        }
+        .case-table th, .case-table td {
+            padding: var(--space-16);
+            text-align: left;
+            border-bottom: 1px solid var(--color-border);
+            font-size: var(--font-size-sm);
+        }
+        .case-table th {
+            font-weight: var(--font-weight-bold);
+            background-color: var(--color-footer-bg);
+        }
+        .status-badge-table {
+            padding: var(--space-4) var(--space-8);
+            border-radius: 4px;
+            font-size: var(--font-size-xs);
+            font-weight: var(--font-weight-bold);
+            color: var(--color-white);
+            text-transform: uppercase;
+        }
+        .action-card { display: none; } /* Hide cards by default */
+    </style>
+
+
+</head>
+<body>
+    <div id="header"></div>
+    <main class="content">
+        <div class="container">
+            <div id="page-header-container"></div>
+            <!--Row 2-->
+            <div style="margin-top: var(--space-96);" ><h3> Step 1: Select the Company or Site  </h3></div>
+            <div class="row, colpaddleft" style="align-items: flex-start; ">
+                <div class="col">
+                    <div class="row" style="text-align: center;">
+                        <div style="flex: 1 1 50%;">
+                            <label for="level1-select" class="form-label">Select the Company</label>
+                            <div class="form-select-wrapper">
+                                <select id="level1-select" class="form-select"></select>
+                                <i class="bi bi-chevron-down"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row" style= "margin-top: var(--space-32);">
+                        <div id="level2-wrapper" style="flex: 1 1 50%; display: none;">
+                            <label for="level2-select" class="form-label">Select a Site</label>
+                            <div class="form-select-wrapper">
+                                <select id="level2-select" class="form-select"></select>
+                                <i class="bi bi-chevron-down"></i> 
+                            </div>
+                            <p class="form-helper-text"> Optional: Leave this blank to submit for the selected Accredited Company above.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div><h3> Step 2: Start a new submission  </h3></div>
+            <div class="row" style="padding-left: 80px; padding-right: 20px;" >
+                <div id="submission-section" style="display: none;">
+                    <div style="display: flex; gap: var(--space-24); flex-wrap: wrap;" class="">
+
+                        <div id="card-new-company-accreditation" class="action-card" style="display: none; flex: 1 1 180px;">
+                            <a href="#" class="content-card">
+                                <h3>Apply for New Company Accreditation</h3>
+                                <p>Submit an accreditation application for a new company under your parent company.</p>
+                            </a>
+                        </div>
+                        
+                        <div id="card-determination" class="action-card" style="display: none; flex: 1 1 180px;">
+                        <a href="#" class="content-card">
+                            <h3>Request Determination</h3>
+                            <p>Seek an official ruling or change in circumstance.</p>
+                        </a>
+                        </div>
+
+                        <div id="card-financial" class="action-card" style="display: none; flex: 1 1 180px;">
+                        <a href="#" class="content-card">
+                            <h3>Lodge Financial Report</h3>
+                            <p>Submit quarterly or annual financial disclosures.</p>
+                        </a>
+                        </div>
+
+                        <div id="card-quality" class="action-card" style="display: none; flex: 1 1 180px;">
+                        <a href="#" class="content-card">
+                            <h3>Submit Quality Report</h3>
+                            <p>Lodge formal quality indicator reports.</p>
+                        </a>
+                        </div>
+
+                        <div id="card-funding" class="action-card" style="display: none; flex: 1 1 180px;">
+                        <a href="#" class="content-card">
+                            <h3>Funding Requests &amp; Special Allowances</h3>
+                            <p>Request funding or special operational allowances.</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr style="height: 4px; background-color: var(--color-black); border: none; margin-top: var(--space-96); margin-bottom: var(--space-32);">
+            
+        <div class="style-guide-section">
+            <h2 class="style-guide-heading">Current Submissions</h2>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th style="width: 150px; text-align: left">Case ID</th>
+                        <th>Type</th>
+                        <th>Subject</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td  style="width: 150px; text-align: left">C-2025-734</td>
+                        <td>Compliance</td>
+                        <td>Environmental Impact Statement - Brisbane Head Office</td>
+                        <td><span class="status-badge-table" style="background-color: var(--color-warning);">Pending</span></td>
+                        <td><a href="#" class="btn btn-secondary" style="height: 40px;">View Case</a></td>
+                    </tr>
+                    <tr>
+                        <td style="width: 150px; text-align: left">D-2025-112</td>
+                        <td>Determination</td>
+                        <td>Ruling on material sourcing for National Highway Upgrade</td>
+                        <td><span class="status-badge-table" style="background-color: var(--color-success);">Closed</span></td>
+                        <td><a href="#" class="btn btn-secondary" style="height: 40px;">View Case</a></td>
+                    </tr>
+                    <tr>
+                        <td style="width: 150px; text-align: left">RC-2024-08</td>
+                        <td>Ratings Challenge</td>
+                        <td>Challenge to Q2 2024 performance rating</td>
+                        <td><span class="status-badge-table" style="background-color: var(--color-success);">Closed</span></td>
+                        <td><a href="#" class="btn btn-secondary" style="height: 40px;">View Case</a></td>
+                    </tr>
+                    <tr>
+                        <td style="width: 150px; text-align: left">C-2025-501</td>
+                        <td>Compliance</td>
+                        <td>QA report submission for project 'QA-Q3-085'</td>
+                        <td><span class="status-badge-table" style="background-color: var(--color-danger);">Action Required</span></td>
+                        <td><a href="#" class="btn btn-secondary" style="height: 40px;">View Case</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+    <div id="footer"></div>
+
+    <script src="js/portal-scripts.js"></script>
+    <script src="js/compliance-and-accreditation.js"></script>
+
+</body>
+</html>

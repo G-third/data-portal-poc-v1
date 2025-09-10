@@ -1,0 +1,75 @@
+{
+    "details": [
+      {
+        "afco_id": "AFCO-00100",
+        "description": "A leading provider of marine construction and engineering services, specialising in port and harbour infrastructure projects across Australia.",
+        "abn": "31 111 222 333",
+        "acn": "111 222 333",
+        "business_contact": "(02) 8888 1000",
+        "emergency_contact": "(02) 8888 1099",
+        "email": "projects@ausbuildmarine.com.au",
+        "website": "ausbuildmarine.com.au"
+      },
+      {
+        "afco_id": "AFCO-00101",
+        "description": "Crossroad Urban Works focuses on the development and maintenance of urban road networks, including traffic management solutions and pavement construction.",
+        "abn": "42 222 333 444",
+        "acn": "222 333 444",
+        "business_contact": "(03) 7777 2000",
+        "emergency_contact": "(03) 7777 2099",
+        "email": "contact@crossroadurban.com.au",
+        "website": "crossroadurban.com.au"
+      },
+      {
+        "afco_id": "AFCO-00102",
+        "description": "Experts in municipal infrastructure, Harbour City Utilities manages essential services including water, sewage, and power grid maintenance for urban centres.",
+        "abn": "53 333 444 555",
+        "acn": "333 444 555",
+        "business_contact": "(02) 6666 3000",
+        "emergency_contact": "(02) 6666 3099",
+        "email": "info@harbourcityutilities.com.au",
+        "website": "harbourcityutilities.com.au"
+      },
+      {
+        "afco_id": "AFCO-00103",
+        "description": "MetroGrid Land Development specialises in preparing and developing land for large-scale infrastructure projects, including site clearing and soil stabilisation.",
+        "abn": "64 444 555 666",
+        "acn": "444 555 666",
+        "business_contact": "(07) 5555 4000",
+        "emergency_contact": "(07) 5555 4099",
+        "email": "accounts@metrogrid.com.au",
+        "website": "metrogrid.com.au"
+      },
+      {
+        "afco_id": "AFCO-00104",
+        "description": "A specialist in foundational engineering, Civil Dynamics Piling provides expert piling and ground engineering solutions for major construction projects.",
+        "abn": "75 555 666 777",
+        "acn": "555 666 777",
+        "business_contact": "(08) 4444 5000",
+        "emergency_contact": "(08) 4444 5099",
+        "email": "admin@civildynamicspiling.com.au",
+        "website": "civildynamicspiling.com.au"
+      },
+      {
+        "afco_id": "AFCO-00105",
+        "description": "Oceanic Water Services delivers specialised solutions for coastal and offshore water projects, including desalination and marine environmental management.",
+        "abn": "86 666 777 888",
+        "acn": "666 777 888",
+        "business_contact": "(08) 3333 6000",
+        "emergency_contact": "(08) 3333 6099",
+        "email": "enquiries@oceanicwater.com.au",
+        "website": "oceanicwater.com.au"
+      },
+      {
+        "afco_id": "AFCO-00106",
+        "description": "Capital Projects Earthworks is a major contractor for large-scale excavation, earthmoving, and site preparation for significant infrastructure developments.",
+        "abn": "97 777 888 999",
+        "acn": "777 888 999",
+        "business_contact": "(02) 2222 7000",
+        "emergency_contact": "(02) 2222 7099",
+        "email": "tenders@capitalearthworks.com.au",
+        "website": "capitalearthworks.com.au"
+      }
+    ]
+  }
+  

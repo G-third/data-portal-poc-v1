@@ -1,0 +1,346 @@
+{
+    "details": [
+      {
+        "brch_id": "BRCHO-00120",
+        "description": "Primary operational depot and materials processing facility for the Greater Sydney region, supporting major pavement and surfacing projects.",
+        "account_type": "Certified Works Yard",
+        "asset_transfer_status": "Not Applicable",
+        "business_contact": "(02) 9911 7777",
+        "alternate_phone": "(02) 9911 7788",
+        "emergency_contact": "0411 555 111",
+        "email": "northsydney.depot@npsolutions.com.au",
+        "website": "npsolutions.com.au/northsydney"
+      },
+      {
+        "brch_id": "BRCHO-00121",
+        "description": "Central logistics and storage hub for Western Sydney, coordinating equipment and material distribution for infrastructure projects.",
+        "account_type": "Logistics Hub",
+        "asset_transfer_status": "Not Applicable",
+        "business_contact": "(02) 9681 1234",
+        "alternate_phone": "(02) 9681 1235",
+        "emergency_contact": "0411 555 112",
+        "email": "parramatta.yard@npsolutions.com.au",
+        "website": "npsolutions.com.au/parramatta"
+      },
+      {
+        "brch_id": "BRCHO-00122",
+        "description": "Specialised asphalt and bitumen production plant serving the Illawarra region, equipped with state-of-the-art manufacturing technology.",
+        "account_type": "Production Plant",
+        "asset_transfer_status": "Completed",
+        "business_contact": "(02) 4222 3333",
+        "alternate_phone": "(02) 4222 3334",
+        "emergency_contact": "0411 555 113",
+        "email": "wollongong.plant@npsolutions.com.au",
+        "website": "npsolutions.com.au/wollongong"
+      },
+      {
+        "brch_id": "BRCHO-00123",
+        "description": "Key maintenance and repair facility for the company's heavy vehicle and equipment fleet in NSW.",
+        "account_type": "Maintenance Facility",
+        "asset_transfer_status": "Not Applicable",
+        "business_contact": "(02) 4955 4444",
+        "alternate_phone": "(02) 4955 4445",
+        "emergency_contact": "0411 555 114",
+        "email": "newcastle.depot@npsolutions.com.au",
+        "website": "npsolutions.com.au/newcastle"
+      },
+      {
+        "brch_id": "BRCHO-00124",
+        "description": "Regional office and project management centre for the Central Coast, overseeing local civil engineering contracts.",
+        "account_type": "Regional Office",
+        "asset_transfer_status": "Not Applicable",
+        "business_contact": "(02) 4321 9876",
+        "alternate_phone": "(02) 4321 9877",
+        "emergency_contact": "0411 555 115",
+        "email": "gosford.office@npsolutions.com.au",
+        "website": "npsolutions.com.au/gosford"
+      },
+      {
+        "brch_id": "BRCHO-00125",
+        "description": "Main administrative and operational headquarters for all rail projects in New South Wales.",
+        "account_type": "State Headquarters",
+        "asset_transfer_status": "Not Applicable",
+        "business_contact": "(02) 9200 1000",
+        "alternate_phone": "(02) 9200 1001",
+        "emergency_contact": "0422 111 222",
+        "email": "sydney.hq@natrail.com.au",
+        "website": "natrail.com.au/sydney"
+      },
+      {
+        "brch_id": "BRCHO-00126",
+        "description": "A critical signalling and communications technology hub for the regional NSW rail network.",
+        "account_type": "Technology Centre",
+        "asset_transfer_status": "Not Applicable",
+        "business_contact": "(02) 6333 4000",
+        "alternate_phone": "(02) 6333 4001",
+        "emergency_contact": "0422 111 223",
+        "email": "bathurst.comms@natrail.com.au",
+        "website": "natrail.com.au/bathurst"
+      },
+      {
+        "brch_id": "BRCHO-00127",
+        "description": "Primary maintenance depot for rolling stock and track infrastructure in the Hunter Valley region.",
+        "account_type": "Maintenance Depot",
+        "asset_transfer_status": "In Progress",
+        "business_contact": "(02) 4900 2000",
+        "alternate_phone": "(02) 4900 2001",
+        "emergency_contact": "0422 111 224",
+        "email": "hunter.depot@natrail.com.au",
+        "website": "natrail.com.au/hunter"
+      },
+      {
+        "brch_id": "BRCHO-00128",
+        "description": "Southern NSW logistics base for track materials and heavy equipment.",
+        "account_type": "Logistics Yard",
+        "asset_transfer_status": "Not Applicable",
+        "business_contact": "(02) 6921 5000",
+        "alternate_phone": "(02) 6921 5001",
+        "emergency_contact": "0422 111 225",
+        "email": "wagga.logistics@natrail.com.au",
+        "website": "natrail.com.au/wagga"
+      },
+      {
+        "brch_id": "BRCHO-00129",
+        "description": "The head office and design studio for National Urban Renewal, overseeing all national projects.",
+        "account_type": "National Headquarters",
+        "asset_transfer_status": "Not Applicable",
+        "business_contact": "(02) 9111 2000",
+        "alternate_phone": "(02) 9111 2001",
+        "emergency_contact": "0433 222 333",
+        "email": "hq@nur.com.au",
+        "website": "nur.com.au/hq"
+      },
+      {
+        "brch_id": "BRCHO-00130",
+        "description": "Victorian state office, managing urban development projects in Melbourne and surrounding areas.",
+        "account_type": "State Office",
+        "asset_transfer_status": "Not Applicable",
+        "business_contact": "(03) 9876 5432",
+        "alternate_phone": "(03) 9876 5433",
+        "emergency_contact": "0433 222 334",
+        "email": "melbourne.office@nur.com.au",
+        "website": "nur.com.au/melbourne"
+      },
+      {
+        "brch_id": "BRCHO-00131",
+        "description": "Project site office for the 'Brisbane Riverside' redevelopment initiative.",
+        "account_type": "Project Site Office",
+        "asset_transfer_status": "Not Applicable",
+        "business_contact": "(07) 3123 4567",
+        "alternate_phone": "(07) 3123 4568",
+        "emergency_contact": "0433 222 335",
+        "email": "brisbane.riverside@nur.com.au",
+        "website": "nur.com.au/brisbane"
+      },
+      {
+        "brch_id": "BRCHO-00132",
+        "description": "Central planning and administration hub for all water infrastructure projects in Victoria.",
+        "account_type": "State Headquarters",
+        "asset_transfer_status": "Not Applicable",
+        "business_contact": "(03) 9333 4000",
+        "alternate_phone": "(03) 9333 4001",
+        "emergency_contact": "0444 333 444",
+        "email": "melbourne.hq@nws.com.au",
+        "website": "nws.com.au/melbourne"
+      },
+      {
+        "brch_id": "BRCHO-00133",
+        "description": "Major water treatment and purification plant serving the greater Melbourne area.",
+        "account_type": "Treatment Plant",
+        "asset_transfer_status": "Completed",
+        "business_contact": "(03) 9789 1000",
+        "alternate_phone": "(03) 9789 1001",
+        "emergency_contact": "0444 333 445",
+        "email": "werribee.plant@nws.com.au",
+        "website": "nws.com.au/werribee"
+      },
+      {
+        "brch_id": "BRCHO-00134",
+        "description": "Research and development facility focused on innovative water conservation and desalination technologies.",
+        "account_type": "R&D Centre",
+        "asset_transfer_status": "Not Applicable",
+        "business_contact": "(03) 5222 8000",
+        "alternate_phone": "(03) 5222 8001",
+        "emergency_contact": "0444 333 446",
+        "email": "geelong.research@nws.com.au",
+        "website": "nws.com.au/geelong"
+      },
+      {
+        "brch_id": "BRCHO-00135",
+        "description": "Pipeline construction and maintenance depot for regional Victoria.",
+        "account_type": "Maintenance Depot",
+        "asset_transfer_status": "Not Applicable",
+        "business_contact": "(03) 5444 9000",
+        "alternate_phone": "(03) 5444 9001",
+        "emergency_contact": "0444 333 447",
+        "email": "bendigo.depot@nws.com.au",
+        "website": "nws.com.au/bendigo"
+      },
+      {
+        "brch_id": "BRCHO-00136",
+        "description": "Head office for all surveying operations, including digital mapping and project management.",
+        "account_type": "National Headquarters",
+        "asset_transfer_status": "Not Applicable",
+        "business_contact": "(02) 9444 5000",
+        "alternate_phone": "(02) 9444 5001",
+        "emergency_contact": "0455 444 555",
+        "email": "hq@ncsurveying.com.au",
+        "website": "ncsurveying.com.au/hq"
+      },
+      {
+        "brch_id": "BRCHO-00137",
+        "description": "Queensland state office, providing surveying services for major infrastructure and mining projects.",
+        "account_type": "State Office",
+        "asset_transfer_status": "Not Applicable",
+        "business_contact": "(07) 3800 6000",
+        "alternate_phone": "(07) 3800 6001",
+        "emergency_contact": "0455 444 556",
+        "email": "brisbane.office@ncsurveying.com.au",
+        "website": "ncsurveying.com.au/brisbane"
+      },
+      {
+        "brch_id": "BRCHO-00138",
+        "description": "Western Australia regional office, supporting the resources and civil construction sectors.",
+        "account_type": "Regional Office",
+        "asset_transfer_status": "Not Applicable",
+        "business_contact": "(08) 9222 7000",
+        "alternate_phone": "(08) 9222 7001",
+        "emergency_contact": "0455 444 557",
+        "email": "perth.office@ncsurveying.com.au",
+        "website": "ncsurveying.com.au/perth"
+      },
+      {
+        "brch_id": "BRCHO-00139",
+        "description": "Specialised aerial and drone surveying unit, providing high-resolution imaging and LiDAR services.",
+        "account_type": "Specialist Unit",
+        "asset_transfer_status": "Not Applicable",
+        "business_contact": "(08) 8211 8000",
+        "alternate_phone": "(08) 8211 8001",
+        "emergency_contact": "0455 444 558",
+        "email": "adelaide.aerial@ncsurveying.com.au",
+        "website": "ncsurveying.com.au/adelaide"
+      },
+      {
+          "brch_id": "BRCHO-00140",
+          "description": "Northern Territory operations base, providing remote surveying services.",
+          "account_type": "Regional Office",
+          "asset_transfer_status": "Not Applicable",
+          "business_contact": "(08) 8941 1234",
+          "alternate_phone": "(08) 8941 1235",
+          "emergency_contact": "0455 444 559",
+          "email": "darwin.office@ncsurveying.com.au",
+          "website": "ncsurveying.com.au/darwin"
+      },
+      {
+          "brch_id": "BRCHO-00141",
+          "description": "Tasmanian branch focusing on hydrographic and land surveying.",
+          "account_type": "State Office",
+          "asset_transfer_status": "Not Applicable",
+          "business_contact": "(03) 6234 5678",
+          "alternate_phone": "(03) 6234 5679",
+          "emergency_contact": "0455 444 560",
+          "email": "hobart.office@ncsurveying.com.au",
+          "website": "ncsurveying.com.au/hobart"
+      },
+      {
+          "brch_id": "BRCHO-00142",
+          "description": "ACT office providing surveying services for government and infrastructure projects.",
+          "account_type": "Regional Office",
+          "asset_transfer_status": "Not Applicable",
+          "business_contact": "(02) 6280 9876",
+          "alternate_phone": "(02) 6280 9877",
+          "emergency_contact": "0455 444 561",
+          "email": "canberra.office@ncsurveying.com.au",
+          "website": "ncsurveying.com.au/canberra"
+      },
+      {
+          "brch_id": "BRCHO-00143",
+          "description": "South Australian hub for urban development and renewal projects.",
+          "account_type": "State Office",
+          "asset_transfer_status": "Not Applicable",
+          "business_contact": "(08) 8212 3456",
+          "alternate_phone": "(08) 8212 3457",
+          "emergency_contact": "0433 222 336",
+          "email": "adelaide.office@nur.com.au",
+          "website": "nur.com.au/adelaide"
+      },
+      {
+          "brch_id": "BRCHO-00144",
+          "description": "Western Australian office managing urban renewal projects in Perth.",
+          "account_type": "State Office",
+          "asset_transfer_status": "Not Applicable",
+          "business_contact": "(08) 9321 6543",
+          "alternate_phone": "(08) 9321 6544",
+          "emergency_contact": "0433 222 337",
+          "email": "perth.office@nur.com.au",
+          "website": "nur.com.au/perth"
+      },
+      {
+          "brch_id": "BRCHO-00145",
+          "description": "Logistics and materials yard for rail projects in Queensland.",
+          "account_type": "Logistics Yard",
+          "asset_transfer_status": "Not Applicable",
+          "business_contact": "(07) 3255 1234",
+          "alternate_phone": "(07) 3255 1235",
+          "emergency_contact": "0422 111 226",
+          "email": "brisbane.yard@natrail.com.au",
+          "website": "natrail.com.au/brisbane"
+      },
+      {
+          "brch_id": "BRCHO-00146",
+          "description": "Rail maintenance depot for the South Australian network.",
+          "account_type": "Maintenance Depot",
+          "asset_transfer_status": "Not Applicable",
+          "business_contact": "(08) 8234 5678",
+          "alternate_phone": "(08) 8234 5679",
+          "emergency_contact": "0422 111 227",
+          "email": "adelaide.depot@natrail.com.au",
+          "website": "natrail.com.au/adelaide"
+      },
+      {
+          "brch_id": "BRCHO-00147",
+          "description": "Western Australian rail operations headquarters.",
+          "account_type": "State Headquarters",
+          "asset_transfer_status": "Not Applicable",
+          "business_contact": "(08) 9481 2345",
+          "alternate_phone": "(08) 9481 2346",
+          "emergency_contact": "0422 111 228",
+          "email": "perth.hq@natrail.com.au",
+          "website": "natrail.com.au/perth"
+      },
+      {
+          "brch_id": "BRCHO-00148",
+          "description": "Victorian logistics depot for pavement solutions.",
+          "account_type": "Logistics Hub",
+          "asset_transfer_status": "Not Applicable",
+          "business_contact": "(03) 9654 3210",
+          "alternate_phone": "(03) 9654 3211",
+          "emergency_contact": "0411 555 116",
+          "email": "melbourne.depot@npsolutions.com.au",
+          "website": "npsolutions.com.au/melbourne"
+      },
+      {
+          "brch_id": "BRCHO-00149",
+          "description": "Queensland production plant for pavement materials.",
+          "account_type": "Production Plant",
+          "asset_transfer_status": "Not Applicable",
+          "business_contact": "(07) 3390 8765",
+          "alternate_phone": "(07) 3390 8766",
+          "emergency_contact": "0411 555 117",
+          "email": "brisbane.plant@npsolutions.com.au",
+          "website": "npsolutions.com.au/brisbane"
+      },
+      {
+          "brch_id": "BRCHO-00150",
+          "description": "South Australian depot for pavement and surfacing projects.",
+          "account_type": "Certified Works Yard",
+          "asset_transfer_status": "Not Applicable",
+          "business_contact": "(08) 8346 1234",
+          "alternate_phone": "(08) 8346 1235",
+          "emergency_contact": "0411 555 118",
+          "email": "adelaide.depot@npsolutions.com.au",
+          "website": "npsolutions.com.au/adelaide"
+      }
+    ]
+  }
+  
