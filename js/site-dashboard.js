@@ -93,38 +93,38 @@ document.addEventListener('DOMContentLoaded', () => {
             const businessOpsContainer = document.getElementById('business-ops-col');
             const businessContactContainer = document.getElementById('business-contact-col');
 
-            const opStatusColor = site.operationalStatus === 'Operational' ? 'var(--color-success)' : (site.operationalStatus === 'Non-operational' ? 'var(--color-warning)' : 'var(--color-danger)');
+            const opStatusClass = site.operationalStatus.toLowerCase().replace(' ', '-');
 
             const businessOpsFields = {
-                "Operational Status": `<span class="status-badge-table" style="background-color: ${opStatusColor};">${site.operationalStatus}</span>`,
-                "Account Type": details.account_type,
-                "Asset Transfer Status": details.asset_transfer_status,
-                "Parent Account": parentAcco.name
+                "Operational Status": `<span class="status-badge-table status-${opStatusClass}">${site.operationalStatus}</span>`,
+                "Account Type": `<strong>${details.account_type}</strong>`,
+                "Asset Transfer Status": `<strong>${details.asset_transfer_status}</strong>`,
+                "Parent Account": `<strong>${parentAcco.name}</strong>`
             };
 
             const businessContactFields = {
-                "Business Contact Number": details.business_contact,
-                "Alternate Phone Number": details.alternate_phone,
-                "Emergency and After Hours Contact": details.emergency_contact,
-                "Email": `<a href="mailto:${details.email}">${details.email}</a>`,
-                "Website": `<a href="https://${details.website}" target="_blank">${details.website}</a>`
+                "Business Contact Number": `<strong>${details.business_contact}</strong>`,
+                "Alternate Phone Number": `<strong>${details.alternate_phone}</strong>`,
+                "Emergency and After Hours Contact": `<strong>${details.emergency_contact}</strong>`,
+                "Email": `<strong><a href="mailto:${details.email}">${details.email}</a></strong>`,
+                "Website": `<strong><a href="https://${details.website}" target="_blank">${details.website}</a></strong>`
             };
 
             const createListHTML = (fields) => {
                 return Object.entries(fields)
-                    .map(([key, value]) => `<li style="padding: var(--space-8) 0; display: flex; justify-content: space-between; align-items: center;"><span>${key}:</span> <strong style="text-align: right; font-weight: var(--font-weight-regular);">${value}</strong></li>`)
+                    .map(([key, value]) => `<li class="details-list-item"><span>${key}:</span> <span class="details-list-value">${value}</span></li>`)
                     .join('');
             };
 
             businessOpsContainer.innerHTML = `
-                <h3 style="font-weight: var(--font-weight-bold); margin-bottom: var(--space-8);">Business Operations</h3>
-                <ul style="list-style: none; padding: 0; margin: 0; font-size: var(--font-size-sm);">
+                <h3 class="details-subheader">Business Operations</h3>
+                <ul class="details-list">
                     ${createListHTML(businessOpsFields)}
                 </ul>`;
 
             businessContactContainer.innerHTML = `
-                <h3 style="font-weight: var(--font-weight-bold); margin-bottom: var(--space-8);">Business Contact</h3>
-                <ul style="list-style: none; padding: 0; margin: 0; font-size: var(--font-size-sm);">
+                <h3 class="details-subheader">Business Contact</h3>
+                <ul class="details-list">
                     ${createListHTML(businessContactFields)}
                 </ul>`;
         }
@@ -183,7 +183,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }
         
-        const renderContactRow = (contact, index) => `<tr><td>${index + 1}</td><td>${contact.integration_id}</td><td>${contact.contact_details.name}</td><td>${contact.organisation_association.position}</td><td>${contact.organisation_association.role}</td><td>${contact.contact_purpose || 'N/A'}</td><td><a href="contact-record.html?id=${contact.integration_id}" class="btn btn-secondary" style="height: 40px;">View</a></td></tr>`;
+        const renderContactRow = (contact, index) => `<tr><td>${index + 1}</td><td>${contact.integration_id}</td><td>${contact.contact_details.name}</td><td>${contact.organisation_association.position}</td><td>${contact.organisation_association.role}</td><td>${contact.contact_purpose || 'N/A'}</td><td><a href="contact-record.html?id=${contact.integration_id}" class="btn btn-secondary btn-h-40">View</a></td></tr>`;
 
         // --- START THE APPLICATION ---
         initializeDashboard();

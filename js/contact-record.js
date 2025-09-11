@@ -82,9 +82,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function populateHeader(summary, details) {
         contactHeaderEl.innerHTML = `
-            <div style="display: flex; align-items: center; gap: 0; margin-bottom: var(--space-8); font-size: var(--font-size-xs);">
-                <div class="entity">Contact</div>
-                <div class="pcom">${details.integration_id.replace('CRL', 'CON')}</div>
+            <div class="contact-header-badge-container">
+                <span class="entity">Contact</span>
+                <span class="pcom">${details.integration_id.replace('CRL', 'CON')}</span>
             </div>
             <div class="h1box">
                 <h1>${details.personalDetails.title} ${details.personalDetails.firstName} ${details.personalDetails.lastName}</h1>
@@ -104,7 +104,7 @@ document.addEventListener('DOMContentLoaded', () => {
             `;
         }
         let detailsContent = `
-            <h3 style="font-weight: var(--font-weight-bold); margin-bottom: var(--space-8);"> Details</h3>
+            <h3 class="details-subheader">Details</h3>
             <ul class="details-list">
                 <li><span>Preferred Name:</span><strong>${personalDetails.preferredName}</strong></li>
                 <li><span>Date of Birth:</span><strong>${personalDetails.dateOfBirth}</strong></li>
@@ -132,11 +132,11 @@ document.addEventListener('DOMContentLoaded', () => {
             tableBody.innerHTML = associatedRoles.map((role, index) => `
                 <tr>
                     <td>${index + 1}</td>
-                    <td><input type="checkbox" class="form-check row-checkbox" style="margin: 0;" data-id="${role.integration_id}"></td>
+                    <td><input type="checkbox" class="form-check row-checkbox m-0" data-id="${role.integration_id}"></td>
                     <td>
                         (${role.associated_entity_id})<br>
                         <strong>${role.associated_entity_name}</strong><br>
-                        <small style="color: var(--color-placeholder-grey);">${getEntityType(role.associated_entity_id)}</small>
+                        <small class="text-muted">${getEntityType(role.associated_entity_id)}</small>
                     </td>
                     <td>${role.organisation_association.role}</td>
                     <td>${role.organisation_association.position}</td>

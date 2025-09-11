@@ -4,26 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Accredited Company Dashboard - NIQM Gateway</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@900&family=Sintony:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles/niqm-styles.css">
+    <link rel="stylesheet" href="styles/base-styles.css">
+    <link rel="stylesheet" href="styles/page-layout-styles.css">
 </head>
 <body>
     <div id="header"></div>
     <main class="content">
         <div class="container">
             <!-- Row 1: Back Button -->
-            <a href="companies-and-sites.html#ac-companies" class="btn btn-secondary" style="margin-bottom: var(--space-32);"><i class="bi bi-arrow-left"></i> Back to Company List</a>
+            <a href="companies-and-sites.html#ac-companies" class="btn btn-secondary back-button"><i class="bi bi-arrow-left"></i> Back to Company List</a>
             
             <!-- Row 2: Company Header -->
-            <div class="row" style="margin-top: var(--space-16);">
-                <div class="col">
-                    <div class="text-content-wrapper" style="max-width: none;">
-                        <div style="display: flex; align-items: center; gap: 0; margin-bottom: var(--space-8);">
-                            <div class="entity" style="font-size: var(--font-size-xs);">Accredited Company</div>
-                            <div class="pcom" style="font-size: var(--font-size-xs);" id="acco-id-badge">ACCO-ID</div>
+            <div class="row entity-header-row">
+                <div class="col entity-header">
+                    <div class="text-content-wrapper">
+                        <div class="entity-badge-container">
+                            <div class="entity">Accredited Company</div>
+                            <div class="pcom" id="acco-id-badge">ACCO-ID</div>
                         </div>
                         <div class="h1box">
                             <h1 id="acco-name">Accredited Company Name</h1>
@@ -34,14 +31,14 @@
             </div>
 
             <!-- Accordion for Company Details -->
-            <div class="accordion-item" style="margin-top: var(--space-48);">
+            <div class="accordion-item details-accordion">
                 <button class="accordion-header">
                     <i class="bi bi-chevron-right"></i>
                     Company Details
                 </button>
                 <div class="accordion-content">
                     <div class="accordion-content-inner">
-                        <div class="row" style="align-items: flex-start;">
+                        <div class="row">
                             <div class="col colpaddright" id="accreditation-details-col">
                                 <!-- Accreditation details will be loaded here by JS -->
                             </div>
@@ -52,13 +49,13 @@
                                 <!-- Contact details will be loaded here by JS -->
                             </div>
                         </div>
-                        <button class="btn btn-secondary" style="margin-top: var(--space-24);">Update Company Info</button>
+                        <button class="btn btn-secondary">Update Company Info</button>
                     </div>
                 </div>
             </div>
             
             <!-- Key Company Overview Accordion -->
-            <div class="accordion-item" style="margin-top: var(--space-24); margin-bottom: var(--space-64);">
+            <div class="accordion-item overview-accordion">
                 <button class="accordion-header">
                     <i class="bi bi-chevron-right"></i>
                     Key Company Overview
@@ -66,31 +63,31 @@
                 <div class="accordion-content">
                     <div class="accordion-content-inner">
                         <div class="row">
-                            <div class="col" style="border-right: 1px solid var(--color-border); padding-bottom: 0;">
-                                <div class="text-content-wrapper" style="max-width: none;">
-                                    <h3 style="font-size: var(--font-size-lg);">Priority Tasks</h3>
-                                    <ul style="list-style: none; padding: 0; margin: 0; font-size: var(--font-size-sm);">
-                                        <li style="padding: var(--space-16) 0;">
-                                            <b style="color: var(--color-danger);">Overdue:</b> Financial Statement Q3 2025. <a href="#">Submit Now</a>
+                            <div class="col overview-column bordered">
+                                <div class="text-content-wrapper">
+                                    <h3>Priority Tasks</h3>
+                                    <ul class="overview-list">
+                                        <li class="overview-list-item">
+                                            <b class="text-danger">Overdue:</b> Financial Statement Q3 2025. <a href="#">Submit Now</a>
                                         </li>
                                     </ul>
                                 </div>
                             </div>
-                            <div class="col" style="border-right: 1px solid var(--color-border); padding-bottom: 0;">
-                                <div class="text-content-wrapper" style="max-width: none;">
-                                    <h3 style="font-size: var(--font-size-lg);">Active Issues</h3>
-                                    <ul style="list-style: none; padding: 0; margin: 0; font-size: var(--font-size-sm);">
-                                        <li style="padding: var(--space-16) 0;">
+                            <div class="col overview-column bordered">
+                                <div class="text-content-wrapper">
+                                    <h3>Active Issues</h3>
+                                    <ul class="overview-list">
+                                        <li class="overview-list-item">
                                             <b>Compliance Action #C-2025-812:</b> Awaiting updated insurance certificate.
                                         </li>
                                     </ul>
                                 </div>
                             </div>
-                            <div class="col" style="padding-bottom: 0;">
-                                <div class="text-content-wrapper" style="max-width: none;">
-                                    <h3 style="font-size: var(--font-size-lg);">Funding & Projects</h3>
-                                     <ul style="list-style: none; padding: 0; margin: 0; font-size: var(--font-size-sm);">
-                                        <li style="padding: var(--space-16) 0;">
+                            <div class="col overview-column">
+                                <div class="text-content-wrapper">
+                                    <h3>Funding & Projects</h3>
+                                     <ul class="overview-list">
+                                        <li class="overview-list-item">
                                             <b>Project Grant #PG-2025-45:</b> $1.2M approved for Parramatta site upgrade.
                                         </li>
                                     </ul>

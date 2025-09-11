@@ -5,12 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Record - NIQM Gateway</title>
 
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@900&family=Sintony:wght@400;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="styles/niqm-styles.css">
+    <link rel="stylesheet" href="styles/base-styles.css">
+    <link rel="stylesheet" href="styles/page-layout-styles.css">
 </head>
 <body>
 
@@ -22,32 +18,32 @@
                 <a href="contact-management.html" class="btn btn-secondary" style="height: 44px; padding: 0 var(--space-16);"><i class="bi bi-arrow-left" style="margin-right: var(--space-8); margin-left: 0;"></i>Back to Contact Management</a>
             </div> -->
             
-            <div class="row" style="align-items: flex-start;">
+            <div class="row contact-record-row">
                 <!-- Left Column: Contact Name & Primary Role -->
                 <div class="col colpaddright">
-                    <div id="contact-header" class="text-content-wrapper" style="max-width: none;">
+                    <div id="contact-header" class="text-content-wrapper max-width-none">
                         <!-- JS will populate this -->
                     </div>
                 </div>
                 <!-- Right Column: Detailed Information -->
-                <div class="col colpaddleft" style="border-left: 1px solid var(--color-border);">
-                    <div id="contact-details-container" style="padding-top: var(--space-32);">
+                <div class="col colpaddleft contact-details-col">
+                    <div id="contact-details-container" class="contact-details-container-wrapper">
                         <!-- JS will populate this -->
                     </div>
                 </div>
             </div>
 
-            <hr style="height: 4px; background-color: var(--color-black); border: none; margin-top: var(--space-64); margin-bottom: var(--space-32);">
+            <hr class="page-divider contact-record-divider">
 
             <!-- Associated Roles & Entities -->
             <div class="style-guide-section">
-                <div class="row" style="align-items: flex-end;">
+                <div class="row associations-header-row">
                     <div class="col">
-                        <h2 class="style-guide-heading" style="margin: 0;">Associated Roles & Entities</h2>
-                        <p id="associations-description" style="margin: var(--space-8) 0 0 0;"></p>
+                        <h2 class="style-guide-heading m-0">Associated Roles & Entities</h2>
+                        <p id="associations-description"></p>
                     </div>
-                    <div class="col" style="text-align: right;">
-                        <div style="display: inline-flex; gap: var(--space-16);">
+                    <div class="col associations-actions">
+                        <div class="btn-group">
                             <button id="edit-association-btn" class="btn btn-secondary">Edit Selected</button>
                             <button id="add-association-btn" class="btn btn-primary">Add New Association <i class="bi bi-plus-lg"></i></button>
                         </div>
@@ -56,8 +52,8 @@
                 <table id="associations-table" class="data-table">
                     <thead>
                         <tr>
-                            <th style="width: 50px;">#</th>
-                            <th style="width: 50px;"><input type="checkbox" id="select-all-checkbox" class="form-check" style="margin: 0;"></th>
+                            <th class="th-small">#</th>
+                            <th class="th-small"><input type="checkbox" id="select-all-checkbox" class="form-check m-0"></th>
                             <th>Associated Entity</th>
                             <th>Role</th>
                             <th>Position</th>

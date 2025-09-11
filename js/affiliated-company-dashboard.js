@@ -92,36 +92,36 @@ document.addEventListener('DOMContentLoaded', () => {
             const contactContainer = document.getElementById('contact-details-col');
 
             const opStatusColor = company.operationalStatus === 'Operational' ? 'var(--color-success)' : (company.operationalStatus === 'Non-operational' ? 'var(--color-warning)' : 'var(--color-danger)');
-
+            const opStatusClass = company.operationalStatus.toLowerCase();
             const registrationFields = {
-                "Operational Status": `<span class="status-badge-table" style="background-color: ${opStatusColor};">${company.operationalStatus}</span>`,
+                "Operational Status": `<span class="status-badge-table status-${opStatusClass}">${company.operationalStatus}</span>`,
                 "ABN": details.abn,
                 "ACN": details.acn,
                 "Last Updated By": "System Admin"
             };
 
             const contactFields = {
-                "Business Contact Number": details.business_contact,
-                "Emergency Contact": details.emergency_contact,
-                "Email": `<a href="mailto:${details.email}">${details.email}</a>`,
-                "Website": `<a href="https://${details.website}" target="_blank">${details.website}</a>`
+                "Business Contact Number": `<strong>${details.business_contact}</strong>`,
+                "Emergency Contact": `<strong>${details.emergency_contact}</strong>`,
+                "Email": `<strong><a href="mailto:${details.email}">${details.email}</a></strong>`,
+                "Website": `<strong><a href="https://${details.website}" target="_blank">${details.website}</a></strong>`
             };
 
             const createListHTML = (fields) => {
                 return Object.entries(fields)
-                    .map(([key, value]) => `<li style="padding: var(--space-8) 0; display: flex; justify-content: space-between; align-items: center;"><span>${key}:</span> <strong style="text-align: right; font-weight: var(--font-weight-regular);">${value}</strong></li>`)
+                    .map(([key, value]) => `<li class="details-list-item"><span>${key}:</span> <span class="details-list-value">${value}</span></li>`)
                     .join('');
             };
 
             registrationContainer.innerHTML = `
-                <h3 style="font-weight: var(--font-weight-bold); margin-bottom: var(--space-8);">Business Operations</h3>
-                <ul style="list-style: none; padding: 0; margin: 0; font-size: var(--font-size-sm);">
+                <h3 class="details-subheader">Business Operations</h3>
+                <ul class="details-list">
                     ${createListHTML(registrationFields)}
                 </ul>`;
 
             contactContainer.innerHTML = `
-                <h3 style="font-weight: var(--font-weight-bold); margin-bottom: var(--space-8);">Business Contact</h3>
-                <ul style="list-style: none; padding: 0; margin: 0; font-size: var(--font-size-sm);">
+                <h3 class="details-subheader">Business Contact</h3>
+                <ul class="details-list">
                     ${createListHTML(contactFields)}
                 </ul>`;
         }
@@ -200,17 +200,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const renderAffiliationRow = (acco, index) => {
             const opStatusColor = acco.operationalStatus === 'Operational' ? 'var(--color-success)' : (acco.operationalStatus === 'Non-operational' ? 'var(--color-warning)' : 'var(--color-danger)');
+            const opStatusClass = acco.operationalStatus.toLowerCase();
             return `<tr>
                 <td>${index + 1}</td>
                 <td>${acco.acco_id}</td>
                 <td>${acco.name}</td>
-                <td><span class="status-badge-table" style="background-color: ${opStatusColor};">${acco.operationalStatus}</span></td>
+                <td><span class="status-badge-table status-${opStatusClass}">${acco.operationalStatus}</span></td>
                 <td>${(acco.company_branches || []).length}</td>
-                <td><a href="accredited-company-dashboard.html?id=${acco.acco_id}" class="btn btn-secondary" style="height: 40px;">View</a></td>
+                <td><a href="accredited-company-dashboard.html?id=${acco.acco_id}" class="btn btn-secondary btn-h-40">View</a></td>
             </tr>`;
         };
         
-        const renderContactRow = (contact, index) => `<tr><td>${index + 1}</td><td>${contact.integration_id}</td><td>${contact.contact_details.name}</td><td>${contact.organisation_association.position}</td><td>${contact.organisation_association.role}</td><td>${contact.contact_purpose || 'N/A'}</td><td><a href="contact-record.html?id=${contact.integration_id}" class="btn btn-secondary" style="height: 40px;">View</a></td></tr>`;
+        const renderContactRow = (contact, index) => `<tr><td>${index + 1}</td><td>${contact.integration_id}</td><td>${contact.contact_details.name}</td><td>${contact.organisation_association.position}</td><td>${contact.organisation_association.role}</td><td>${contact.contact_purpose || 'N/A'}</td><td><a href="contact-record.html?id=${contact.integration_id}" class="btn btn-secondary btn-h-40">View</a></td></tr>`;
 
         // --- START THE APPLICATION ---
         initializeDashboard();
