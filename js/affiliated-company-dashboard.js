@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     // Check for a unique element on this page to ensure the script runs only here.
-    if (document.getElementById('afco-id-badge')) {
+    if (document.getElementById('affiliations-table-body')) {
         
         const urlParams = new URLSearchParams(window.location.search);
         let afcoId = urlParams.get('id');
@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const companyDetails = detailsData.details.find(d => d.afco_id === afcoId);
                 if (!companyDetails) throw new Error(`Details for affiliated company ID '${afcoId}' not found.`);
 
-                populateHeader(affiliatedCompany, companyDetails);
+                populateHeader(affiliatedCompany, companyDetails, parentCompany);
                 populateDetails(affiliatedCompany, companyDetails);
                 
                 const accreditedNames = parentCompany.accredited_companies.map(ac => ac.name);
@@ -81,10 +81,16 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         // --- UI POPULATION ---
-        function populateHeader(company, details) {
-            document.getElementById('afco-id-badge').textContent = company.afco_id;
-            document.getElementById('afco-name').textContent = company.name;
-            document.getElementById('afco-description').textContent = details.description;
+        function populateHeader(company, details, parentCompany) {
+            if (window.App && window.App.loadPageHeader) {
+                window.App.loadPageHeader({
+                    entityType: 'Affiliated Company',
+                    entityId: company.afco_id,
+                    parentName: parentCompany.parent_company,
+                    title: company.name,
+                    description: details.description
+                });
+            }
         }
 
         function populateDetails(company, details) {
@@ -176,7 +182,7 @@ document.addEventListener('DOMContentLoaded', () => {
         function updateTableFooters() {
             const createFooterContent = (count, colspan, itemType) => {
                 const text = `${count} ${itemType}${count !== 1 ? 's' : ''} found`;
-                return `<tr><td colspan="${colspan}" style="text-align: center;">${text}</td></tr>`;
+                return `<tr><td colspan="${colspan}" class="table-message-cell">${text}</td></tr>`;
             };
 
             if (tableFooters.affiliations) tableFooters.affiliations.innerHTML = createFooterContent(AppState.affiliations.filtered.length, 6, 'company');
@@ -191,7 +197,7 @@ document.addEventListener('DOMContentLoaded', () => {
         function renderTable(data, body, rowRenderer) {
             const colSpan = body.closest('table').querySelector('thead tr').children.length;
             if (data.length === 0) {
-                body.innerHTML = `<tr><td colspan="${colSpan}" style="text-align:center;">No records found.</td></tr>`;
+                body.innerHTML = `<tr><td colspan="${colSpan}" class="table-message-cell">No records found.</td></tr>`;
             } else {
                 const sortedData = [...data].sort((a, b) => (a.name || a.contact_details.name).localeCompare(b.name || b.contact_details.name));
                 body.innerHTML = sortedData.map(rowRenderer).join('');
@@ -199,7 +205,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         const renderAffiliationRow = (acco, index) => {
-            const opStatusColor = acco.operationalStatus === 'Operational' ? 'var(--color-success)' : (acco.operationalStatus === 'Non-operational' ? 'var(--color-warning)' : 'var(--color-danger)');
             const opStatusClass = acco.operationalStatus.toLowerCase();
             return `<tr>
                 <td>${index + 1}</td>

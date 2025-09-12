@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-    if (document.getElementById('acco-id-badge')) {
+    if (document.getElementById('sites-table-body')) { // Check for a unique element on this page
         
         const urlParams = new URLSearchParams(window.location.search);
         let accoId = urlParams.get('id');
@@ -59,7 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const companyDetails = detailsData.details.find(d => d.acco_id === accoId);
                 if (!companyDetails) throw new Error(`Details for company ID '${accoId}' not found.`);
 
-                populateHeader(accreditedCompany, companyDetails);
+                populateHeader(accreditedCompany, companyDetails, parentCompany);
                 populateDetails(accreditedCompany, companyDetails);
                 
                 const allAffiliated = parentCompany.affiliated_companies || [];
@@ -84,10 +84,16 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }
 
-        function populateHeader(company, details) {
-            document.getElementById('acco-id-badge').textContent = company.acco_id;
-            document.getElementById('acco-name').textContent = company.name;
-            document.getElementById('acco-description').textContent = details.description;
+        function populateHeader(company, details, parentCompany) {
+            if (window.App && window.App.loadPageHeader) {
+                window.App.loadPageHeader({
+                    entityType: 'Accredited Company',
+                    entityId: company.acco_id,
+                    parentName: parentCompany.parent_company,
+                    title: company.name,
+                    description: details.description
+                });
+            }
         }
 
         function populateDetails(company, details) {
@@ -95,17 +101,17 @@ document.addEventListener('DOMContentLoaded', () => {
             const registrationContainer = document.getElementById('registration-details-col');
             const contactContainer = document.getElementById('contact-details-col');
 
-            const opStatusColor = company.operationalStatus === 'Operational' ? 'var(--color-success)' : (company.operationalStatus === 'Non-operational' ? 'var(--color-warning)' : 'var(--color-danger)');
-            const accStatusColor = company.accreditationStatus === 'Accredited' ? 'var(--color-success)' : (company.accreditationStatus === 'Pending Accreditation' ? 'var(--color-warning)' : 'var(--color-danger)');
+            const opStatusClass = company.operationalStatus.toLowerCase().replace(/\s+/g, '-');
+            const accStatusClass = company.accreditationStatus.toLowerCase().replace(/\s+/g, '-');
             const stars = (window.App && window.App.renderStars) ? window.App.renderStars(company.rating) : `${company.rating || 0}/5`;
 
             const accreditationFields = {
-                "Operational Status": `<span class="status-badge-table" style="background-color: ${opStatusColor};">${company.operationalStatus}</span>`,
-                "Accreditation Status": `<span class="status-badge-table" style="background-color: ${accStatusColor};">${company.accreditationStatus}</span>`,
+                "Operational Status": `<span class="status-badge-table status-${opStatusClass}">${company.operationalStatus}</span>`,
+                "Accreditation Status": `<span class="status-badge-table status-${accStatusClass}">${company.accreditationStatus}</span>`,
                 "Rating": `
-                    <div style="margin-top: var(--space-40);">
+                    <div class="rating-container">
                         ${stars}
-                        <a href="#" style="font-size: var(--font-size-S); display: block; margin-top: var(--space-4);">View Ratings Details</a>
+                        <a href="#" class="rating-details-link">View Ratings Details</a>
                     </div>
                 `
             };
@@ -129,25 +135,25 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const createListHTML = (fields) => {
                 return Object.entries(fields)
-                    .map(([key, value]) => `<li style="padding: var(--space-8) 0; display: flex; justify-content: space-between; align-items: center;"><span>${key}:</span> <strong style="text-align: right; font-weight: var(--font-weight-regular);">${value}</strong></li>`)
+                    .map(([key, value]) => `<li class="details-list-item"><span>${key}:</span> <strong>${value}</strong></li>`)
                     .join('');
             };
 
             accreditationContainer.innerHTML = `
-                <h3 style="font-weight: var(--font-weight-bold); margin-bottom: var(--space-8);">Accreditation</h3>
-                <ul style="list-style: none; padding: 0; margin: 0; font-size: var(--font-size-sm);">
+                <h3 class="details-subheader">Accreditation</h3>
+                <ul class="details-list">
                     ${createListHTML(accreditationFields)}
                 </ul>`;
 
             registrationContainer.innerHTML = `
-                <h3 style="font-weight: var(--font-weight-bold); margin-bottom: var(--space-8);">Business Registration</h3>
-                <ul style="list-style: none; padding: 0; margin: 0; font-size: var(--font-size-sm);">
+                <h3 class="details-subheader">Business Registration</h3>
+                <ul class="details-list">
                     ${createListHTML(registrationFields)}
                 </ul>`;
 
             contactContainer.innerHTML = `
-                <h3 style="font-weight: var(--font-weight-bold); margin-bottom: var(--space-8);">Business Contact</h3>
-                <ul style="list-style: none; padding: 0; margin: 0; font-size: var(--font-size-sm);">
+                <h3 class="details-subheader">Business Contact</h3>
+                <ul class="details-list">
                     ${createListHTML(contactFields)}
                 </ul>`;
         }
@@ -209,7 +215,7 @@ document.addEventListener('DOMContentLoaded', () => {
         function updateTableFooters() {
             const createFooterContent = (count, colspan, itemType) => {
                 const text = `${count} ${itemType}${count !== 1 ? 's' : ''} found`;
-                return `<tr><td colspan="${colspan}" style="text-align: center;">${text}</td></tr>`;
+                return `<tr><td colspan="${colspan}" class="table-message-cell">${text}</td></tr>`;
             };
 
             if (tableFooters.sites) tableFooters.sites.innerHTML = createFooterContent(AppState.sites.filtered.length, 6, 'site');
@@ -226,7 +232,7 @@ document.addEventListener('DOMContentLoaded', () => {
         function renderTable(data, body, rowRenderer) {
             const colSpan = body.closest('table').querySelector('thead tr').children.length;
             if (data.length === 0) {
-                body.innerHTML = `<tr><td colspan="${colSpan}" style="text-align:center;">No records found.</td></tr>`;
+                body.innerHTML = `<tr><td colspan="${colSpan}" class="table-message-cell">No records found.</td></tr>`;
             } else {
                 const sortedData = [...data].sort((a, b) => (a.name || a.contact_details.name).localeCompare(b.name || b.contact_details.name));
                 body.innerHTML = sortedData.map(rowRenderer).join('');
@@ -234,29 +240,29 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         const renderSiteRow = (site, index) => {
-            const opStatusColor = site.operationalStatus === 'Operational' ? 'var(--color-success)' : (site.operationalStatus === 'Non-operational' ? 'var(--color-warning)' : 'var(--color-danger)');
+            const opStatusClass = site.operationalStatus.toLowerCase().replace(/\s+/g, '-');
             return `<tr>
                 <td>${index + 1}</td>
                 <td>${site.brch_id}</td>
                 <td>${site.name}</td>
-                <td><span class="status-badge-table" style="background-color: ${opStatusColor};">${site.operationalStatus}</span></td>
+                <td><span class="status-badge-table status-${opStatusClass}">${site.operationalStatus}</span></td>
                 <td>${site.location.suburb}, ${site.location.state}</td>
-                <td><a href="site-dashboard.html?id=${site.brch_id}" class="btn btn-secondary" style="height: 40px;">View</a></td>
+                <td><a href="site-dashboard.html?id=${site.brch_id}" class="btn btn-secondary btn-h-40">View</a></td>
             </tr>`;
         };
         
         const renderAffiliatedRow = (af, index) => {
-            const opStatusColor = af.operationalStatus === 'Operational' ? 'var(--color-success)' : (af.operationalStatus === 'Non-operational' ? 'var(--color-warning)' : 'var(--color-danger)');
+            const opStatusClass = af.operationalStatus.toLowerCase().replace(/\s+/g, '-');
             return `<tr>
                 <td>${index + 1}</td>
                 <td>${af.afco_id}</td>
                 <td>${af.name}</td>
-                <td><span class="status-badge-table" style="background-color: ${opStatusColor};">${af.operationalStatus}</span></td>
-                <td><a href="affiliated-company-dashboard.html?id=${af.afco_id}" class="btn btn-secondary" style="height: 40px;">View</a></td>
+                <td><span class="status-badge-table status-${opStatusClass}">${af.operationalStatus}</span></td>
+                <td><a href="affiliated-company-dashboard.html?id=${af.afco_id}" class="btn btn-secondary btn-h-40">View</a></td>
             </tr>`;
         };
         
-        const renderContactRow = (contact, index) => `<tr><td>${index + 1}</td><td>${contact.integration_id}</td><td>${contact.contact_details.name}</td><td>${contact.organisation_association.position}</td><td>${contact.organisation_association.role}</td><td>${contact.contact_purpose || 'N/A'}</td><td><a href="contact-record.html?id=${contact.integration_id}" class="btn btn-secondary" style="height: 40px;">View</a></td></tr>`;
+        const renderContactRow = (contact, index) => `<tr><td>${index + 1}</td><td>${contact.integration_id}</td><td>${contact.contact_details.name}</td><td>${contact.organisation_association.position}</td><td>${contact.organisation_association.role}</td><td>${contact.contact_purpose || 'N/A'}</td><td><a href="contact-record.html?id=${contact.integration_id}" class="btn btn-secondary btn-h-40">View</a></td></tr>`;
         
         initializeDashboard();
     }

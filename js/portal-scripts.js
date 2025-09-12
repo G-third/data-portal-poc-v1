@@ -86,23 +86,55 @@ document.addEventListener('DOMContentLoaded', () => {
     function loadPageHeader(data) {
         const container = document.getElementById('page-header-container');
         if (!container) return;
+
         fetch('page-header.html')
             .then(res => res.ok ? res.text() : Promise.reject('Failed to load page-header.html'))
             .then(template => {
-                const populatedHtml = template
-                    .replace('{{PAGE_TITLE}}', data.title || '')
-                    .replace('{{PAGE_DESCRIPTION}}', data.description || '');
-                container.innerHTML = populatedHtml;
+                container.innerHTML = template;
+
+                const badgeContainer = container.querySelector('#page-header-badge-container');
+                const parentContainer = container.querySelector('#page-header-parent-container');
+                const descContainer = container.querySelector('#page-header-desc-container');
+                const titleEl = container.querySelector('#page-header-main-title');
+                const actionContainer = container.querySelector('#page-header-action-container');
+
+                if (data.entityType && data.entityId) {
+                    container.querySelector('#page-header-badge-type').textContent = data.entityType;
+                    container.querySelector('#page-header-badge-id').textContent = data.entityId;
+                    badgeContainer.classList.remove('hidden');
+                }
+
+                if (data.parentName) {
+                    container.querySelector('#page-header-parent-name').textContent = data.parentName;
+                    parentContainer.classList.remove('hidden');
+                }
+
+                if (data.title) {
+                    titleEl.textContent = data.title;
+                }
+
+                if (data.description) {
+                    container.querySelector('#page-header-main-desc').innerHTML = data.description; // Use innerHTML to allow for <strong> etc.
+                    descContainer.classList.remove('hidden');
+                }
+
+                if (data.fullWidth) {
+                    actionContainer.classList.add('hidden');
+                } else if (data.actionButtonHtml && actionContainer) {
+                    actionContainer.innerHTML = data.actionButtonHtml;
+                    actionContainer.style.visibility = 'visible';
+                }
             })
             .catch(err => console.error('Error loading page header:', err));
     }
 
     // Rating logic
     function renderStars(rating) {
-        let starsHtml = '<span style="color: var(--color-text-primary); font-size: 18px; white-space: nowrap;">';
+        let starsHtml = '<span class="star-rating-container">';
         const numericRating = parseInt(rating, 10) || 0;
         for (let i = 1; i <= 5; i++) {
-            starsHtml += i <= numericRating ? '<i class="bi bi-star-fill" style="margin-right: 2px;"></i>' : '<i class="bi bi-star" style="margin-right: 2px;"></i>';
+            const starClass = i <= numericRating ? 'bi-star-fill' : 'bi-star';
+            starsHtml += `<i class="bi ${starClass} star-rating-star"></i>`;
         }
         starsHtml += '</span>';
         return starsHtml;

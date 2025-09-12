@@ -1,12 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
     if (document.getElementById('ac-table-body')) {
-        // Load the dynamic page header
-        if (window.App && window.App.loadPageHeader) {
-            window.App.loadPageHeader({
-                title: 'Companies & Sites',
-                description: 'View and manage all companies and sites under your parent company. Use the tabs and filters to navigate your corporate structure.'
-            });
-        }
 
         // --- STATE & DOM ELEMENTS ---
         let AppState = {
@@ -41,6 +34,16 @@ document.addEventListener('DOMContentLoaded', () => {
                 const parentData = data.parent_companies.find(pc => pc.pcom_id === "PCOM-00001");
                 if (!parentData) throw new Error("Parent company not found in JSON.");
 
+                // Load the page header with parent company context
+                if (window.App && window.App.loadPageHeader) {
+                    window.App.loadPageHeader({
+                        entityType: 'Parent Company',
+                        entityId: parentData.pcom_id,
+                        title: 'Companies & Sites',
+                        description: 'View and manage all companies and sites under your parent company. Use the tabs and filters to navigate your corporate structure.'
+                    });
+                }
+
                 const accreditedCompanies = parentData.accredited_companies || [];
                 const affiliatedCompanies = parentData.affiliated_companies || [];
                 const accreditedNames = accreditedCompanies.map(ac => ac.name);
@@ -56,7 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 updateTabCounts();
             } catch (error) {
                 console.error("Error on Companies page:", error);
-                if (acTableBody) acTableBody.innerHTML = `<tr><td colspan="8" style="color: var(--color-danger);">${error.message}</td></tr>`;
+                if (acTableBody) acTableBody.innerHTML = `<tr><td colspan="8" class="table-message-cell text-danger">${error.message}</td></tr>`;
             }
         }
         
@@ -134,7 +137,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     }
                 }
                 const text = `${count} ${pluralItemType} found`;
-                return `<tr><td colspan="${colspan}" style="text-align: center;">${text}</td></tr>`;
+                return `<tr><td colspan="${colspan}" class="table-message-cell">${text}</td></tr>`;
             };
             
             if(tableFooters.accredited) tableFooters.accredited.innerHTML = createFooterContent(AppState.accredited.filtered.length, 8, 'company');
@@ -151,7 +154,7 @@ document.addEventListener('DOMContentLoaded', () => {
         function renderTable(data, body, rowRenderer) {
             const colSpan = body.closest('table').querySelector('thead tr').children.length;
             if (data.length === 0) {
-                body.innerHTML = `<tr><td colspan="${colSpan}" style="text-align:center;">No matching records found.</td></tr>`;
+                body.innerHTML = `<tr><td colspan="${colSpan}" class="table-message-cell">No matching records found.</td></tr>`;
             } else {
                 const sortedData = [...data].sort((a, b) => a.name.localeCompare(b.name));
                 body.innerHTML = sortedData.map(rowRenderer).join('');
@@ -159,11 +162,10 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         const renderAccreditedRow = (ac, index) => {
-            const opStatusColor = ac.operationalStatus === 'Operational' ? 'var(--color-success)' : (ac.operationalStatus === 'Non-operational' ? 'var(--color-warning)' : 'var(--color-danger)');
-            const accStatusColor = ac.accreditationStatus === 'Accredited' ? 'var(--color-success)' : (ac.accreditationStatus === 'Pending Accreditation' ? 'var(--color-warning)' : 'var(--color-danger)');
-
-            const opStatusBadge = `<span class="status-badge-table" style="background-color: ${opStatusColor};">${ac.operationalStatus}</span>`;
-            const accStatusBadge = `<span class="status-badge-table" style="background-color: ${accStatusColor};">${ac.accreditationStatus}</span>`;
+            const opStatusClass = ac.operationalStatus.toLowerCase().replace(/\s+/g, '-');
+            const accStatusClass = ac.accreditationStatus.toLowerCase().replace(/\s+/g, '-');
+            const opStatusBadge = `<span class="status-badge-table status-${opStatusClass}">${ac.operationalStatus}</span>`;
+            const accStatusBadge = `<span class="status-badge-table status-${accStatusClass}">${ac.accreditationStatus}</span>`;
             
             // Use the global star rendering function, with a fallback
             const stars = (window.App && window.App.renderStars) ? window.App.renderStars(ac.rating) : `${ac.rating || 0}/5`;
@@ -176,32 +178,32 @@ document.addEventListener('DOMContentLoaded', () => {
                 <td>${accStatusBadge}</td>
                 <td>${opStatusBadge}</td>
                 <td>${(ac.company_branches || []).length}</td>
-                <td><a href="accredited-company-dashboard.html?id=${ac.acco_id}" class="btn btn-secondary" style="height: 40px;">View</a></td>
+                <td><a href="accredited-company-dashboard.html?id=${ac.acco_id}" class="btn btn-secondary btn-h-40">View</a></td>
             </tr>`;
         };
 
         const renderAffiliatedRow = (af, index) => {
-            const opStatusColor = af.operationalStatus === 'Operational' ? 'var(--color-success)' : (af.operationalStatus === 'Non-operational' ? 'var(--color-warning)' : 'var(--color-danger)');
+            const opStatusClass = af.operationalStatus.toLowerCase().replace(/\s+/g, '-');
             return `<tr>
                 <td>${index + 1}</td>
                 <td>${af.afco_id}</td>
                 <td>${af.name}</td>
-                <td><span class="status-badge-table" style="background-color: ${opStatusColor};">${af.operationalStatus}</span></td>
+                <td><span class="status-badge-table status-${opStatusClass}">${af.operationalStatus}</span></td>
                 <td>${af.workingWith}</td>
-                <td><a href="affiliated-company-dashboard.html?id=${af.afco_id}" class="btn btn-secondary" style="height: 40px;">View</a></td>
+                <td><a href="affiliated-company-dashboard.html?id=${af.afco_id}" class="btn btn-secondary btn-h-40">View</a></td>
             </tr>`;
         };
 
         const renderSiteRow = (site, index) => {
-            const opStatusColor = site.operationalStatus === 'Operational' ? 'var(--color-success)' : (site.operationalStatus === 'Non-operational' ? 'var(--color-warning)' : 'var(--color-danger)');
+            const opStatusClass = site.operationalStatus.toLowerCase().replace(/\s+/g, '-');
             return `<tr>
                 <td>${index + 1}</td>
                 <td>${site.brch_id}</td>
                 <td>${site.name}</td>
-                <td><span class="status-badge-table" style="background-color: ${opStatusColor};">${site.operationalStatus}</span></td>
+                <td><span class="status-badge-table status-${opStatusClass}">${site.operationalStatus}</span></td>
                 <td>${site.location.suburb}, ${site.location.state}</td>
                 <td>${site.parent_company_name}</td>
-                <td><a href="site-dashboard.html?id=${site.brch_id}" class="btn btn-secondary" style="height: 40px;">View</a></td>
+                <td><a href="site-dashboard.html?id=${site.brch_id}" class="btn btn-secondary btn-h-40">View</a></td>
             </tr>`;
         };
 

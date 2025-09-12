@@ -2,14 +2,6 @@ document.addEventListener('DOMContentLoaded', () => {
     // Check if we are on the Contact Management page by looking for a specific element
     if (document.getElementById('parent-contacts-tbody')) {
 
-        // Use the global App object to load the dynamic page header
-        if (window.App && window.App.loadPageHeader) {
-            window.App.loadPageHeader({
-                title: 'Contact Management',
-                description: 'A central directory of all contacts associated with your parent company, accredited companies, and sites.'
-            });
-        }
-
         // --- STATE & DOM ELEMENTS ---
         const AppState = {
             parent: { all: [], filtered: [] },
@@ -75,6 +67,21 @@ document.addEventListener('DOMContentLoaded', () => {
                 const parentData = companiesData.parent_companies.find(pc => pc.pcom_id === PCOM_ID);
                 if (!parentData) throw new Error("Parent company not found in JSON.");
 
+                // Load the page header with parent company context
+                if (window.App && window.App.loadPageHeader) {
+                    window.App.loadPageHeader({
+                        entityType: 'Parent Company',
+                        entityId: parentData.pcom_id,
+                        title: 'Contact Management',
+                        description: 'A central directory of all contacts associated with your parent company, accredited companies, and sites.',
+                        actionButtonHtml: `
+                            <button class="btn btn-primary">
+                                Add New Contact <i class="bi bi-plus-lg"></i>
+                            </button>
+                        `
+                    });
+                }
+
                 const accoIds = new Set(parentData.accredited_companies.map(ac => ac.acco_id));
                 const siteIds = new Set(parentData.accredited_companies.flatMap(ac => ac.company_branches.map(s => s.brch_id)));
                 const afcoIds = new Set(parentData.affiliated_companies.map(af => af.afco_id));
@@ -93,7 +100,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             } catch (error) {
                 console.error("Error on Contact Management page:", error);
-                tableBodies.parent.innerHTML = `<tr><td colspan="6" style="text-align:center; color: var(--color-danger);">${error.message}</td></tr>`;
+                tableBodies.parent.innerHTML = `<tr><td colspan="6" class="table-message-cell text-danger">${error.message}</td></tr>`;
             }
         }
 
@@ -175,15 +182,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
         function renderAllTables() {
             renderTable(AppState.parent.filtered, tableBodies.parent, renderParentRow);
-            renderTable(AppState.accredited.filtered, tableBodies.accredited, renderAccreditedRow);
-            renderTable(AppState.sites.filtered, tableBodies.sites, renderSiteRow);
-            renderTable(AppState.affiliated.filtered, tableBodies.affiliated, renderAffiliatedRow);
+            renderTable(AppState.accredited.filtered, tableBodies.accredited, renderEntityContactRow);
+            renderTable(AppState.sites.filtered, tableBodies.sites, renderEntityContactRow);
+            renderTable(AppState.affiliated.filtered, tableBodies.affiliated, renderEntityContactRow);
         }
         
         function renderTable(data, body, rowRenderer) {
             const colSpan = body.closest('table').querySelector('thead tr').children.length;
             if (data.length === 0) {
-                body.innerHTML = `<tr><td colspan="${colSpan}" style="text-align:center;">No matching records found.</td></tr>`;
+                body.innerHTML = `<tr><td colspan="${colSpan}" class="table-message-cell">No matching records found.</td></tr>`;
             } else {
                 const sortedData = [...data].sort((a, b) => a.contact_details.name.localeCompare(b.contact_details.name));
                 body.innerHTML = sortedData.map(rowRenderer).join('');
@@ -191,9 +198,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         const renderParentRow = (c, index) => `<tr><td>${index + 1}</td><td><strong>${c.contact_details.name}</strong></td><td>${c.organisation_association.position}</td><td>${c.contact_record_type}</td><td>${c.contact_purpose || 'N/A'}</td><td><a href="contact-record.html?id=${c.integration_id}" class="btn btn-secondary btn-h-40">View</a></td></tr>`;
-        const renderAccreditedRow = (c, index) => `<tr><td>${index + 1}</td><td><strong>${c.contact_details.name}</strong></td><td>${c.associated_entity_name}</td><td>${c.organisation_association.position}</td><td>${c.contact_record_type}</td><td>${c.contact_purpose || 'N/A'}</td><td><a href="contact-record.html?id=${c.integration_id}" class="btn btn-secondary btn-h-40">View</a></td></tr>`;
-        const renderSiteRow = (c, index) => `<tr><td>${index + 1}</td><td><strong>${c.contact_details.name}</strong></td><td>${c.associated_entity_name}</td><td>${c.organisation_association.position}</td><td>${c.contact_record_type}</td><td>${c.contact_purpose || 'N/A'}</td><td><a href="contact-record.html?id=${c.integration_id}" class="btn btn-secondary btn-h-40">View</a></td></tr>`;
-        const renderAffiliatedRow = (c, index) => `<tr><td>${index + 1}</td><td><strong>${c.contact_details.name}</strong></td><td>${c.associated_entity_name}</td><td>${c.organisation_association.position}</td><td>${c.contact_record_type}</td><td>${c.contact_purpose || 'N/A'}</td><td><a href="contact-record.html?id=${c.integration_id}" class="btn btn-secondary btn-h-40">View</a></td></tr>`;
+        const renderEntityContactRow = (c, index) => `<tr><td>${index + 1}</td><td><strong>${c.contact_details.name}</strong></td><td>${c.associated_entity_name}</td><td>${c.organisation_association.position}</td><td>${c.contact_record_type}</td><td>${c.contact_purpose || 'N/A'}</td><td><a href="contact-record.html?id=${c.integration_id}" class="btn btn-secondary btn-h-40">View</a></td></tr>`;
 
         // --- START THE APPLICATION ---
         fetchData();

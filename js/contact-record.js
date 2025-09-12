@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const contactIdFromUrl = urlParams.get('id');
 
     // --- DOM ELEMENTS ---
-    const contactHeaderEl = document.getElementById('contact-header');
+    const pageHeaderContainerEl = document.getElementById('page-header-container');
     const contactDetailsContainerEl = document.getElementById('contact-details-container');
     const associationsTableEl = document.getElementById('associations-table');
     const associationsDescriptionEl = document.getElementById('associations-description');
@@ -81,16 +81,15 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function populateHeader(summary, details) {
-        contactHeaderEl.innerHTML = `
-            <div class="contact-header-badge-container">
-                <span class="entity">Contact</span>
-                <span class="pcom">${details.integration_id.replace('CRL', 'CON')}</span>
-            </div>
-            <div class="h1box">
-                <h1>${details.personalDetails.title} ${details.personalDetails.firstName} ${details.personalDetails.lastName}</h1>
-                <p><strong>Primary Position:</strong> ${summary.organisation_association.position}</p>
-            </div>
-        `;
+        if (window.App && window.App.loadPageHeader) {
+            window.App.loadPageHeader({
+                entityType: 'Contact',
+                entityId: details.integration_id.replace('CRL', 'CON'),
+                title: `${details.personalDetails.title} ${details.personalDetails.firstName} ${details.personalDetails.lastName}`,
+                description: `<strong>Primary Position:</strong> ${summary.organisation_association.position}`,
+                fullWidth: true
+            });
+        }
     }
 
     function populateDetails(details) {
@@ -143,9 +142,9 @@ document.addEventListener('DOMContentLoaded', () => {
                     <td>${role.contact_purpose || 'N/A'}</td>
                 </tr>
             `).join('');
-            tableFoot.innerHTML = `<tr><td colspan="6">Total Associations: ${associatedRoles.length}</td></tr>`;
+            tableFoot.innerHTML = `<tr><td colspan="6" class="table-message-cell">Total Associations: ${associatedRoles.length}</td></tr>`;
         } else {
-            tableBody.innerHTML = '<tr><td colspan="6">No associations found for this contact.</td></tr>';
+            tableBody.innerHTML = '<tr><td colspan="6" class="table-message-cell">No associations found for this contact.</td></tr>';
             tableFoot.innerHTML = '';
         }
     }
@@ -174,13 +173,13 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function displayError(message) {
-        contactHeaderEl.innerHTML = `<h1>Error</h1><p>${message}</p>`;
+        if (pageHeaderContainerEl) pageHeaderContainerEl.innerHTML = `<h1>Error</h1><p>${message}</p>`;
         contactDetailsContainerEl.innerHTML = '';
-        if (associationsTableEl) associationsTableEl.style.display = 'none';
+        if (associationsTableEl) associationsTableEl.classList.add('hidden');
         const hr = document.querySelector('hr');
-        if(hr) hr.style.display = 'none';
+        if(hr) hr.classList.add('hidden');
         const toolbar = document.querySelector('.table-toolbar');
-        if(toolbar) toolbar.style.display = 'none';
+        if(toolbar) toolbar.classList.add('hidden');
     }
 
     // --- INITIALIZATION ---

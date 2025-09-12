@@ -2,15 +2,6 @@ document.addEventListener('DOMContentLoaded', () => {
     // This check ensures the code only runs on the correct page
     if (document.getElementById('level1-select')) {
 
-        // --- THIS IS THE NEW LINE THAT MAKES THE HEADER WORK ---
-        if (window.App && window.App.loadPageHeader) {
-            window.App.loadPageHeader({
-                title: 'Compliance & Accreditation',
-                description: 'This is your central hub to manage and track all submissions to the NIQM department. Start by selecting the company below. Submission options will update based on your choices.'
-            });
-        }
-        // ---------------------------------------------------------
-
         const level1Select = document.getElementById('level1-select');
         const level2Wrapper = document.getElementById('level2-wrapper');
         const level2Select = document.getElementById('level2-select');
@@ -29,6 +20,16 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (!parentCompany) {
                     console.error("Parent company 'National Infrastructure Solutions Ltd' not found.");
                     return;
+                }
+
+                // Load the page header with parent company context
+                if (window.App && window.App.loadPageHeader) {
+                    window.App.loadPageHeader({
+                        entityType: 'Parent Company',
+                        entityId: parentCompany.pcom_id,
+                        title: 'Compliance & Accreditation',
+                        description: 'This is your central hub to manage and track all submissions to the NIQM department. Start by selecting the company below. Submission options will update based on your choices.'
+                    });
                 }
 
                 accreditedCompanies = parentCompany.accredited_companies || [];
@@ -76,38 +77,39 @@ document.addEventListener('DOMContentLoaded', () => {
                 funding: document.getElementById('card-funding'),
                 accreditation: document.getElementById('card-new-company-accreditation')
             };
-            Object.values(cards).forEach(card => { if (card) card.style.display = 'none'; });
-            submissionSection.style.display = 'none';
+            Object.values(cards).forEach(card => { if (card) card.classList.add('hidden'); });
+            submissionSection.classList.add('hidden');
             const selectedLevel1 = level1Select.value;
 
             if (selectedLevel1 === parentCompany.pcom_id) {
-                if (cards.determination) cards.determination.style.display = 'block';
-                if (cards.financial) cards.financial.style.display = 'block';
-                if (cards.accreditation) cards.accreditation.style.display = 'block';
-                submissionSection.style.display = 'flex';
+                if (cards.determination) cards.determination.classList.remove('hidden');
+                if (cards.financial) cards.financial.classList.remove('hidden');
+                if (cards.accreditation) cards.accreditation.classList.remove('hidden');
+                submissionSection.classList.remove('hidden');
             } else {
                 const selectedAC = accreditedCompanies.find(ac => ac.acco_id === selectedLevel1);
                 if (!selectedAC) return;
                 const selectedSite = level2Select.value;
                 if (!selectedSite || selectedSite === selectedAC.acco_id) {
-                    if (cards.financial) cards.financial.style.display = 'block';
-                    if (cards.quality) cards.quality.style.display = 'block';
-                    submissionSection.style.display = 'flex';
+                    if (cards.financial) cards.financial.classList.remove('hidden');
+                    if (cards.quality) cards.quality.classList.remove('hidden');
+                    submissionSection.classList.remove('hidden');
                 } else {
-                    if (cards.quality) cards.quality.style.display = 'block';
-                    if (cards.funding) cards.funding.style.display = 'block';
-                    submissionSection.style.display = 'flex';
+                    if (cards.quality) cards.quality.classList.remove('hidden');
+                    if (cards.funding) cards.funding.classList.remove('hidden');
+                    submissionSection.classList.remove('hidden');
                 }
             }
         }
 
         function handleLevel1Change() {
             const selectedValue = level1Select.value;
-            if (selectedValue === parentCompany.pcom_id) {
-                level2Wrapper.style.display = 'none';
-            } else {
+            const isParent = selectedValue === parentCompany.pcom_id;
+
+            level2Wrapper.classList.toggle('hidden', isParent);
+
+            if (!isParent) {
                 populateLevel2Select(selectedValue);
-                level2Wrapper.style.display = 'block';
             }
             updateVisibleCards();
         }

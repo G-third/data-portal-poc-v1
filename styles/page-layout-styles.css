@@ -1,319 +1,292 @@
-/* --- UTILITIES & HELPERS --- */
-.text-danger { color: var(--color-danger); }
-.text-warning { color: var(--color-warning); }
-.text-success { color: var(--color-success); }
-.text-muted { color: var(--color-placeholder-grey); }
-.m-0 { margin: 0; }
-.btn-h-40 { height: 40px; }
+/*
+    PAGE-LAYOUT-STYLES.CSS
 
-/* --- SHARED COMPONENT STYLES --- */
-.page-divider {
-    height: 4px;
-    background-color: var(--color-black);
-    border: none;
-}
-.entity-badge-container {
-    display: flex;
-    align-items: center;
-    gap: 0;
-    margin-bottom: var(--space-8);
-}
-.entity-badge-container .entity, .entity-badge-container .pcom {
-    font-size: var(--font-size-xs);
-}
-.details-list {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    font-size: var(--font-size-sm);
-}
-.details-list-item {
-    padding: var(--space-8) 0;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-.details-list-value {
-    text-align: right;
-    font-weight: var(--font-weight-regular);
-}
-.overview-list {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    font-size: var(--font-size-sm);
-}
-.overview-list-item {
-    padding: var(--space-16) 0;
-}
-.status-badge-table.status-operational, .status-badge-table.status-closed { background-color: var(--color-success); }
-.status-badge-table.status-non-operational, .status-badge-table.status-pending { background-color: var(--color-warning); }
-.status-badge-table.status-decommissioned, .status-badge-table.status-action-required { background-color: var(--color-danger); }
+    This file contains CSS rules that are specific to the layout and
+    composition of individual pages or complex components that are not
+    part of the base design system.
 
-/* --- index.html --- */
-.welcome-banner {
-    padding-bottom: var(--space-24);
-    margin-bottom: var(--space-24);
-}
-.welcome-banner h2 {
-    font-size: var(--font-size-lg);
-    margin: 0;
-}
-.about-portal-accordion {
-    margin-bottom: var(--space-32);
-}
-.stat-link {
-    text-decoration: none;
-    color: inherit;
-    display: block;
-    border-radius: 4px;
-    transition: background-color var(--transition-speed) ease;
-}
-.stat-link:hover {
-    text-decoration: underline;
-}
-.parent-company-summary {
-    align-items: flex-start;
-    margin-top: var(--space-48);
-}
+    - Page-specific containers and wrappers
+    - Component variations for a particular context
+    - Complex grid or flexbox layouts unique to a page
+
+    This helps keep base-styles.css clean and focused on reusable,
+    atomic components.
+*/
+
+/* --- Page: Main Dashboard (index.html) --- */
 .parent-company-details {
-    border-left: 1px solid var(--color-border);
-    padding-top: var(--space-32);
+    /* border-left: 1px solid var(--color-border); */
+    padding-top: var(--space-l);
 }
-.parent-company-details h3 {
-    font-weight: var(--font-weight-bold);
-    margin-bottom: var(--space-8);
+
+.stats-section {
+    margin-top: var(--space-xl);
+    border-top: 1px solid var(--color-border);
 }
-#pcom-details-list {
-    margin-bottom: var(--space-24);
+
+.stats-section .row {
+    margin-top: var(--space-2xl);
 }
-.stats-container {
-    margin-top: var(--space-64);
-}
-.stats-row {
-    margin-top: var(--space-48);
-}
+
 .stat-item {
     text-align: center;
 }
-.stat-item .stat-number {
-    font-size: var(--font-size-lg);
+
+.stat-link {
+    display: block; /* Makes the entire block clickable */
+    color: var(--color-foreground);
+    text-decoration: none;
+    transition: transform 0.15s ease-out;
+    padding: var(--space-xs);
+}
+
+.stat-link:hover {
+    transform: translateY(-4px); /* Adds a subtle lift effect on hover */
+}
+
+.stat-number {
+    font-size: var(--font-size-xl);
     font-weight: var(--font-weight-bold);
 }
-.stat-item .stat-label {
-    font-size: var(--font-size-xs);
+
+.stat-label {
+    font-size: var(--font-size-s);
 }
-.dashboard-divider {
-    margin-top: var(--space-48);
-    margin-bottom: var(--space-32);
+
+.hr-strong {
+    height: 4px;
+    background-color: var(--color-foreground);
+    border: none;
+    margin-top: var(--space-l);
+    margin-bottom: var(--space-l);
 }
-.dashboard-column {
-    padding-bottom: var(--space-48);
+
+.dashboard-summary .dashboard-summary-col {
+    padding-bottom: var(--space-2xl);
 }
-.dashboard-column.bordered {
+
+.dashboard-summary .dashboard-summary-col:not(:last-child) {
     border-right: 1px solid var(--color-border);
 }
-.dashboard-column h3 {
-    font-size: var(--font-size-lg);
-}
-.dashboard-column .btn {
-    margin-top: var(--space-24);
-}
 
-/* --- compliance-and-accreditation.html --- */
-.case-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: var(--space-24);
-}
-.case-table th, .case-table td {
-    padding: var(--space-16);
-    text-align: left;
-    border-bottom: 1px solid var(--color-border);
-    font-size: var(--font-size-sm);
-}
-.case-table th {
-    font-weight: var(--font-weight-bold);
-    background-color: var(--color-footer-bg);
-}
-.case-table .case-id-col {
-    width: 150px;
-    text-align: left;
-}
-.status-badge-table {
-    padding: var(--space-4) var(--space-8);
-    border-radius: 4px;
-    font-size: var(--font-size-xs);
-    font-weight: var(--font-weight-bold);
-    color: var(--color-white);
-    text-transform: uppercase;
-}
-.action-card { display: none; } /* Hide cards by default */
-.action-card.card-submission {
-    flex: 1 1 180px;
-}
-.step-header {
-    margin-top: var(--space-96);
-}
-.company-selector-row {
-    align-items: flex-start;
-}
-.company-selector-col .row {
-    text-align: center;
-}
-.company-selector-col .form-group-wrapper {
-    flex: 1 1 50%;
-}
-.site-selector-wrapper {
-    margin-top: var(--space-32);
-}
-#level2-wrapper {
-    flex: 1 1 50%;
-    display: none;
-}
-.submission-cards-container {
-    padding-left: 80px;
-    padding-right: 20px;
-}
-#submission-section {
-    display: none; /* JS will toggle this */
-}
-.submission-cards-flex {
-    display: flex;
-    gap: var(--space-24);
-    flex-wrap: wrap;
-}
-.compliance-divider {
-    margin-top: var(--space-96);
-    margin-bottom: var(--space-32);
-}
-
-/* --- contact-management.html --- */
-.page-header-action-row {
-    align-items: flex-start;
-    justify-content: space-between;
-    margin-bottom: var(--space-48);
-}
-.page-header-action-row .add-button-wrapper {
-    text-align: right;
-    padding-top: var(--space-96);
-}
-
-/* --- *-dashboard.html (accredited, affiliated, site) --- */
-.back-button {
-    margin-bottom: var(--space-32);
-}
-.entity-header-row {
-    margin-top: var(--space-16);
-}
-.entity-header .text-content-wrapper {
+.dashboard-summary .text-content-wrapper {
     max-width: none;
 }
-.details-accordion {
-    margin-top: var(--space-48);
+
+.dashboard-summary h3 {
+    font-size: var(--font-size-xl);
 }
-.details-accordion.mb-64 {
-    margin-bottom: var(--space-64);
+
+.dashboard-summary ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: var(--font-size-m);
 }
-.details-accordion .row {
-    align-items: flex-start;
+
+.dashboard-summary li {
+    padding: var(--space-s) 0;
 }
-.details-accordion .btn {
-    margin-top: var(--space-24);
+
+.dashboard-summary .btn {
+    margin-top: var(--space-m);
 }
-.overview-accordion {
-    margin-top: var(--space-24);
-    margin-bottom: var(--space-64);
+
+/* --- Page: Entity Dashboards (accredited-company-dashboard.html, etc.) --- */
+.back-button {
+    margin-bottom: var(--space-l);
+    height: 44px;
 }
-.overview-column {
-    padding-bottom: 0;
+.back-button .bi-arrow-left {
+    margin-right: var(--space-xs);
+    margin-left: 0;
+}
+
+.entity-header-row {
+    margin-bottom: 0;
+}
+
+.entity-badge-container {
+    margin-bottom: var(--space-s);
+}
+
+.details-accordion, .overview-accordion {
+    margin-bottom: 0;
+}
+
+.details-subheader {
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--space-xs);
+    font-size: var(--font-size-l); /* Match h3 */
+}
+
+.rating-container {
+    margin-top: var(--space-xl);
+}
+
+.rating-details-link {
+    font-size: var(--font-size-s);
+    display: block;
+    margin-top: var(--space-xxs);
 }
 .overview-column.bordered {
     border-right: 1px solid var(--color-border);
 }
-.overview-column .text-content-wrapper {
-    max-width: none;
-}
-.overview-column h3 {
-    font-size: var(--font-size-lg);
-}
-.contacts-section h2 {
-    font-size: var(--font-size-lg);
-    margin-bottom: var(--space-24);
+
+.overview-list {
+    list-style: none;
+    padding: 0;
+    margin: var(--space-s) 0 0 0;
+    font-size: var(--font-size-m);
 }
 
-/* --- contact-record.html --- */
+.overview-list-item {
+    padding: var(--space-xs) 0;
+}
+
+.contacts-section {
+    margin-bottom: var(--space-m);
+}
+
+/* --- Page: Contact Record (contact-record.html) --- */
 .contact-record-row {
-    align-items: flex-start;
+    margin-bottom: var(--space-2xl);
 }
+
 .contact-details-col {
-    border-left: 1px solid var(--color-border);
+    /* border-left: 1px solid var(--color-border); */
 }
-.contact-details-container-wrapper {
-    padding-top: var(--space-32);
-}
+
 .contact-record-divider {
-    margin-top: var(--space-64);
-    margin-bottom: var(--space-32);
+    margin-top: var(--space-2xl);
+    margin-bottom: var(--space-2xl);
 }
+
 .associations-header-row {
-    align-items: flex-end;
+    align-items: center;
+    margin-bottom: var(--space-m);
 }
-#associations-description {
-    margin: var(--space-8) 0 0 0;
-}
+
 .associations-actions {
     text-align: right;
 }
-.associations-actions .btn-group {
-    display: inline-flex;
-    gap: var(--space-16);
-}
-#associations-table .th-small {
-    width: 50px;
-}
-.contact-header-badge-container {
-    display: flex;
-    align-items: center;
-    gap: 0;
-    margin-bottom: var(--space-8);
-    font-size: var(--font-size-xs);
-}
-.details-subheader {
-    font-weight: var(--font-weight-bold);
-    margin-bottom: var(--space-8);
+
+.m-0 {
+    margin: 0 !important;
 }
 
-/* --- companies-and-sites.html --- */
-.companies-sites-main {
-    padding-top: var(--space-48);
+/* --- Page: Compliance & Accreditation (compliance-and-accreditation.html) --- */
+.step-header {
+    margin-bottom: var(--space-s);
 }
 
-/* --- footer.html --- */
-.footer-copyright {
-    font-size: var(--font-size-xs);
-    margin-top: var(--space-16);
+.company-selector-box {
+    background-color: var(--color-background-subtle);
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    /* This padding will contain the negative margins of the .row inside it */
+    padding: var(--space-l);
+    margin-bottom: var(--space-2xl);
 }
 
-/* --- page-header.html --- */
+.submission-cards-flex {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: var(--space-m);
+}
+
+.page-divider.compliance-divider {
+    margin-top: var(--space-4xl);
+}
+
+.data-table .case-id-col {
+    width: 15%;
+    min-width: 140px;
+}
+
+/* --- Page: Companies & Sites (companies-and-sites.html) --- */
+/* This container is now just a placeholder, the margin is handled by the component's wrapper */
+.page-header-container { }
+
+/* --- Page: Vertical separator for blocks --- */
+.vertical-separator-a {
+    margin-bottom: var(--space-2xl);
+}
+
+/* --- Component: Page Header Action Button Layout --- */
+.page-header-main-content-row {
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-top: var(--space-xxs)
+}
+.page-header-main-content-row > .col {
+    padding-top: 0;
+    padding-bottom: 0;
+}
+.page-header-action-wrapper {
+    flex: 0 0 auto; /* Don't grow, don't shrink, base size on content */
+    text-align: right;
+    min-width: 50%; /* Reserve space for a button */
+    visibility: hidden; /* Hide by default, but keep space */
+}
+
+/* --- Component: Page Header (page-header.html) --- */
 .page-header-wrapper {
-    margin-bottom: var(--space-48);
+    margin-bottom: var(--space-xl);
+    background-color: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--space-xxs);
+    padding: var(--space-l);
+    /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); */
 }
 .page-header-entity-info {
     display: flex;
-    align-items: center;
-    gap: 0;
-    margin-bottom: var(--space-4);
+    font-size: var(--font-size-s);
+    margin-bottom: 0; /* no gap below the badges */
 }
-.page-header-entity-info .entity, .page-header-entity-info .pcom {
-    font-size: var(--font-size-xs);
+
+.page-header-entity-info .entity {
+    background-color: var(--color-foreground-muted);
 }
-.page-header-parent-company-name .pcom {
+
+.page-header-parent-company-name {
     font-size: var(--font-size-base);
+    margin-bottom: 0; /* no gap below the badges */
 }
-.page-header-title h1 {
-    margin-top: var(--space-24);
+
+.page-header-wrapper .h1box {
+    margin-top: 0; /* h1box itself has no top margin */
+    margin-bottom: 0;
 }
+
+.page-header-title {
+    margin-bottom: var(--space-s);
+}
+
 .page-header-description p {
-    margin-top: var(--space-16);
+    font-size: var(--font-size-base);
+    margin: 0;
+}
+
+/* --- Style Guide Helpers --- */
+.sg-button-row {
+    align-items: center;
+    gap: var(--space-m);
+}
+.sg-component-wrapper {
+    margin-bottom: var(--space-2xl);
+}
+.sg-component-title {
+    margin-bottom: var(--space-s);
+}
+.sg-notification-grid {
+    display: grid;
+    gap: var(--space-s);
+    margin-bottom: var(--space-2xl);
+}
+.sg-content-card-wrapper {
+    max-width: 400px;
+}
+.accordion-content.is-open {
+    max-height: fit-content;
 }

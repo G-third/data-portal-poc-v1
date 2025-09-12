@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     // Check for a unique element on this page to ensure the script runs only here.
-    if (document.getElementById('pcom-id-badge')) {
+    if (document.querySelector('.parent-company-summary')) {
         
         const PCOM_ID = 'PCOM-00001'; // Hardcoded Parent Company ID for this user session
 
@@ -26,15 +26,20 @@ document.addEventListener('DOMContentLoaded', () => {
 
             } catch (error) {
                 console.error("Error on Dashboard:", error);
-                document.querySelector('.container').innerHTML = `<p style="color: var(--color-danger);">${error.message}</p>`;
+                document.querySelector('.container').innerHTML = `<div class="notification notification-danger"><i class="bi bi-exclamation-triangle-fill"></i><div class="notification-content"><p>${error.message}</p></div></div>`;
             }
         }
 
         function populateHeader(company) {
-            document.getElementById('pcom-id-badge').textContent = company.pcom_id;
-            document.getElementById('pcom-name').textContent = company.parent_company;
-            // Assuming a description might be added to the JSON later.
-            document.getElementById('pcom-description').textContent = 'This is your corporate command centre. It presents the parent company\'s core details alongside a high-level summary of the group\'s most critical operational data and tasks.';
+            if (window.App && window.App.loadPageHeader) {
+                window.App.loadPageHeader({
+                    entityType: 'Parent Company',
+                    entityId: company.pcom_id,
+                    title: company.parent_company,
+                    description: 'This is your corporate command centre. It presents the parent company\'s core details alongside a high-level summary of the group\'s most critical operational data and tasks.',
+                    fullWidth: true
+                });
+            }
         }
 
         function populateDetails(company) {
@@ -42,27 +47,27 @@ document.addEventListener('DOMContentLoaded', () => {
             if (!detailsContainer) return;
 
             const statusValue = company.operationalStatus || 'N/A';
-            const statusColor = statusValue === 'Operational' ? 'var(--color-success)' : 'var(--color-placeholder-grey)';
+            const statusClass = statusValue.toLowerCase().replace(/\s+/g, '-');
             
             detailsContainer.innerHTML = `
-                <h3 style="font-weight: var(--font-weight-bold); margin-bottom: var(--space-8);">Details</h3>
+                <h3 class="details-subheader">Details</h3>
                 <ul class="details-list">
                     <li>
                         <span>Operational Status:</span>
                         <strong>
-                            <span class="status-badge-table" style="background-color: ${statusColor};">${statusValue}</span>
+                            <span class="status-badge-table status-${statusClass}">${statusValue}</span>
                         </strong>
                     </li>
                 </ul>
 
-                <h3 style="font-weight: var(--font-weight-bold); margin-bottom: var(--space-8);">Organisational Details</h3>
+                <h3 class="details-subheader">Organisational Details</h3>
                 <ul class="details-list">
                     <li><span>Organisation Purpose:</span><strong>Public-Private Partnership Facilitator</strong></li>
                     <li><span>Organisation Type:</span><strong>Federal Statutory Authority</strong></li>
                     <li><span>Organisation Type Effective Date:</span><strong>01 Jul 2010</strong></li>
                 </ul>
 
-                <h3 style="font-weight: var(--font-weight-bold); margin-bottom: var(--space-8);">Incorporation Details</h3>
+                <h3 class="details-subheader">Incorporation Details</h3>
                 <ul class="details-list">
                     <li><span>ABN:</span><strong>25 123 456 789</strong></li>
                     <li><span>Incorporation ID Type:</span><strong>ACN</strong></li>
@@ -71,7 +76,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <li><span>Incorporated Association Name:</span><strong>National Infrastructure Solutions</strong></li>
                 </ul>
 
-                <h3 style="font-weight: var(--font-weight-bold); margin-bottom: var(--space-8);">Special Project Authority Details</h3>
+                <h3 class="details-subheader">Special Project Authority Details</h3>
                 <ul class="details-list">
                     <li><span>SPA Status:</span><strong>Not Applicable</strong></li>
                 </ul>

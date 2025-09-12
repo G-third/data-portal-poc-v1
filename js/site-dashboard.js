@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     // Check for a unique element on this page to ensure the script runs only here.
-    if (document.getElementById('site-id-badge')) {
+    if (document.getElementById('business-ops-col')) {
         
         const urlParams = new URLSearchParams(window.location.search);
         let siteId = urlParams.get('id');
@@ -65,7 +65,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const siteDetails = detailsData.details.find(d => d.brch_id === siteId);
                 if (!siteDetails) throw new Error(`Details for site ID '${siteId}' not found.`);
 
-                populateHeader(siteData, siteDetails);
+                populateHeader(siteData, siteDetails, parentAccreditedCompany);
                 populateDetails(siteData, siteDetails, parentAccreditedCompany);
                 
                 const siteContacts = (contactsData.associated_contacts || []).filter(contact => contact.associated_entity_id === siteId);
@@ -83,10 +83,16 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         // --- UI POPULATION ---
-        function populateHeader(site, details) {
-            document.getElementById('site-id-badge').textContent = site.brch_id;
-            document.getElementById('site-name').textContent = site.name;
-            document.getElementById('site-description').textContent = details.description;
+        function populateHeader(site, details, parentAccreditedCompany) {
+            if (window.App && window.App.loadPageHeader) {
+                window.App.loadPageHeader({
+                    entityType: 'Site',
+                    entityId: site.brch_id,
+                    parentName: parentAccreditedCompany.name, // The parent is the Accredited Co.
+                    title: site.name,
+                    description: details.description
+                });
+            }
         }
 
         function populateDetails(site, details, parentAcco) {
@@ -163,7 +169,7 @@ document.addEventListener('DOMContentLoaded', () => {
         function updateTableFooters() {
             const createFooterContent = (count, colspan, itemType) => {
                 const text = `${count} ${itemType}${count !== 1 ? 's' : ''} found`;
-                return `<tr><td colspan="${colspan}" style="text-align: center;">${text}</td></tr>`;
+                return `<tr><td colspan="${colspan}" class="table-message-cell">${text}</td></tr>`;
             };
 
             if (tableFooters.contacts) tableFooters.contacts.innerHTML = createFooterContent(AppState.contacts.filtered.length, 7, 'contact');
@@ -176,7 +182,7 @@ document.addEventListener('DOMContentLoaded', () => {
         function renderTable(data, body, rowRenderer) {
             const colSpan = body.closest('table').querySelector('thead tr').children.length;
             if (data.length === 0) {
-                body.innerHTML = `<tr><td colspan="${colSpan}" style="text-align:center;">No records found.</td></tr>`;
+                body.innerHTML = `<tr><td colspan="${colSpan}" class="table-message-cell">No records found.</td></tr>`;
             } else {
                 const sortedData = [...data].sort((a, b) => a.contact_details.name.localeCompare(b.contact_details.name));
                 body.innerHTML = sortedData.map(rowRenderer).join('');

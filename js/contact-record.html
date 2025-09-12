@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Record - NIQM Gateway</title>
+
+    <link rel="stylesheet" href="styles/base-styles.css">
+    <link rel="stylesheet" href="styles/page-layout-styles.css">
+</head>
+<body>
+
+    <header class="header" id="main-header"></header>
+
+    <main class="content">
+        <div class="container">
+            <div class="row contact-record-row">
+                <!-- Left Column: Contact Name & Primary Role -->
+                <div class="col colpaddright">
+                    <div id="page-header-container"></div>
+                </div>
+                <!-- Right Column: Detailed Information -->
+                <div class="col colpaddleft contact-details-col">
+                    <div id="contact-details-container" class="contact-details-container-wrapper">
+                        <!-- JS will populate this -->
+                    </div>
+                </div>
+            </div>
+
+            <hr class="page-divider contact-record-divider">
+
+            <!-- Associated Roles & Entities -->
+            <div class="style-guide-section">
+                <div class="row associations-header-row table-toolbar">
+                    <div class="col">
+                        <h2 class="style-guide-heading m-0">Associated Roles & Entities</h2>
+                        <p id="associations-description"></p>
+                    </div>
+                    <div class="col associations-actions">
+                        <div class="btn-group">
+                            <button id="edit-association-btn" class="btn btn-secondary">Edit Selected</button>
+                            <button id="add-association-btn" class="btn btn-primary">Add New Association <i class="bi bi-plus-lg"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <table id="associations-table" class="data-table">
+                    <thead>
+                        <tr>
+                            <th class="th-small">#</th>
+                            <th class="th-small"><input type="checkbox" id="select-all-checkbox" class="form-check m-0"></th>
+                            <th>Associated Entity</th>
+                            <th>Role</th>
+                            <th>Position</th>
+                            <th>Contact Purpose</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                    <tfoot></tfoot>
+                </table>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer" id="main-footer"></footer>
+
+    <script src="js/portal-scripts.js"></script>
+    <script src="js/contact-record.js"></script>
+</body>
+</html>
