@@ -1,0 +1,1501 @@
+[
+  {
+    "contact_id": "CRL-10001",
+    "account_id": "PCOM-00001",
+    "operational_role": "Chairman",
+    "compliance_designations": [
+      "Owner"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2010-07-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10002",
+    "account_id": "PCOM-00001",
+    "operational_role": "Chief Executive Officer",
+    "compliance_designations": [
+      "Account administrator"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2018-01-15",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10003",
+    "account_id": "PCOM-00001",
+    "operational_role": "Company Secretary",
+    "compliance_designations": [
+      "Account administrator"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2019-03-19",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10004",
+    "account_id": "PCOM-00001",
+    "operational_role": "Chief Operating Officer",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2020-06-22",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10005",
+    "account_id": "PCOM-00001",
+    "operational_role": "Head of Compliance",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2021-09-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10006",
+    "account_id": "PCOM-00001",
+    "operational_role": "Chief Financial Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-02-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10007",
+    "account_id": "PCOM-00001",
+    "operational_role": "HR Manager",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2021-01-11",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10008",
+    "account_id": "PCOM-00001",
+    "operational_role": "IT Director",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2020-05-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10009",
+    "account_id": "AFCO-00100",
+    "operational_role": "Account Manager",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2022-11-11",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10010",
+    "account_id": "AFCO-00101",
+    "operational_role": "Liaison Officer",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2021-09-19",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10011",
+    "account_id": "AFCO-00102",
+    "operational_role": "Client Relationship Manager",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-02-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10012",
+    "account_id": "AFCO-00103",
+    "operational_role": "Business Development",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2022-06-21",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10013",
+    "account_id": "AFCO-00104",
+    "operational_role": "Contracts Manager",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2024-01-30",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10014",
+    "account_id": "AFCO-00105",
+    "operational_role": "Partnerships Coordinator",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-03-15",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10015",
+    "account_id": "AFCO-00106",
+    "operational_role": "Account Executive",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2022-08-09",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10016",
+    "account_id": "ACCO-00010",
+    "operational_role": "Managing Director",
+    "compliance_designations": [
+      "Owner"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2015-08-10",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10017",
+    "account_id": "ACCO-00010",
+    "operational_role": "General Manager - Operations",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2021-03-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10018",
+    "account_id": "ACCO-00010",
+    "operational_role": "Quality Assurance Manager",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-07-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10019",
+    "account_id": "ACCO-00010",
+    "operational_role": "Financial Manager",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2024-01-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10020",
+    "account_id": "ACCO-00011",
+    "operational_role": "Director",
+    "compliance_designations": [
+      "Owner"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2016-09-15",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10021",
+    "account_id": "ACCO-00011",
+    "operational_role": "Director of Rail Operations",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2021-11-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10022",
+    "account_id": "ACCO-00011",
+    "operational_role": "Office Manager",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2021-11-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10023",
+    "account_id": "ACCO-00012",
+    "operational_role": "CEO",
+    "compliance_designations": [
+      "Owner"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2020-01-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10024",
+    "account_id": "ACCO-00012",
+    "operational_role": "National Projects Director",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2021-01-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10025",
+    "account_id": "ACCO-00012",
+    "operational_role": "Finance Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-03-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10026",
+    "account_id": "ACCO-00014",
+    "operational_role": "Director",
+    "compliance_designations": [
+      "Owner"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2018-05-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10027",
+    "account_id": "ACCO-00014",
+    "operational_role": "General Manager",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2019-05-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10028",
+    "account_id": "ACCO-00014",
+    "operational_role": "Compliance Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2021-06-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10029",
+    "account_id": "ACCO-00015",
+    "operational_role": "Principal Surveyor",
+    "compliance_designations": [
+      "Owner"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2017-08-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10030",
+    "account_id": "ACCO-00015",
+    "operational_role": "Lead Surveyor",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2019-09-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10031",
+    "account_id": "ACCO-00015",
+    "operational_role": "Finance Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2021-10-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10032",
+    "account_id": "BRCHO-00120",
+    "operational_role": "Site Supervisor",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-07-18",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10033",
+    "account_id": "BRCHO-00120",
+    "operational_role": "Site Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-07-18",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10034",
+    "account_id": "BRCHO-00121",
+    "operational_role": "Site Supervisor",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2022-02-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10035",
+    "account_id": "BRCHO-00121",
+    "operational_role": "Logistics Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-02-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10036",
+    "account_id": "BRCHO-00122",
+    "operational_role": "Site Manager (VIC)",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2022-11-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10037",
+    "account_id": "BRCHO-00122",
+    "operational_role": "Site Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2024-05-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10038",
+    "account_id": "BRCHO-00123",
+    "operational_role": "Site Foreman",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-06-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10039",
+    "account_id": "BRCHO-00123",
+    "operational_role": "Site Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-06-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10040",
+    "account_id": "BRCHO-00124",
+    "operational_role": "Site Manager (QLD)",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-09-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10041",
+    "account_id": "BRCHO-00124",
+    "operational_role": "Logistics Coordinator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-09-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10042",
+    "account_id": "BRCHO-00125",
+    "operational_role": "Regional Supervisor",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-10-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10043",
+    "account_id": "BRCHO-00125",
+    "operational_role": "Office Coordinator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-10-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10044",
+    "account_id": "BRCHO-00126",
+    "operational_role": "State Manager (SA)",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-11-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10045",
+    "account_id": "BRCHO-00126",
+    "operational_role": "Operations Assistant",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-11-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10046",
+    "account_id": "BRCHO-00127",
+    "operational_role": "Project Manager",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-12-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10047",
+    "account_id": "BRCHO-00127",
+    "operational_role": "Project Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-12-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10048",
+    "account_id": "BRCHO-00128",
+    "operational_role": "Depot Manager",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-01-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10049",
+    "account_id": "BRCHO-00128",
+    "operational_role": "Depot Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-01-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10050",
+    "account_id": "BRCHO-00129",
+    "operational_role": "Depot Supervisor",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-03-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10051",
+    "account_id": "BRCHO-00129",
+    "operational_role": "Shift Coordinator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-03-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10052",
+    "account_id": "BRCHO-00130",
+    "operational_role": "Yard Master",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2022-04-05",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10053",
+    "account_id": "BRCHO-00130",
+    "operational_role": "Site Clerk",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-04-05",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10054",
+    "account_id": "BRCHO-00131",
+    "operational_role": "Senior Project Manager",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2022-04-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10055",
+    "account_id": "BRCHO-00131",
+    "operational_role": "Project Coordinator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-04-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10056",
+    "account_id": "BRCHO-00132",
+    "operational_role": "Project Director",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2022-05-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10057",
+    "account_id": "BRCHO-00132",
+    "operational_role": "Project Assistant",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-05-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10058",
+    "account_id": "BRCHO-00133",
+    "operational_role": "Construction Manager",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2022-06-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10059",
+    "account_id": "BRCHO-00133",
+    "operational_role": "Site Secretary",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-06-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10060",
+    "account_id": "BRCHO-00134",
+    "operational_role": "Project Manager",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2022-07-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10061",
+    "account_id": "BRCHO-00134",
+    "operational_role": "Community Liaison",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-07-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10062",
+    "account_id": "BRCHO-00135",
+    "operational_role": "Site Engineer",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2022-08-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10063",
+    "account_id": "BRCHO-00135",
+    "operational_role": "HSE Advisor",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-08-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10064",
+    "account_id": "BRCHO-00136",
+    "operational_role": "Site Manager",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2022-09-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10065",
+    "account_id": "BRCHO-00136",
+    "operational_role": "Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-09-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10066",
+    "account_id": "BRCHO-00137",
+    "operational_role": "Regional Manager",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2022-10-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10067",
+    "account_id": "BRCHO-00137",
+    "operational_role": "Office Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-10-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10068",
+    "account_id": "BRCHO-00138",
+    "operational_role": "Project Lead",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2022-11-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10069",
+    "account_id": "BRCHO-00138",
+    "operational_role": "Site Clerk",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-11-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10070",
+    "account_id": "BRCHO-00139",
+    "operational_role": "Site Manager (NT)",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2022-12-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10071",
+    "account_id": "BRCHO-00139",
+    "operational_role": "Project Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-12-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10072",
+    "account_id": "BRCHO-00140",
+    "operational_role": "Site Supervisor",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-01-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10073",
+    "account_id": "BRCHO-00140",
+    "operational_role": "Office Manager",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-01-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10074",
+    "account_id": "BRCHO-00141",
+    "operational_role": "Head of Operations",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2021-07-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10075",
+    "account_id": "BRCHO-00141",
+    "operational_role": "Office Manager",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-08-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10076",
+    "account_id": "BRCHO-00142",
+    "operational_role": "Senior Surveyor",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-02-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10077",
+    "account_id": "BRCHO-00142",
+    "operational_role": "Survey Technician",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-02-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10078",
+    "account_id": "BRCHO-00143",
+    "operational_role": "Lead Surveyor (VIC)",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-03-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10079",
+    "account_id": "BRCHO-00143",
+    "operational_role": "Office Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-03-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10080",
+    "account_id": "BRCHO-00144",
+    "operational_role": "Lead Surveyor (QLD)",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-04-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10081",
+    "account_id": "BRCHO-00144",
+    "operational_role": "Draftsperson",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-04-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10082",
+    "account_id": "BRCHO-00145",
+    "operational_role": "State Manager (WA)",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-05-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10083",
+    "account_id": "BRCHO-00145",
+    "operational_role": "Field Coordinator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-05-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10084",
+    "account_id": "BRCHO-00146",
+    "operational_role": "Branch Manager",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-06-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10085",
+    "account_id": "BRCHO-00146",
+    "operational_role": "Office Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-06-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10086",
+    "account_id": "BRCHO-00147",
+    "operational_role": "State Manager (TAS)",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-07-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10087",
+    "account_id": "BRCHO-00147",
+    "operational_role": "Survey Assistant",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-07-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10088",
+    "account_id": "BRCHO-00148",
+    "operational_role": "Project Surveyor",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-08-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10089",
+    "account_id": "BRCHO-00148",
+    "operational_role": "Project Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-08-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10090",
+    "account_id": "BRCHO-00149",
+    "operational_role": "Regional Manager (NT)",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-09-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10091",
+    "account_id": "BRCHO-00149",
+    "operational_role": "Office Coordinator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-09-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10092",
+    "account_id": "BRCHO-00150",
+    "operational_role": "Field Supervisor",
+    "compliance_designations": [
+      "Primary contact"
+    ],
+    "is_primary_employer": true,
+    "start_date": "2023-10-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-10093",
+    "account_id": "BRCHO-00150",
+    "operational_role": "Field Assistant",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-10-01",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11001",
+    "account_id": "BRCHO-00120",
+    "operational_role": "Finance Clerk",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-08-19",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11002",
+    "account_id": "BRCHO-00120",
+    "operational_role": "Safety Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-08-20",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11003",
+    "account_id": "BRCHO-00121",
+    "operational_role": "Accounts Payable",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-02-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11004",
+    "account_id": "BRCHO-00121",
+    "operational_role": "Compliance Assistant",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-02-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11005",
+    "account_id": "BRCHO-00122",
+    "operational_role": "Finance Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-11-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11006",
+    "account_id": "BRCHO-00122",
+    "operational_role": "Site Auditor",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-11-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11007",
+    "account_id": "BRCHO-00123",
+    "operational_role": "Accounts Clerk",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-06-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11008",
+    "account_id": "BRCHO-00123",
+    "operational_role": "Safety Coordinator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-06-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11009",
+    "account_id": "BRCHO-00124",
+    "operational_role": "Finance Assistant",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-09-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11010",
+    "account_id": "BRCHO-00124",
+    "operational_role": "Compliance Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-09-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11011",
+    "account_id": "BRCHO-00125",
+    "operational_role": "Accounts Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-10-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11012",
+    "account_id": "BRCHO-00125",
+    "operational_role": "Compliance Clerk",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-10-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11013",
+    "account_id": "BRCHO-00126",
+    "operational_role": "Finance Manager",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-11-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11014",
+    "account_id": "BRCHO-00126",
+    "operational_role": "Compliance Coordinator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-11-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11015",
+    "account_id": "BRCHO-00127",
+    "operational_role": "Accounts Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-12-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11016",
+    "account_id": "BRCHO-00127",
+    "operational_role": "Safety Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-12-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11017",
+    "account_id": "BRCHO-00128",
+    "operational_role": "Finance Clerk",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-01-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11018",
+    "account_id": "BRCHO-00128",
+    "operational_role": "Compliance Assistant",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-01-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11019",
+    "account_id": "BRCHO-00129",
+    "operational_role": "Accounts Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-03-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11020",
+    "account_id": "BRCHO-00129",
+    "operational_role": "Safety Representative",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-03-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11021",
+    "account_id": "BRCHO-00130",
+    "operational_role": "Finance Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-04-06",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11022",
+    "account_id": "BRCHO-00130",
+    "operational_role": "Compliance Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-04-07",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11023",
+    "account_id": "BRCHO-00131",
+    "operational_role": "Accounts Payable",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-04-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11024",
+    "account_id": "BRCHO-00131",
+    "operational_role": "Safety Advisor",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-04-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11025",
+    "account_id": "BRCHO-00132",
+    "operational_role": "Finance Clerk",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-05-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11026",
+    "account_id": "BRCHO-00132",
+    "operational_role": "Compliance Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-05-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11027",
+    "account_id": "BRCHO-00133",
+    "operational_role": "Accounts Manager",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-06-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11028",
+    "account_id": "BRCHO-00133",
+    "operational_role": "Compliance Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-06-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11029",
+    "account_id": "BRCHO-00134",
+    "operational_role": "Finance Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-07-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11030",
+    "account_id": "BRCHO-00134",
+    "operational_role": "Compliance Assistant",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-07-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11031",
+    "account_id": "BRCHO-00135",
+    "operational_role": "Accounts Clerk",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-08-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11032",
+    "account_id": "BRCHO-00135",
+    "operational_role": "Safety Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-08-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11033",
+    "account_id": "BRCHO-00136",
+    "operational_role": "Finance Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-09-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11034",
+    "account_id": "BRCHO-00136",
+    "operational_role": "Compliance Coordinator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-09-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11035",
+    "account_id": "BRCHO-00137",
+    "operational_role": "Accounts Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-10-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11036",
+    "account_id": "BRCHO-00137",
+    "operational_role": "Safety Advisor",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-10-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11037",
+    "account_id": "BRCHO-00138",
+    "operational_role": "Finance Clerk",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-11-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11038",
+    "account_id": "BRCHO-00138",
+    "operational_role": "Compliance Assistant",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-11-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11039",
+    "account_id": "BRCHO-00139",
+    "operational_role": "Accounts Payable",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-12-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11040",
+    "account_id": "BRCHO-00139",
+    "operational_role": "Safety Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-12-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11041",
+    "account_id": "BRCHO-00140",
+    "operational_role": "Finance Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-01-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11042",
+    "account_id": "BRCHO-00140",
+    "operational_role": "Compliance Coordinator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-01-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11043",
+    "account_id": "BRCHO-00141",
+    "operational_role": "Finance Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-08-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11044",
+    "account_id": "BRCHO-00141",
+    "operational_role": "Compliance Assistant",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2022-08-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11045",
+    "account_id": "BRCHO-00142",
+    "operational_role": "Accounts Clerk",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-02-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11046",
+    "account_id": "BRCHO-00142",
+    "operational_role": "Safety Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-02-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11047",
+    "account_id": "BRCHO-00143",
+    "operational_role": "Finance Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-03-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11048",
+    "account_id": "BRCHO-00143",
+    "operational_role": "Compliance Coordinator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-03-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11049",
+    "account_id": "BRCHO-00144",
+    "operational_role": "Accounts Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-04-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11050",
+    "account_id": "BRCHO-00144",
+    "operational_role": "Safety Advisor",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-04-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11051",
+    "account_id": "BRCHO-00145",
+    "operational_role": "Finance Clerk",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-05-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11052",
+    "account_id": "BRCHO-00145",
+    "operational_role": "Compliance Assistant",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-05-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11053",
+    "account_id": "BRCHO-00146",
+    "operational_role": "Accounts Payable",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-06-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11054",
+    "account_id": "BRCHO-00146",
+    "operational_role": "Safety Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-06-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11055",
+    "account_id": "BRCHO-00147",
+    "operational_role": "Finance Administrator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-07-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11056",
+    "account_id": "BRCHO-00147",
+    "operational_role": "Compliance Coordinator",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-07-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11057",
+    "account_id": "BRCHO-00148",
+    "operational_role": "Accounts Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-08-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11058",
+    "account_id": "BRCHO-00148",
+    "operational_role": "Safety Advisor",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-08-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11059",
+    "account_id": "BRCHO-00149",
+    "operational_role": "Finance Clerk",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-09-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11060",
+    "account_id": "BRCHO-00149",
+    "operational_role": "Compliance Assistant",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-09-03",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11061",
+    "account_id": "BRCHO-00150",
+    "operational_role": "Accounts Payable",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-10-02",
+    "end_date": null
+  },
+  {
+    "contact_id": "CRL-11062",
+    "account_id": "BRCHO-00150",
+    "operational_role": "Safety Officer",
+    "compliance_designations": [],
+    "is_primary_employer": true,
+    "start_date": "2023-10-03",
+    "end_date": null
+  }
+]

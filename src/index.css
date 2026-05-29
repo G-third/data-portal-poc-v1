@@ -1,0 +1,232 @@
+@import "tailwindcss";
+
+@import "./theme-bridge.css";
+
+@import "@fontsource/roboto/400.css";
+@import "@fontsource/roboto/500.css";
+@import "@fontsource/roboto/700.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Theme tokens. Light mode anchored to pure white. Dark mode anchored to pure black. */
+:root {
+  /* Base corner radius: 4px for cards and blocks; smaller utility values
+   * derive from it below. Set in px so the radius doesn't scale with the
+   * type baseline. */
+  --radius: 4px;
+
+  --background: #ffffff;
+  --foreground: #0a0a0a;
+
+  --card: #ffffff;
+  --card-foreground: #0a0a0a;
+
+  --popover: #ffffff;
+  --popover-foreground: #0a0a0a;
+
+  --primary: #0a0a0a;
+  --primary-foreground: #fafafa;
+
+  --secondary: #ededed;
+  --secondary-foreground: #171717;
+
+  --muted: #ededed;
+  --muted-foreground: #525252;
+
+  --accent: #ededed;
+  --accent-foreground: #171717;
+
+  --border: #e5e5e5;
+  --input: #e5e5e5;
+  --ring: #0a0a0a;
+
+  /* Status colours: WCAG-compliant, carried over from the legacy tokens. */
+  --success: #0f8000;
+  --success-foreground: #ffffff;
+  --warning: #bd5500;
+  --warning-foreground: #ffffff;
+  --destructive: #a30000;
+  --destructive-foreground: #ffffff;
+  --info: #4a4a4a;
+  --info-foreground: #ffffff;
+
+  /* Charts (placeholder neutrals; charts parked for v1). */
+  --chart-1: #525252;
+  --chart-2: #737373;
+  --chart-3: #a3a3a3;
+  --chart-4: #d4d4d4;
+  --chart-5: #e5e5e5;
+
+  /* Sidebar (also doubles as the main page background so cards stand out). */
+  --sidebar: #f4f4f4;
+  --sidebar-foreground: #0a0a0a;
+  --sidebar-primary: #0a0a0a;
+  --sidebar-primary-foreground: #fafafa;
+  --sidebar-accent: #e5e5e5;
+  --sidebar-accent-foreground: #171717;
+  --sidebar-border: #d4d4d4;
+  --sidebar-ring: #0a0a0a;
+}
+
+.dark {
+  --background: #000000;
+  --foreground: #fafafa;
+
+  /* Card is slightly lighter than the sidebar/main background so cards remain
+   * visible when the main area uses the sidebar colour. */
+  --card: #171717;
+  --card-foreground: #fafafa;
+
+  --popover: #171717;
+  --popover-foreground: #fafafa;
+
+  --primary: #fafafa;
+  --primary-foreground: #0a0a0a;
+
+  --secondary: #171717;
+  --secondary-foreground: #fafafa;
+
+  --muted: #171717;
+  --muted-foreground: #a3a3a3;
+
+  --accent: #171717;
+  --accent-foreground: #fafafa;
+
+  --border: #262626;
+  --input: #262626;
+  --ring: #d4d4d4;
+
+  /* Status colours retained at the same WCAG values. They remain legible in dark mode. */
+  --success: #0f8000;
+  --success-foreground: #ffffff;
+  --warning: #bd5500;
+  --warning-foreground: #ffffff;
+  --destructive: #a30000;
+  --destructive-foreground: #ffffff;
+  --info: #a3a3a3;
+  --info-foreground: #0a0a0a;
+
+  --chart-1: #d4d4d4;
+  --chart-2: #a3a3a3;
+  --chart-3: #737373;
+  --chart-4: #525252;
+  --chart-5: #404040;
+
+  --sidebar: #0a0a0a;
+  --sidebar-foreground: #fafafa;
+  --sidebar-primary: #fafafa;
+  --sidebar-primary-foreground: #0a0a0a;
+  --sidebar-accent: #171717;
+  --sidebar-accent-foreground: #fafafa;
+  --sidebar-border: #262626;
+  --sidebar-ring: #d4d4d4;
+}
+
+/* Wire the CSS variables into Tailwind v4's theme so utilities resolve them. */
+@theme inline {
+  --font-sans: "Roboto", ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-lg: var(--radius);
+  --radius-xl: 6px;
+
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+}
+
+@keyframes accordion-down {
+  from {
+    height: 0;
+  }
+  to {
+    height: var(--radix-accordion-content-height);
+  }
+}
+@keyframes accordion-up {
+  from {
+    height: var(--radix-accordion-content-height);
+  }
+  to {
+    height: 0;
+  }
+}
+
+/* Base resets and project defaults. */
+@layer base {
+  *,
+  *::before,
+  *::after {
+    border-color: var(--color-border);
+  }
+
+  html {
+    /* Global baseline. Tailwind spacing, font scale, and rem-based radii
+     * scale from this value. */
+    font-size: 15.5px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "tnum" 1, "cv11" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Tabular numerals for table data, IDs, monetary values. Apply via a utility class. */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}

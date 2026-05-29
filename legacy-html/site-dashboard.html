@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Dashboard - NBIR Gateway</title>
+    <link rel="stylesheet" href="styles/base-styles.css">
+    <link rel="stylesheet" href="styles/page-layout-styles.css">
+</head>
+<body>
+    <div id="header"></div>
+    <main class="content">
+        <div class="container">
+            <!-- Row 1: Back Button -->
+            <a href="accredited-company-dashboard.html" id="back-to-acco-btn" class="btn btn-secondary back-button"><i class="bi bi-arrow-left"></i> Back to Accredited Company</a>
+            
+            <!-- Row 2: Company Header -->
+            <div class="row entity-header-row">
+                <div class="col">
+                    <div id="page-header-container"></div>
+                </div>
+            </div>
+
+            <!-- Accordion for Company Details -->
+            <div class="accordion-item details-accordion">
+                <button class="accordion-header">
+                    <i class="bi bi-chevron-right"></i>
+                    Site Details
+                </button>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="row">
+                            <div class="col colpaddright" id="business-ops-col">
+                                <!-- Business Operations details will be loaded here by JS -->
+                            </div>
+                            <div class="col" id="business-contact-col">
+                                <!-- Business Contact details will be loaded here by JS -->
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary">Update Site Info</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Key Site Overview Accordion -->
+            <div class="accordion-item overview-accordion vertical-separator-a">
+                <button class="accordion-header">
+                    <i class="bi bi-chevron-right"></i>
+                    Key Site Overview
+                </button>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="row">
+                            <div class="col overview-column bordered">
+                                <div class="text-content-wrapper">
+                                    <h3>Compliance Status</h3>
+                                    <ul class="overview-list">
+                                        <li class="overview-list-item">
+                                            <b class="text-success">Fully Compliant:</b> All certifications are current.
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col overview-column bordered">
+                                <div class="text-content-wrapper">
+                                    <h3>Active Issues</h3>
+                                    <ul class="overview-list">
+                                        <li class="overview-list-item">
+                                            No active issues reported for this site.
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col overview-column">
+                                <div class="text-content-wrapper">
+                                    <h3>Associated Funding</h3>
+                                     <ul class="overview-list">
+                                        <li class="overview-list-item">
+                                            <b>Project Grant #PG-2025-45:</b> $1.2M approved for site upgrade.
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contacts Table -->
+            <div>
+                <h2 class="contacts-section">Contacts</h2>
+                <div class="filter-bar">
+                    <div class="filter-group">
+                        <label for="contact-filter-name">Search by Name, ID or Position</label>
+                        <input type="text" id="contact-filter-name" class="filter-input" placeholder="e.g., Jane Smith, Manager or CONT-00120">
+                    </div>
+                    <div class="filter-group small">
+                        <label for="contact-filter-role">Filter by Role</label>
+                        <select id="contact-filter-role" class="filter-input"></select>
+                    </div>
+                     <div class="filter-group small">
+                        <label for="contact-filter-purpose">Filter by Purpose</label>
+                        <select id="contact-filter-purpose" class="filter-input"></select>
+                    </div>
+                </div>
+                 <table id="contacts-table" class="data-table">
+                    <thead><tr><th>#</th><th>Contact ID</th><th>Name</th><th>Position</th><th>Role</th><th>Contact Purpose(s)</th><th>Action</th></tr></thead>
+                    <tbody id="contacts-table-body"></tbody>
+                    <tfoot></tfoot>
+                </table>
+            </div>
+        </div>
+    </main>
+    <div id="footer"></div>
+    
+    <script src="js/portal-scripts.js"></script>
+    <script src="js/site-dashboard.js"></script>
+</body>
+</html>

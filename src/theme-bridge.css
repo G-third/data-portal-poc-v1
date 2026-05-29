@@ -1,0 +1,25 @@
+/*
+ * theme-bridge.css
+ *
+ * Placeholder for the mapping layer that translates proto/Stylist output
+ * (raw CSS custom properties) into the variable names shadcn/ui expects.
+ *
+ * When proto/Stylist emits tokens like:
+ *
+ *   :root {
+ *     --pstylist-brand-blue-500: #0066ff;
+ *     --pstylist-grey-50: #fafafa;
+ *   }
+ *
+ * map them here to the shadcn contract:
+ *
+ *   :root {
+ *     --primary: var(--pstylist-brand-blue-500);
+ *     --secondary: var(--pstylist-grey-50);
+ *   }
+ *
+ * This file is loaded after the default tokens in `index.css`, so any
+ * mapping here overrides the default. Keep this file the only place
+ * proto/Stylist names are referenced; the rest of the app talks to
+ * shadcn's variables only.
+ */

@@ -1,0 +1,1298 @@
+[
+  {
+    "contract_id": "CONTRACT-00001",
+    "afco_account_id": "AFCO-00100",
+    "acco_account_id": "ACCO-00010",
+    "start_date": "2024-07-18",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Marine and National Pavement Solutions."
+  },
+  {
+    "contract_id": "CONTRACT-00002",
+    "afco_account_id": "AFCO-00101",
+    "acco_account_id": "ACCO-00010",
+    "start_date": "2023-04-13",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Crossroad Urban Works and National Pavement Solutions."
+  },
+  {
+    "contract_id": "CONTRACT-00003",
+    "afco_account_id": "AFCO-00102",
+    "acco_account_id": "ACCO-00010",
+    "start_date": "2022-01-08",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Harbour City Utilities and National Pavement Solutions."
+  },
+  {
+    "contract_id": "CONTRACT-00004",
+    "afco_account_id": "AFCO-00103",
+    "acco_account_id": "ACCO-00010",
+    "start_date": "2022-02-15",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between MetroGrid Land Development and National Pavement Solutions."
+  },
+  {
+    "contract_id": "CONTRACT-00005",
+    "afco_account_id": "AFCO-00104",
+    "acco_account_id": "ACCO-00010",
+    "start_date": "2023-07-22",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Civil Dynamics Piling and National Pavement Solutions."
+  },
+  {
+    "contract_id": "CONTRACT-00006",
+    "afco_account_id": "AFCO-00105",
+    "acco_account_id": "ACCO-00010",
+    "start_date": "2022-08-21",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Oceanic Water Services and National Pavement Solutions."
+  },
+  {
+    "contract_id": "CONTRACT-00007",
+    "afco_account_id": "AFCO-00106",
+    "acco_account_id": "ACCO-00010",
+    "start_date": "2023-01-12",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Capital Projects Earthworks and National Pavement Solutions."
+  },
+  {
+    "contract_id": "CONTRACT-00008",
+    "afco_account_id": "AFCO-00200",
+    "acco_account_id": "ACCO-00016",
+    "start_date": "2023-09-08",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Pavement Solutions and AusBuild Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00009",
+    "afco_account_id": "AFCO-00201",
+    "acco_account_id": "ACCO-00016",
+    "start_date": "2022-06-27",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Crossroad Water and AusBuild Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00010",
+    "afco_account_id": "AFCO-00102",
+    "acco_account_id": "ACCO-00016",
+    "start_date": "2024-02-15",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Harbour City Utilities and AusBuild Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00011",
+    "afco_account_id": "AFCO-00202",
+    "acco_account_id": "ACCO-00016",
+    "start_date": "2024-11-26",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Bridgeforce Structural Steel and AusBuild Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00012",
+    "afco_account_id": "AFCO-00203",
+    "acco_account_id": "ACCO-00016",
+    "start_date": "2022-04-25",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Urban Renewal Projects and AusBuild Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00013",
+    "afco_account_id": "AFCO-00204",
+    "acco_account_id": "ACCO-00016",
+    "start_date": "2023-09-16",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Southern Star Landscaping and AusBuild Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00014",
+    "afco_account_id": "AFCO-00200",
+    "acco_account_id": "ACCO-00024",
+    "start_date": "2022-05-28",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Pavement Solutions and Crossroad Signalling."
+  },
+  {
+    "contract_id": "CONTRACT-00015",
+    "afco_account_id": "AFCO-00100",
+    "acco_account_id": "ACCO-00024",
+    "start_date": "2023-12-17",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Marine and Crossroad Signalling."
+  },
+  {
+    "contract_id": "CONTRACT-00016",
+    "afco_account_id": "AFCO-00205",
+    "acco_account_id": "ACCO-00024",
+    "start_date": "2023-06-07",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Western Projects Group and Crossroad Signalling."
+  },
+  {
+    "contract_id": "CONTRACT-00017",
+    "afco_account_id": "AFCO-00206",
+    "acco_account_id": "ACCO-00024",
+    "start_date": "2024-03-14",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Apex Geo-Engineers and Crossroad Signalling."
+  },
+  {
+    "contract_id": "CONTRACT-00018",
+    "afco_account_id": "AFCO-00203",
+    "acco_account_id": "ACCO-00024",
+    "start_date": "2023-08-09",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Urban Renewal Projects and Crossroad Signalling."
+  },
+  {
+    "contract_id": "CONTRACT-00019",
+    "afco_account_id": "AFCO-00207",
+    "acco_account_id": "ACCO-00027",
+    "start_date": "2022-10-27",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Utilities and Apex Geo-Engineers."
+  },
+  {
+    "contract_id": "CONTRACT-00020",
+    "afco_account_id": "AFCO-00201",
+    "acco_account_id": "ACCO-00027",
+    "start_date": "2024-08-25",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Crossroad Water and Apex Geo-Engineers."
+  },
+  {
+    "contract_id": "CONTRACT-00021",
+    "afco_account_id": "AFCO-00208",
+    "acco_account_id": "ACCO-00027",
+    "start_date": "2024-11-22",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Territory Works Roads and Apex Geo-Engineers."
+  },
+  {
+    "contract_id": "CONTRACT-00022",
+    "afco_account_id": "AFCO-00209",
+    "acco_account_id": "ACCO-00027",
+    "start_date": "2024-12-01",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Southern Star Concrete and Apex Geo-Engineers."
+  },
+  {
+    "contract_id": "CONTRACT-00023",
+    "afco_account_id": "AFCO-00210",
+    "acco_account_id": "ACCO-00027",
+    "start_date": "2022-02-11",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Civil Dynamics Demolition and Apex Geo-Engineers."
+  },
+  {
+    "contract_id": "CONTRACT-00024",
+    "afco_account_id": "AFCO-00211",
+    "acco_account_id": "ACCO-00027",
+    "start_date": "2024-09-08",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Harbour City Marine and Apex Geo-Engineers."
+  },
+  {
+    "contract_id": "CONTRACT-00025",
+    "afco_account_id": "AFCO-00212",
+    "acco_account_id": "ACCO-00027",
+    "start_date": "2023-12-05",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Central Plains Earthworks and Apex Geo-Engineers."
+  },
+  {
+    "contract_id": "CONTRACT-00026",
+    "afco_account_id": "AFCO-00213",
+    "acco_account_id": "ACCO-00027",
+    "start_date": "2024-07-10",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Oceanic Tunnelling and Apex Geo-Engineers."
+  },
+  {
+    "contract_id": "CONTRACT-00027",
+    "afco_account_id": "AFCO-00214",
+    "acco_account_id": "ACCO-00027",
+    "start_date": "2022-02-19",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Greenlink Waste Management and Apex Geo-Engineers."
+  },
+  {
+    "contract_id": "CONTRACT-00028",
+    "afco_account_id": "AFCO-00215",
+    "acco_account_id": "ACCO-00034",
+    "start_date": "2023-02-15",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Civil Surveying and Southern Star Concrete."
+  },
+  {
+    "contract_id": "CONTRACT-00029",
+    "afco_account_id": "AFCO-00207",
+    "acco_account_id": "ACCO-00034",
+    "start_date": "2022-05-16",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Utilities and Southern Star Concrete."
+  },
+  {
+    "contract_id": "CONTRACT-00030",
+    "afco_account_id": "AFCO-00101",
+    "acco_account_id": "ACCO-00034",
+    "start_date": "2024-02-03",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Crossroad Urban Works and Southern Star Concrete."
+  },
+  {
+    "contract_id": "CONTRACT-00031",
+    "afco_account_id": "AFCO-00103",
+    "acco_account_id": "ACCO-00034",
+    "start_date": "2023-08-05",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between MetroGrid Land Development and Southern Star Concrete."
+  },
+  {
+    "contract_id": "CONTRACT-00032",
+    "afco_account_id": "AFCO-00202",
+    "acco_account_id": "ACCO-00034",
+    "start_date": "2023-02-11",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Bridgeforce Structural Steel and Southern Star Concrete."
+  },
+  {
+    "contract_id": "CONTRACT-00033",
+    "afco_account_id": "AFCO-00203",
+    "acco_account_id": "ACCO-00034",
+    "start_date": "2024-05-16",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Urban Renewal Projects and Southern Star Concrete."
+  },
+  {
+    "contract_id": "CONTRACT-00034",
+    "afco_account_id": "AFCO-00216",
+    "acco_account_id": "ACCO-00034",
+    "start_date": "2022-03-14",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Rail Services and Southern Star Concrete."
+  },
+  {
+    "contract_id": "CONTRACT-00035",
+    "afco_account_id": "AFCO-00106",
+    "acco_account_id": "ACCO-00034",
+    "start_date": "2022-07-18",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Capital Projects Earthworks and Southern Star Concrete."
+  },
+  {
+    "contract_id": "CONTRACT-00036",
+    "afco_account_id": "AFCO-00217",
+    "acco_account_id": "ACCO-00040",
+    "start_date": "2024-12-13",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Urban Renewal and Western Projects Solutions."
+  },
+  {
+    "contract_id": "CONTRACT-00037",
+    "afco_account_id": "AFCO-00218",
+    "acco_account_id": "ACCO-00040",
+    "start_date": "2023-01-08",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Civil and Western Projects Solutions."
+  },
+  {
+    "contract_id": "CONTRACT-00038",
+    "afco_account_id": "AFCO-00219",
+    "acco_account_id": "ACCO-00040",
+    "start_date": "2023-06-27",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Southern Star Projects and Western Projects Solutions."
+  },
+  {
+    "contract_id": "CONTRACT-00039",
+    "afco_account_id": "AFCO-00220",
+    "acco_account_id": "ACCO-00040",
+    "start_date": "2022-06-15",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Coastal Link Landscaping and Western Projects Solutions."
+  },
+  {
+    "contract_id": "CONTRACT-00040",
+    "afco_account_id": "AFCO-00103",
+    "acco_account_id": "ACCO-00040",
+    "start_date": "2024-12-05",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between MetroGrid Land Development and Western Projects Solutions."
+  },
+  {
+    "contract_id": "CONTRACT-00041",
+    "afco_account_id": "AFCO-00104",
+    "acco_account_id": "ACCO-00040",
+    "start_date": "2024-01-12",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Civil Dynamics Piling and Western Projects Solutions."
+  },
+  {
+    "contract_id": "CONTRACT-00042",
+    "afco_account_id": "AFCO-00216",
+    "acco_account_id": "ACCO-00044",
+    "start_date": "2024-08-09",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Rail Services and Harbour City Utilities."
+  },
+  {
+    "contract_id": "CONTRACT-00043",
+    "afco_account_id": "AFCO-00100",
+    "acco_account_id": "ACCO-00044",
+    "start_date": "2022-06-15",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Marine and Harbour City Utilities."
+  },
+  {
+    "contract_id": "CONTRACT-00044",
+    "afco_account_id": "AFCO-00201",
+    "acco_account_id": "ACCO-00044",
+    "start_date": "2024-04-13",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Crossroad Water and Harbour City Utilities."
+  },
+  {
+    "contract_id": "CONTRACT-00045",
+    "afco_account_id": "AFCO-00221",
+    "acco_account_id": "ACCO-00044",
+    "start_date": "2024-06-27",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Apex Coastal Works and Harbour City Utilities."
+  },
+  {
+    "contract_id": "CONTRACT-00046",
+    "afco_account_id": "AFCO-00209",
+    "acco_account_id": "ACCO-00044",
+    "start_date": "2022-12-09",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Southern Star Concrete and Harbour City Utilities."
+  },
+  {
+    "contract_id": "CONTRACT-00047",
+    "afco_account_id": "AFCO-00100",
+    "acco_account_id": "ACCO-00047",
+    "start_date": "2024-04-25",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Marine and Capital Projects Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00048",
+    "afco_account_id": "AFCO-00207",
+    "acco_account_id": "ACCO-00047",
+    "start_date": "2023-04-21",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Utilities and Capital Projects Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00049",
+    "afco_account_id": "AFCO-00101",
+    "acco_account_id": "ACCO-00047",
+    "start_date": "2022-11-18",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Crossroad Urban Works and Capital Projects Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00050",
+    "afco_account_id": "AFCO-00202",
+    "acco_account_id": "ACCO-00047",
+    "start_date": "2024-03-18",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Bridgeforce Structural Steel and Capital Projects Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00051",
+    "afco_account_id": "AFCO-00203",
+    "acco_account_id": "ACCO-00047",
+    "start_date": "2022-08-01",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Urban Renewal Projects and Capital Projects Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00052",
+    "afco_account_id": "AFCO-00204",
+    "acco_account_id": "ACCO-00047",
+    "start_date": "2024-01-20",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Southern Star Landscaping and Capital Projects Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00053",
+    "afco_account_id": "AFCO-00216",
+    "acco_account_id": "ACCO-00047",
+    "start_date": "2023-02-03",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Rail Services and Capital Projects Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00054",
+    "afco_account_id": "AFCO-00200",
+    "acco_account_id": "ACCO-00052",
+    "start_date": "2023-04-21",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Pavement Solutions and Territory Works Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00055",
+    "afco_account_id": "AFCO-00218",
+    "acco_account_id": "ACCO-00052",
+    "start_date": "2023-09-16",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Civil and Territory Works Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00056",
+    "afco_account_id": "AFCO-00219",
+    "acco_account_id": "ACCO-00052",
+    "start_date": "2022-02-27",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Southern Star Projects and Territory Works Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00057",
+    "afco_account_id": "AFCO-00220",
+    "acco_account_id": "ACCO-00052",
+    "start_date": "2023-02-11",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Coastal Link Landscaping and Territory Works Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00058",
+    "afco_account_id": "AFCO-00103",
+    "acco_account_id": "ACCO-00052",
+    "start_date": "2022-08-17",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between MetroGrid Land Development and Territory Works Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00059",
+    "afco_account_id": "AFCO-00200",
+    "acco_account_id": "ACCO-00056",
+    "start_date": "2022-10-15",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Pavement Solutions and Roads & Rail Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00060",
+    "afco_account_id": "AFCO-00100",
+    "acco_account_id": "ACCO-00056",
+    "start_date": "2024-07-10",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Marine and Roads & Rail Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00061",
+    "afco_account_id": "AFCO-00101",
+    "acco_account_id": "ACCO-00056",
+    "start_date": "2024-04-01",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Crossroad Urban Works and Roads & Rail Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00062",
+    "afco_account_id": "AFCO-00102",
+    "acco_account_id": "ACCO-00056",
+    "start_date": "2022-01-28",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Harbour City Utilities and Roads & Rail Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00063",
+    "afco_account_id": "AFCO-00103",
+    "acco_account_id": "ACCO-00056",
+    "start_date": "2024-06-23",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between MetroGrid Land Development and Roads & Rail Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00064",
+    "afco_account_id": "AFCO-00104",
+    "acco_account_id": "ACCO-00056",
+    "start_date": "2022-11-10",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Civil Dynamics Piling and Roads & Rail Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00065",
+    "afco_account_id": "AFCO-00105",
+    "acco_account_id": "ACCO-00056",
+    "start_date": "2024-08-09",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Oceanic Water Services and Roads & Rail Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00066",
+    "afco_account_id": "AFCO-00106",
+    "acco_account_id": "ACCO-00056",
+    "start_date": "2022-05-08",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Capital Projects Earthworks and Roads & Rail Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00067",
+    "afco_account_id": "AFCO-00208",
+    "acco_account_id": "ACCO-00056",
+    "start_date": "2022-10-11",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Territory Works Roads and Roads & Rail Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00068",
+    "afco_account_id": "AFCO-00216",
+    "acco_account_id": "ACCO-00062",
+    "start_date": "2023-07-06",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Rail Services and MetroGrid Land Development."
+  },
+  {
+    "contract_id": "CONTRACT-00069",
+    "afco_account_id": "AFCO-00100",
+    "acco_account_id": "ACCO-00062",
+    "start_date": "2023-09-28",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Marine and MetroGrid Land Development."
+  },
+  {
+    "contract_id": "CONTRACT-00070",
+    "afco_account_id": "AFCO-00101",
+    "acco_account_id": "ACCO-00062",
+    "start_date": "2024-10-19",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Crossroad Urban Works and MetroGrid Land Development."
+  },
+  {
+    "contract_id": "CONTRACT-00071",
+    "afco_account_id": "AFCO-00202",
+    "acco_account_id": "ACCO-00062",
+    "start_date": "2023-06-11",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Bridgeforce Structural Steel and MetroGrid Land Development."
+  },
+  {
+    "contract_id": "CONTRACT-00072",
+    "afco_account_id": "AFCO-00203",
+    "acco_account_id": "ACCO-00062",
+    "start_date": "2024-09-24",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Urban Renewal Projects and MetroGrid Land Development."
+  },
+  {
+    "contract_id": "CONTRACT-00073",
+    "afco_account_id": "AFCO-00204",
+    "acco_account_id": "ACCO-00062",
+    "start_date": "2024-08-01",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Southern Star Landscaping and MetroGrid Land Development."
+  },
+  {
+    "contract_id": "CONTRACT-00074",
+    "afco_account_id": "AFCO-00200",
+    "acco_account_id": "ACCO-00062",
+    "start_date": "2024-04-01",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Pavement Solutions and MetroGrid Land Development."
+  },
+  {
+    "contract_id": "CONTRACT-00075",
+    "afco_account_id": "AFCO-00222",
+    "acco_account_id": "ACCO-00062",
+    "start_date": "2022-08-21",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Earthworks and MetroGrid Land Development."
+  },
+  {
+    "contract_id": "CONTRACT-00076",
+    "afco_account_id": "AFCO-00200",
+    "acco_account_id": "ACCO-00066",
+    "start_date": "2024-05-08",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Pavement Solutions and Urban Renewal Projects."
+  },
+  {
+    "contract_id": "CONTRACT-00077",
+    "afco_account_id": "AFCO-00100",
+    "acco_account_id": "ACCO-00066",
+    "start_date": "2022-04-25",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Marine and Urban Renewal Projects."
+  },
+  {
+    "contract_id": "CONTRACT-00078",
+    "afco_account_id": "AFCO-00101",
+    "acco_account_id": "ACCO-00066",
+    "start_date": "2022-07-18",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Crossroad Urban Works and Urban Renewal Projects."
+  },
+  {
+    "contract_id": "CONTRACT-00079",
+    "afco_account_id": "AFCO-00102",
+    "acco_account_id": "ACCO-00066",
+    "start_date": "2024-02-07",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Harbour City Utilities and Urban Renewal Projects."
+  },
+  {
+    "contract_id": "CONTRACT-00080",
+    "afco_account_id": "AFCO-00103",
+    "acco_account_id": "ACCO-00066",
+    "start_date": "2022-09-04",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between MetroGrid Land Development and Urban Renewal Projects."
+  },
+  {
+    "contract_id": "CONTRACT-00081",
+    "afco_account_id": "AFCO-00104",
+    "acco_account_id": "ACCO-00066",
+    "start_date": "2023-08-01",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Civil Dynamics Piling and Urban Renewal Projects."
+  },
+  {
+    "contract_id": "CONTRACT-00082",
+    "afco_account_id": "AFCO-00105",
+    "acco_account_id": "ACCO-00066",
+    "start_date": "2022-11-14",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Oceanic Water Services and Urban Renewal Projects."
+  },
+  {
+    "contract_id": "CONTRACT-00083",
+    "afco_account_id": "AFCO-00100",
+    "acco_account_id": "ACCO-00072",
+    "start_date": "2023-04-09",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Marine and Coastal Link Marine."
+  },
+  {
+    "contract_id": "CONTRACT-00084",
+    "afco_account_id": "AFCO-00101",
+    "acco_account_id": "ACCO-00072",
+    "start_date": "2024-07-22",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Crossroad Urban Works and Coastal Link Marine."
+  },
+  {
+    "contract_id": "CONTRACT-00085",
+    "afco_account_id": "AFCO-00202",
+    "acco_account_id": "ACCO-00072",
+    "start_date": "2022-11-18",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Bridgeforce Structural Steel and Coastal Link Marine."
+  },
+  {
+    "contract_id": "CONTRACT-00086",
+    "afco_account_id": "AFCO-00203",
+    "acco_account_id": "ACCO-00072",
+    "start_date": "2024-04-21",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Urban Renewal Projects and Coastal Link Marine."
+  },
+  {
+    "contract_id": "CONTRACT-00087",
+    "afco_account_id": "AFCO-00204",
+    "acco_account_id": "ACCO-00072",
+    "start_date": "2022-09-20",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Southern Star Landscaping and Coastal Link Marine."
+  },
+  {
+    "contract_id": "CONTRACT-00088",
+    "afco_account_id": "AFCO-00216",
+    "acco_account_id": "ACCO-00072",
+    "start_date": "2023-02-03",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Rail Services and Coastal Link Marine."
+  },
+  {
+    "contract_id": "CONTRACT-00089",
+    "afco_account_id": "AFCO-00100",
+    "acco_account_id": "ACCO-00077",
+    "start_date": "2024-08-09",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Marine and Bridgeforce Structural Steel."
+  },
+  {
+    "contract_id": "CONTRACT-00090",
+    "afco_account_id": "AFCO-00207",
+    "acco_account_id": "ACCO-00077",
+    "start_date": "2024-08-17",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Utilities and Bridgeforce Structural Steel."
+  },
+  {
+    "contract_id": "CONTRACT-00091",
+    "afco_account_id": "AFCO-00101",
+    "acco_account_id": "ACCO-00077",
+    "start_date": "2024-11-10",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Crossroad Urban Works and Bridgeforce Structural Steel."
+  },
+  {
+    "contract_id": "CONTRACT-00092",
+    "afco_account_id": "AFCO-00102",
+    "acco_account_id": "ACCO-00077",
+    "start_date": "2023-02-19",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Harbour City Utilities and Bridgeforce Structural Steel."
+  },
+  {
+    "contract_id": "CONTRACT-00093",
+    "afco_account_id": "AFCO-00103",
+    "acco_account_id": "ACCO-00077",
+    "start_date": "2022-05-12",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between MetroGrid Land Development and Bridgeforce Structural Steel."
+  },
+  {
+    "contract_id": "CONTRACT-00094",
+    "afco_account_id": "AFCO-00104",
+    "acco_account_id": "ACCO-00077",
+    "start_date": "2023-08-25",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Civil Dynamics Piling and Bridgeforce Structural Steel."
+  },
+  {
+    "contract_id": "CONTRACT-00095",
+    "afco_account_id": "AFCO-00105",
+    "acco_account_id": "ACCO-00077",
+    "start_date": "2023-03-18",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Oceanic Water Services and Bridgeforce Structural Steel."
+  },
+  {
+    "contract_id": "CONTRACT-00096",
+    "afco_account_id": "AFCO-00106",
+    "acco_account_id": "ACCO-00077",
+    "start_date": "2024-10-03",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Capital Projects Earthworks and Bridgeforce Structural Steel."
+  },
+  {
+    "contract_id": "CONTRACT-00097",
+    "afco_account_id": "AFCO-00200",
+    "acco_account_id": "ACCO-00081",
+    "start_date": "2023-09-04",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Pavement Solutions and Northern Expansion Rail."
+  },
+  {
+    "contract_id": "CONTRACT-00098",
+    "afco_account_id": "AFCO-00100",
+    "acco_account_id": "ACCO-00081",
+    "start_date": "2022-12-25",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Marine and Northern Expansion Rail."
+  },
+  {
+    "contract_id": "CONTRACT-00099",
+    "afco_account_id": "AFCO-00101",
+    "acco_account_id": "ACCO-00081",
+    "start_date": "2023-07-18",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Crossroad Urban Works and Northern Expansion Rail."
+  },
+  {
+    "contract_id": "CONTRACT-00100",
+    "afco_account_id": "AFCO-00102",
+    "acco_account_id": "ACCO-00081",
+    "start_date": "2022-10-07",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Harbour City Utilities and Northern Expansion Rail."
+  },
+  {
+    "contract_id": "CONTRACT-00101",
+    "afco_account_id": "AFCO-00103",
+    "acco_account_id": "ACCO-00081",
+    "start_date": "2022-09-20",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between MetroGrid Land Development and Northern Expansion Rail."
+  },
+  {
+    "contract_id": "CONTRACT-00102",
+    "afco_account_id": "AFCO-00104",
+    "acco_account_id": "ACCO-00081",
+    "start_date": "2022-12-25",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Civil Dynamics Piling and Northern Expansion Rail."
+  },
+  {
+    "contract_id": "CONTRACT-00103",
+    "afco_account_id": "AFCO-00105",
+    "acco_account_id": "ACCO-00081",
+    "start_date": "2022-03-22",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Oceanic Water Services and Northern Expansion Rail."
+  },
+  {
+    "contract_id": "CONTRACT-00104",
+    "afco_account_id": "AFCO-00106",
+    "acco_account_id": "ACCO-00081",
+    "start_date": "2022-02-19",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Capital Projects Earthworks and Northern Expansion Rail."
+  },
+  {
+    "contract_id": "CONTRACT-00105",
+    "afco_account_id": "AFCO-00208",
+    "acco_account_id": "ACCO-00081",
+    "start_date": "2024-09-04",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Territory Works Roads and Northern Expansion Rail."
+  },
+  {
+    "contract_id": "CONTRACT-00106",
+    "afco_account_id": "AFCO-00200",
+    "acco_account_id": "ACCO-00087",
+    "start_date": "2022-10-07",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Pavement Solutions and Central Plains Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00107",
+    "afco_account_id": "AFCO-00100",
+    "acco_account_id": "ACCO-00087",
+    "start_date": "2022-07-02",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Marine and Central Plains Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00108",
+    "afco_account_id": "AFCO-00101",
+    "acco_account_id": "ACCO-00087",
+    "start_date": "2023-08-01",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Crossroad Urban Works and Central Plains Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00109",
+    "afco_account_id": "AFCO-00102",
+    "acco_account_id": "ACCO-00087",
+    "start_date": "2024-01-28",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Harbour City Utilities and Central Plains Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00110",
+    "afco_account_id": "AFCO-00103",
+    "acco_account_id": "ACCO-00087",
+    "start_date": "2024-02-23",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between MetroGrid Land Development and Central Plains Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00111",
+    "afco_account_id": "AFCO-00104",
+    "acco_account_id": "ACCO-00087",
+    "start_date": "2024-11-22",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Civil Dynamics Piling and Central Plains Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00112",
+    "afco_account_id": "AFCO-00105",
+    "acco_account_id": "ACCO-00087",
+    "start_date": "2022-12-21",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Oceanic Water Services and Central Plains Earthworks."
+  },
+  {
+    "contract_id": "CONTRACT-00113",
+    "afco_account_id": "AFCO-00200",
+    "acco_account_id": "ACCO-00092",
+    "start_date": "2024-03-26",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Pavement Solutions and Civil Dynamics Piling."
+  },
+  {
+    "contract_id": "CONTRACT-00114",
+    "afco_account_id": "AFCO-00100",
+    "acco_account_id": "ACCO-00092",
+    "start_date": "2023-06-07",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Marine and Civil Dynamics Piling."
+  },
+  {
+    "contract_id": "CONTRACT-00115",
+    "afco_account_id": "AFCO-00101",
+    "acco_account_id": "ACCO-00092",
+    "start_date": "2024-01-12",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Crossroad Urban Works and Civil Dynamics Piling."
+  },
+  {
+    "contract_id": "CONTRACT-00116",
+    "afco_account_id": "AFCO-00102",
+    "acco_account_id": "ACCO-00092",
+    "start_date": "2024-08-17",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Harbour City Utilities and Civil Dynamics Piling."
+  },
+  {
+    "contract_id": "CONTRACT-00117",
+    "afco_account_id": "AFCO-00103",
+    "acco_account_id": "ACCO-00092",
+    "start_date": "2023-11-18",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between MetroGrid Land Development and Civil Dynamics Piling."
+  },
+  {
+    "contract_id": "CONTRACT-00118",
+    "afco_account_id": "AFCO-00104",
+    "acco_account_id": "ACCO-00092",
+    "start_date": "2022-10-23",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Civil Dynamics Piling and Civil Dynamics Piling."
+  },
+  {
+    "contract_id": "CONTRACT-00119",
+    "afco_account_id": "AFCO-00105",
+    "acco_account_id": "ACCO-00092",
+    "start_date": "2023-01-20",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Oceanic Water Services and Civil Dynamics Piling."
+  },
+  {
+    "contract_id": "CONTRACT-00120",
+    "afco_account_id": "AFCO-00106",
+    "acco_account_id": "ACCO-00092",
+    "start_date": "2022-12-09",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Capital Projects Earthworks and Civil Dynamics Piling."
+  },
+  {
+    "contract_id": "CONTRACT-00121",
+    "afco_account_id": "AFCO-00200",
+    "acco_account_id": "ACCO-00097",
+    "start_date": "2023-03-22",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Pavement Solutions and Oceanic Water Services."
+  },
+  {
+    "contract_id": "CONTRACT-00122",
+    "afco_account_id": "AFCO-00100",
+    "acco_account_id": "ACCO-00097",
+    "start_date": "2023-10-03",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Marine and Oceanic Water Services."
+  },
+  {
+    "contract_id": "CONTRACT-00123",
+    "afco_account_id": "AFCO-00101",
+    "acco_account_id": "ACCO-00097",
+    "start_date": "2023-01-24",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Crossroad Urban Works and Oceanic Water Services."
+  },
+  {
+    "contract_id": "CONTRACT-00124",
+    "afco_account_id": "AFCO-00102",
+    "acco_account_id": "ACCO-00097",
+    "start_date": "2023-04-17",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Harbour City Utilities and Oceanic Water Services."
+  },
+  {
+    "contract_id": "CONTRACT-00125",
+    "afco_account_id": "AFCO-00103",
+    "acco_account_id": "ACCO-00097",
+    "start_date": "2022-11-10",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between MetroGrid Land Development and Oceanic Water Services."
+  },
+  {
+    "contract_id": "CONTRACT-00126",
+    "afco_account_id": "AFCO-00104",
+    "acco_account_id": "ACCO-00097",
+    "start_date": "2023-06-07",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Civil Dynamics Piling and Oceanic Water Services."
+  },
+  {
+    "contract_id": "CONTRACT-00127",
+    "afco_account_id": "AFCO-00105",
+    "acco_account_id": "ACCO-00097",
+    "start_date": "2023-09-28",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Oceanic Water Services and Oceanic Water Services."
+  },
+  {
+    "contract_id": "CONTRACT-00128",
+    "afco_account_id": "AFCO-00106",
+    "acco_account_id": "ACCO-00097",
+    "start_date": "2024-12-25",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Capital Projects Earthworks and Oceanic Water Services."
+  },
+  {
+    "contract_id": "CONTRACT-00129",
+    "afco_account_id": "AFCO-00208",
+    "acco_account_id": "ACCO-00097",
+    "start_date": "2023-07-02",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Territory Works Roads and Oceanic Water Services."
+  },
+  {
+    "contract_id": "CONTRACT-00130",
+    "afco_account_id": "AFCO-00200",
+    "acco_account_id": "ACCO-00103",
+    "start_date": "2024-06-03",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Pavement Solutions and Greenlink Waste Management."
+  },
+  {
+    "contract_id": "CONTRACT-00131",
+    "afco_account_id": "AFCO-00100",
+    "acco_account_id": "ACCO-00103",
+    "start_date": "2024-07-06",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Marine and Greenlink Waste Management."
+  },
+  {
+    "contract_id": "CONTRACT-00132",
+    "afco_account_id": "AFCO-00101",
+    "acco_account_id": "ACCO-00103",
+    "start_date": "2022-12-25",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Crossroad Urban Works and Greenlink Waste Management."
+  },
+  {
+    "contract_id": "CONTRACT-00133",
+    "afco_account_id": "AFCO-00102",
+    "acco_account_id": "ACCO-00103",
+    "start_date": "2023-05-04",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Harbour City Utilities and Greenlink Waste Management."
+  },
+  {
+    "contract_id": "CONTRACT-00134",
+    "afco_account_id": "AFCO-00103",
+    "acco_account_id": "ACCO-00103",
+    "start_date": "2023-06-19",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between MetroGrid Land Development and Greenlink Waste Management."
+  },
+  {
+    "contract_id": "CONTRACT-00135",
+    "afco_account_id": "AFCO-00104",
+    "acco_account_id": "ACCO-00103",
+    "start_date": "2024-03-26",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Civil Dynamics Piling and Greenlink Waste Management."
+  },
+  {
+    "contract_id": "CONTRACT-00136",
+    "afco_account_id": "AFCO-00105",
+    "acco_account_id": "ACCO-00103",
+    "start_date": "2024-12-13",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Oceanic Water Services and Greenlink Waste Management."
+  },
+  {
+    "contract_id": "CONTRACT-00137",
+    "afco_account_id": "AFCO-00200",
+    "acco_account_id": "ACCO-00107",
+    "start_date": "2023-02-15",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between National Pavement Solutions and Southern Projects Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00138",
+    "afco_account_id": "AFCO-00100",
+    "acco_account_id": "ACCO-00107",
+    "start_date": "2024-11-10",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between AusBuild Marine and Southern Projects Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00139",
+    "afco_account_id": "AFCO-00101",
+    "acco_account_id": "ACCO-00107",
+    "start_date": "2024-12-13",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Crossroad Urban Works and Southern Projects Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00140",
+    "afco_account_id": "AFCO-00102",
+    "acco_account_id": "ACCO-00107",
+    "start_date": "2024-01-28",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Harbour City Utilities and Southern Projects Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00141",
+    "afco_account_id": "AFCO-00103",
+    "acco_account_id": "ACCO-00107",
+    "start_date": "2022-02-03",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between MetroGrid Land Development and Southern Projects Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00142",
+    "afco_account_id": "AFCO-00104",
+    "acco_account_id": "ACCO-00107",
+    "start_date": "2024-07-06",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Civil Dynamics Piling and Southern Projects Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00143",
+    "afco_account_id": "AFCO-00105",
+    "acco_account_id": "ACCO-00107",
+    "start_date": "2023-08-21",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Oceanic Water Services and Southern Projects Roads."
+  },
+  {
+    "contract_id": "CONTRACT-00144",
+    "afco_account_id": "AFCO-00106",
+    "acco_account_id": "ACCO-00107",
+    "start_date": "2022-01-28",
+    "end_date": null,
+    "status": "Active",
+    "notes": "Affiliation contract between Capital Projects Earthworks and Southern Projects Roads."
+  }
+]
